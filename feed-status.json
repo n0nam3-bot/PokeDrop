@@ -35,7 +35,7 @@
     "itemImageDiscovery": {
       "version": 7,
       "pagesChecked": 6,
-      "itemsWithImages": 109,
+      "itemsWithImages": 111,
       "verifiedProductPages": 1,
       "retailerSearchFallbacks": 68,
       "productSearchLinksAvailable": 68,
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 14,
       "imageErrors": 0,
       "search": {
-        "requests": 18,
-        "successfulQueries": 18,
-        "resultLinks": 161,
+        "requests": 25,
+        "successfulQueries": 25,
+        "resultLinks": 221,
         "errors": 0,
-        "bingRequests": 18,
+        "bingRequests": 25,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 179,
+    "searchResults": 177,
     "uniqueLeads": 116,
     "savedLeads": 10,
     "directEntryLinksFound": 10,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 16,
+    "entryLookupsThisRun": 18,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -82,12 +82,12 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 4
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -122,12 +122,12 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Costco giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 15,
-    "qualifiedLeads": 15,
-    "rejectedLeads": 101,
+    "entrySearchFallbacks": 18,
+    "qualifiedLeads": 18,
+    "rejectedLeads": 98,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 16,
-      "prizeDetailsFound": 5,
+      "publisherPagesChecked": 18,
+      "prizeDetailsFound": 6,
       "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 101,
+      "prizeImagesFound": 8,
+      "rejectedFalsePositives": 98,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 30,
-        "successfulQueries": 30,
-        "resultLinks": 265,
+        "requests": 37,
+        "successfulQueries": 37,
+        "resultLinks": 313,
         "errors": 0,
-        "bingRequests": 30,
+        "bingRequests": 37,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-11-28T13:25:36.823Z",
+    "checkedAt": "2026-11-28T21:10:33.258Z",
     "sources": [
       "TCG Drop Radar"
     ],
