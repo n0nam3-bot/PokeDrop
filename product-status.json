@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-11-28T18:19:43.173Z",
+  "lastScanAt": "2026-11-28T23:48:15.769Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
   "productsFound": 19,
   "productsChecked": 19,
-  "productsVerified": 6,
+  "productsVerified": 8,
   "alertsSent": 0,
   "sources": [
     {
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "HTTP 429"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "TCGplayer",
@@ -101,8 +101,7 @@
     }
   ],
   "errors": [
-    "Amazon: HTTP 503",
-    "Costco: HTTP 429"
+    "Amazon: HTTP 503"
   ],
   "search": {
     "requests": 40,
