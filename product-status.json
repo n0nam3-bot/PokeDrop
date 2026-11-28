@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-11-28T10:22:30.541Z",
+  "lastScanAt": "2026-11-28T18:19:43.173Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
   "productsFound": 19,
   "productsChecked": 19,
-  "productsVerified": 5,
+  "productsVerified": 6,
   "alertsSent": 0,
   "sources": [
     {
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Final destination is not a retailer product-detail page"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Best Buy",
@@ -102,7 +102,6 @@
   ],
   "errors": [
     "Amazon: HTTP 503",
-    "Walmart: Final destination is not a retailer product-detail page",
     "Costco: HTTP 429"
   ],
   "search": {
