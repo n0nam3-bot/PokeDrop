@@ -20,13 +20,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-graded-card-boxes-from-amazon-yield-a-grade-10-aron-v/vi-AA2ir2QL",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.heLxKR__KIw6IPTOmyYrhw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -45,9 +38,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T21:10:19.296Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-28T10:30:00.000Z",
@@ -70,6 +61,31 @@
   "imageLookupVersion": 7,
   "url": "https://finance.yahoo.com/small-business/articles/colorado-couple-allegedly-stole-180k-183000755.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.tg7PwQPJ6tqddLaPMeVxsg&pid=News&w=480&h=360&c=14",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-28T21:10:19.298Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-11-28T09:00:00.000Z",
+  "cat": "Release",
+  "title": "He eats McDonald's Happy Meals until he gets every Pokémon card",
+  "summary": "Pokémon is back at McDonald's, and he is determined to collect every card from the 25th anniversary set. He orders 25 Happy Meals, each with a pack of four cards, and eats his way through them, ...",
+  "source": "YouTube on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/he-eats-mcdonald-s-happy-meals-until-he-gets-every-pokemon-card/vi-AA2iqUSS",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.E9EIsR4Ly5qQPp7MdBwFmA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "He eats McDonald's Happy Meals until he gets every Pokémon card"
+   }
+  ],
+  "imageLookupAt": "2026-11-29T02:25:59.743Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/general/he-eats-mcdonald-s-happy-meals-until-he-gets-every-pokemon-card/vi-AA2iqUSS",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.E9EIsR4Ly5qQPp7MdBwFmA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -77,11 +93,24 @@
   "productPrice": "",
   "productAvailability": "",
   "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-28T21:10:19.298Z",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20eats%20mcdonald%20happy%20meals%20until%20gets%20every"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20eats%20mcdonald%20happy%20meals%20until%20gets%20every"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20eats%20mcdonald%20happy%20meals%20until%20gets%20every"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20eats%20mcdonald%20happy%20meals%20until%20gets%20every",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-11-29T02:25:59.743Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -107,13 +136,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-gb/gaming/the-pokemon-company/crazyrussianhacker-hits-charizard-chase-in-pok%C3%A9mon-obsidian-flame-box/vi-AA2iqiQA",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.CZ4fbztYToCTdIlSW7Xfhw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -132,9 +154,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T21:10:19.299Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-28T03:18:00.000Z",
@@ -186,7 +206,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/anime/news/pokemon-anime-confirms-2027-return-after-longest-hiatus-in-30-years/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.pxXJ7gkTFwdUKrVZc1Y1eA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productUrl": "",
   "productRetailer": "",
@@ -201,16 +220,17 @@
   "productLookupAt": "2026-11-28T21:10:19.299Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.pxXJ7gkTFwdUKrVZc1Y1eA&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-11-27T19:00:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is finally back in stock at Amazon: Shop this weekend",
-  "summary": "TL;DR: The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock for $454.99 at Amazon. Black Friday has really delivered this year. We've been pleasantly surprised by the deals on ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/nov-28-pokemon-tcg-30th-celebration-ultra-premium-collection-black-friday",
+  "date": "2026-11-28T02:12:37.000Z",
+  "cat": "Restock",
+  "title": "The Pokémon TCG 30th celebration ultra-premium collection is finally back in stock at Amazon: Shop this weekend",
+  "summary": "But there's a real catch.",
+  "source": "Mashable on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-is-finally-back-in-stock-at-amazon-shop-this-weekend/ar-AA2irskE",
   "imageUrls": [
    {
     "url": "https://helios-i.mashable.com/imagery/articles/02jcEWUvIhEhF3oILsZy0qP/hero-image.fill.size_1248x702.v1795860731.jpg",
@@ -252,8 +272,8 @@
   "imageLookupAt": "2026-11-28T13:25:25.558Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/nov-28-pokemon-tcg-30th-celebration-ultra-premium-collection-black-friday",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.o6ZSf95BjkuLzgNt5ZOSnQ&pid=News&w=480&h=360&c=14",
+  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-ultra-premium-collection-is-finally-back-in-stock-at-amazon-shop-this-weekend/ar-AA2irskE",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.1AqyeU_WiMcsL8iPi-C46A&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -273,6 +293,78 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T13:25:25.558Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-11-27T19:00:00.000Z",
+  "cat": "Deals",
+  "title": "The best Black Friday Pokémon deals: Save on 30th Celebration, Delta Reign, and more",
+  "summary": "If you're a Pokémon TCG collector who's hoping to catch up on the Delta Reign expansion with more packs for less this Black Friday, the price for this huge 36-pack Booster Display Box has been knocked ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/black-friday-best-pokemon-live-deals-2026",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/hero-image.fill.size_1248x702.v1795857468.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG: 30th Celebration Elite Trainer Box and LEGO Poke Ball on a black, purple, and orange background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-3.fit_lim.size_237x133.v1795850960.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-8.fit_lim.size_145x133.v1795850960.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG 30th Celebration Tech Sticker Collection"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-13.fit_lim.size_108x133.v1795850961.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: Mega Evolution &mdash; Delta Reign Booster Display Box on a white background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-3.fill.size_256x144.v1795850960.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
+   }
+  ],
+  "imageLookupAt": "2026-11-28T21:10:20.113Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/black-friday-best-pokemon-live-deals-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.lrAk8TaKfabtFTY6GBVZEA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
+   }
+  ],
+  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign",
+  "productSearchRetailer": "Target",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-11-28T21:10:20.113Z",
   "productLookupVersion": 7
  },
  {
@@ -402,86 +494,6 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T13:25:25.559Z",
   "productLookupVersion": 7
- },
- {
-  "date": "2026-11-27T19:00:00.000Z",
-  "cat": "Deals",
-  "title": "The best Black Friday Pokémon deals: Save on 30th Celebration, Delta Reign, and more",
-  "summary": "If you're a Pokémon TCG collector who's hoping to catch up on the Delta Reign expansion with more packs for less this Black Friday, the price for this huge 36-pack Booster Display Box has been knocked ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/black-friday-best-pokemon-live-deals-2026",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/hero-image.fill.size_1248x702.v1795857468.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: 30th Celebration Elite Trainer Box and LEGO Poke Ball on a black, purple, and orange background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-3.fit_lim.size_237x133.v1795850960.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-8.fit_lim.size_145x133.v1795850960.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG 30th Celebration Tech Sticker Collection"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-13.fit_lim.size_108x133.v1795850961.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: Mega Evolution &mdash; Delta Reign Booster Display Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/0155GQuk7ol15m5PrubOQCA/images-3.fill.size_256x144.v1795850960.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
-   }
-  ],
-  "imageLookupAt": "2026-11-28T21:10:20.113Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/black-friday-best-pokemon-live-deals-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.lrAk8TaKfabtFTY6GBVZEA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign"
-   }
-  ],
-  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20black%20friday%20save%2030th%20celebration%20delta%20reign",
-  "productSearchRetailer": "Target",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-28T21:10:20.113Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
  },
  {
   "date": "2026-11-27T16:00:00.000Z",
@@ -714,6 +726,78 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-11-27T11:32:00.000Z",
+  "cat": "Deals",
+  "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
+  "summary": "The $59.99 deal might be dead, but stock has finally returned to Amazon. On Black Friday, you can pick up the Pokémon TCG 30th Celebration Elite Trainer Box for $164.99 on Amazon. That's over market ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/nov-27-pokemon-tcg-30th-celebration-elite-trainer-box-black-friday-deal",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/014YVM1vYIgcEsDBBqAnkIs/hero-image.fill.size_1248x702.v1795775449.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon 30th Collection ETB on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/014YVM1vYIgcEsDBBqAnkIs/images-1.fill.size_256x244.v1794996895.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/06Jf38IuQdgImlqT0HD8Ahc/hero-image.fill.size_220x133.v1793093669.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Two boxes of Pokémon cards on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/06Jf38IuQdgImlqT0HD8Ahc/hero-image.fill.size_220x220.v1793093669.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Two boxes of Pokémon cards on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03pKs3roE4rV27RU6i3JKvB/hero-image.fill.size_220x133.v1793285411.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Two boxes of Pokémon cards on composite background"
+   }
+  ],
+  "imageLookupAt": "2026-11-27T13:26:33.577Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/nov-27-pokemon-tcg-30th-celebration-elite-trainer-box-black-friday-deal",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.WP9JSDxeT0fw0nRqNqN6fA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-11-27T13:26:33.577Z",
+  "productLookupVersion": 7
+ },
+ {
   "date": "2026-11-27T11:22:00.000Z",
   "cat": "Release",
   "title": "Two Pokémon store robberies in Los Angeles, $30,000 worth of products stolen",
@@ -841,10 +925,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://finalweapon.net/2026/11/27/pokemon-anime-new-season-october-2027/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.HniU5Y8M9Xkast_ZA1_xOQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-27T22:14:21.083Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.HniU5Y8M9Xkast_ZA1_xOQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-27T09:29:00.000Z",
@@ -922,20 +1006,20 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/entertainment/anime/pok%C3%A9mon-s-anime-officially-announces-2027-update-leaving-its-future-in-jeopardy/ar-AA2iptgc",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.M3-cXr-7Dch-CR6lA3YJsw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-28T13:25:26.228Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.M3-cXr-7Dch-CR6lA3YJsw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-27T08:28:36.000Z",
-  "cat": "Deals",
+  "cat": "Promo",
   "title": "Pokémon TCG trader officially banning mega hyper rare cards",
   "summary": "One of the top Pokémon TCG authenticators has officially banned the authentication of a Mega Hyper Rare cards because of a manufacturing issue.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcg-trader-officially-banning-mega-hyper-rare-cards/ar-AA2ioChZ",
+  "sourceUrl": "https://www.msn.com/en-us/technology/general/pok%C3%A9mon-tcg-trader-officially-banning-mega-hyper-rare-cards/ar-AA2ioChZ",
   "imageUrls": [
    {
     "url": "https://img.opencritic.com/article/p7JYXtHg7hAP7BOiM0o3zwazEZQ3RKciJ59V9JceHR4dHH6alT6rJNCZLlWh2i.jpg",
@@ -947,7 +1031,8 @@
   "imageLookupAt": "2026-11-28T04:04:15.233Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcg-trader-officially-banning-mega-hyper-rare-cards/ar-AA2ioChZ",
+  "url": "https://www.msn.com/en-us/technology/general/pok%C3%A9mon-tcg-trader-officially-banning-mega-hyper-rare-cards/ar-AA2ioChZ",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.P8TKief8_701D4KPKhUDVg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://opencritic.com",
   "productSearchLinks": [
    {
@@ -967,8 +1052,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T04:04:15.233Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.P8TKief8_701D4KPKhUDVg&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-27T08:21:00.000Z",
@@ -1097,6 +1181,55 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-27T22:14:21.781Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-11-27T07:24:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Black Friday Sweepstakes: Triad shoppers chasing discount deals, some staying overnight",
+  "summary": "WXLV ABC 45 Greensboro provides, news, weather and sports for the Piedmont Triad region including Winston-Salem, High Point, Burlington, Kernersville, McLeansville, Whitsett, Pleasant Garden, Wallburg ...",
+  "source": "WXLV ABC 45",
+  "publisherUrl": "https://abc45.com",
+  "sourceUrl": "https://abc45.com/news/local/black-friday-sweepstakes-triad-shoppers-chasing-discount-deals-some-staying-overnight",
+  "imageUrls": [
+   {
+    "url": "https://abc45.com/resources/media2/1x1/541/200/210x26/90/1b563637-7823-4c0f-8323-a57e151596c1-jackalbert.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Link_sidebarSecondary__CkQRW\" href=\"/news/local/search-for-missing-kernersville-man?teaserSource=trending\"> Search for missing Kernersville "
+   },
+   {
+    "url": "https://abc45.com/resources/media2/1x1/720/200/280x0/90/ebf5f6ce-6575-478c-8e7e-0c78c5739ba1-toydrive.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "QRW\" href=\"/news/local/toy-drive-aims-to-bring-holiday-joy-to-high-point-children?teaserSource=trending\"> Toy drive aims to bring holiday jo"
+   },
+   {
+    "url": "https://abc45.com/resources/media2/1x1/2081/200/810x1/90/234042b0-046a-42fa-a6f4-5018a0843f69-GettyImages1867792362.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "-cousins-first-black-woman-to-lead-new-york-senate-dies-at-76?teaserSource=trending\"> Andrea Stewart-Cousins, first Black woman to lead New "
+   }
+  ],
+  "imageLookupAt": "2026-11-29T02:25:59.744Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://abc45.com/news/local/black-friday-sweepstakes-triad-shoppers-chasing-discount-deals-some-staying-overnight",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.bl15uz0gus3ZpoQI9zCEeA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://abc45.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-29T02:25:59.744Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-11-27T07:01:00.000Z",
@@ -1338,6 +1471,43 @@
   "productLookupAt": "2026-11-27T22:14:22.333Z",
   "productLookupVersion": 7,
   "productPageChecks": 1
+ },
+ {
+  "date": "2026-11-27T04:57:00.000Z",
+  "cat": "Deals",
+  "title": "Customers line up for 'Black Friday' shopping spree across southern Colorado",
+  "summary": "Shoppers braved cold weather to line up early for Black Friday sales at a Colorado Springs Target, where popular items sold out quickly and some customers expressed disappointment over missed ...",
+  "source": "KRDO",
+  "publisherUrl": "https://krdo.com",
+  "sourceUrl": "https://krdo.com/news/top-stories/2026/11/27/customers-lining-up-for-black-friday-shopping-spree-across-southern-colorado/",
+  "imageUrls": [
+   {
+    "url": "https://krdo.b-cdn.net/2019/12/Scott-Harrison_720-1-96x96.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Author Profile Photo"
+   }
+  ],
+  "imageLookupAt": "2026-11-29T02:25:59.745Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://krdo.com/news/top-stories/2026/11/27/customers-lining-up-for-black-friday-shopping-spree-across-southern-colorado/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.39PRCX7VK5W6u6zc5WwtmQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://krdo.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-29T02:25:59.745Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-11-27T04:34:00.000Z",
@@ -1619,11 +1789,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/kikoelab/n/n15b5858b1cbf?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.tAsbIOSDn-8NFKL7WviOdA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-28T13:25:25.560Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tAsbIOSDn-8NFKL7WviOdA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-27T01:47:26.000Z",
@@ -2083,86 +2253,6 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.fcZvJ-Wi0KnErKpXHbB4CQ&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-11-26T19:00:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock for Black Friday: Buy at market price",
-  "summary": "The $59.99 deal might be dead, but stock has finally returned to Amazon. On Black Friday, you can pick up the Pokémon TCG 30th Celebration Elite Trainer Box for $164.99 on Amazon. That's over market ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/nov-27-pokemon-tcg-30th-celebration-elite-trainer-box-black-friday-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/014YVM1vYIgcEsDBBqAnkIs/hero-image.fill.size_1248x702.v1795775449.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon 30th Collection ETB on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/014YVM1vYIgcEsDBBqAnkIs/images-1.fill.size_256x244.v1794996895.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Elite Trainer Box on a white background"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/06Jf38IuQdgImlqT0HD8Ahc/hero-image.fill.size_220x133.v1793093669.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Two boxes of Pokémon cards on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/06Jf38IuQdgImlqT0HD8Ahc/hero-image.fill.size_220x220.v1793093669.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Two boxes of Pokémon cards on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03pKs3roE4rV27RU6i3JKvB/hero-image.fill.size_220x133.v1793285411.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Two boxes of Pokémon cards on composite background"
-   }
-  ],
-  "imageLookupAt": "2026-11-27T13:26:33.577Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/nov-27-pokemon-tcg-30th-celebration-elite-trainer-box-black-friday-deal",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20black%20friday%20market%20might%20dead",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-27T13:26:33.577Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.WP9JSDxeT0fw0nRqNqN6fA&pid=News&w=480&h=360&c=14"
- },
- {
   "date": "2026-11-26T17:53:00.000Z",
   "cat": "Release",
   "title": "[Free] Got Pokémon Cards at a Convenience Store This Morning! Even as an Adult, I Want to Keep That Feeling of Excitement Alive.",
@@ -2363,11 +2453,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.ign.com/articles/pokemon-deluxe-character-guide-book-deal-black-friday-2026-gift-idea",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RcB5mpmxoY1GwhBtBS6edA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.ign.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-26T21:48:39.298Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.RcB5mpmxoY1GwhBtBS6edA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-26T10:12:00.000Z",
@@ -3687,7 +3777,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://ktla.com/news/local-news/pair-of-los-angeles-pokemon-card-stores-hit-by-burglars/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xBi2-7sVLTZIaehSvTaAaw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://ktla.com",
   "productSearchLinks": [
    {
@@ -3707,7 +3796,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-26T02:58:24.643Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xBi2-7sVLTZIaehSvTaAaw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-25T11:26:32.000Z",
@@ -3995,7 +4085,7 @@
  },
  {
   "date": "2026-11-25T07:39:00.000Z",
-  "cat": "Promo",
+  "cat": "Restock",
   "title": "Where to Buy Pokémon Cards: Pokémon Card Packs Online Guide",
   "summary": "Where to buy Pokémon cards: we compare the best sites to buy and rip Pokémon card packs online on price, odds, buyback and shipping, with Clutchpacks as our top pick.",
   "source": "Gamereactor",
@@ -4013,6 +4103,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.EoWwS_vCX-wr7TFekepwrw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -4031,8 +4122,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-25T20:02:11.884Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.EoWwS_vCX-wr7TFekepwrw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-25T05:30:00.000Z",
@@ -4078,11 +4168,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gamerant.com/pokemons-mew-mewtwo-tcg-30th-celebration-collection/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.1YSWLU_diiOQ4pv52ZPNcQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-25T20:02:12.288Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.1YSWLU_diiOQ4pv52ZPNcQ&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-25T04:18:00.000Z",
@@ -4301,7 +4391,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-etb-gets-price-cut-in-walmart-s-black-friday-sale-save-120/ar-AA2ieJUv",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.UfWkr-YbUnjlZGVjlq7wqA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -4320,7 +4409,8 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-26T02:58:26.322Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.UfWkr-YbUnjlZGVjlq7wqA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-25T02:57:00.000Z",
@@ -4917,11 +5007,8 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOckhrQkpSOFBuVVJKbXp1LUJCQjBxaktjNjFFZHFDODBpcklNYTNlWWJNaDQ2aFBzN3ZPZnZFRTFXMWxJc1BUYkZYbldBcWk2RTFVWmVDZWJnQVhNemtaM1pub25qX3hGSk9KMTk3UGxIZ1ZYMGdCS2psdWR1SVVFVEU1TzA?oc=5",
-  "imageLookupError": "Google News did not expose the publisher article destination.",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-28T21:10:20.337Z",
-  "productLookupVersion": 7,
   "siteUrl": "",
+  "imageLookupError": "Google News did not expose the publisher article destination.",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -4931,6 +5018,9 @@
   "productSearchLinks": [],
   "productSearchUrl": "",
   "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-28T21:10:20.337Z",
+  "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
  },
@@ -5780,134 +5870,5 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.ELqm7GZbckbR_agaSfqBqw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-11-23T20:54:00.000Z",
-  "cat": "Release",
-  "title": "Reflecting on OCS Presents Pokémon Card Exchange Meeting in CREVA Okuma (November 3rd)",
-  "summary": "IntroductionOn Tuesday, November 3, 2026 (national holiday), we held the \"OCS Presents Pokémon Card Exchange Meeting in CREVA Okuma\" at CREVA Okuma in Okuma Town, Fukushima Prefecture.This was our ...",
-  "source": "note",
-  "publisherUrl": "https://note.com",
-  "sourceUrl": "https://note.com/okuma_cs/n/n0e75d834fd55?hl=en",
-  "imageUrls": [
-   {
-    "url": "https://assets.st-note.com/img/1795320997-3biX6F9xGvSQMwWo7D51peIR.jpg?width=1200",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Image"
-   }
-  ],
-  "imageLookupAt": "2026-11-25T01:14:28.426Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://note.com/okuma_cs/n/n0e75d834fd55?hl=en",
-  "siteUrl": "https://note.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20reflecting%20presents%20exchange%20meeting%20creva%20okuma%20introductionon"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20reflecting%20presents%20exchange%20meeting%20creva%20okuma%20introductionon"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20reflecting%20presents%20exchange%20meeting%20creva%20okuma%20introductionon"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20reflecting%20presents%20exchange%20meeting%20creva%20okuma%20introductionon",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-25T01:14:28.426Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.OXymf7fIfmrsdUiYCJKNjA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-11-23T17:55:45.000Z",
-  "cat": "Deals",
-  "title": "Beat the Scalpers: The Best Early Black Friday Pokémon Card & Game Deals at (or Below) True MSRP",
-  "summary": "Beat the Scalpers: The Best Early Black Friday Pokémon Card & Game Deals at (or Below) True MSRP PCMag",
-  "source": "PCMag",
-  "publisherUrl": "https://www.pcmag.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMm91V05nUUFJdThnai1OUXh6REhoa01qM0dXSDlUSkE4UGU0WktQMnlqY09QLTIwcUNsR2RscFQ1UVVOdXByUlZFbEhTMWtsMVFxb3BJcmpaa1pyMGw3TnM4azBPMFA0eWhyRHVCam44UnBkNDFncXVsb0NhWGpVdTJTRQ?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-11-25T01:14:28.975Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMm91V05nUUFJdThnai1OUXh6REhoa01qM0dXSDlUSkE4UGU0WktQMnlqY09QLTIwcUNsR2RscFQ1UVVOdXByUlZFbEhTMWtsMVFxb3BJcmpaa1pyMGw3TnM4azBPMFA0eWhyRHVCam44UnBkNDFncXVsb0NhWGpVdTJTRQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20beat%20scalpers%20early%20black%20friday%20game%20below"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20beat%20scalpers%20early%20black%20friday%20game%20below"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20beat%20scalpers%20early%20black%20friday%20game%20below"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20beat%20scalpers%20early%20black%20friday%20game%20below",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-25T01:14:28.975Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-11-23T16:19:00.000Z",
-  "cat": "Rare Drop",
-  "title": "When Pokémon fans get together, this is what they talk about. A Pokémon meetup that goes beyond just the games",
-  "summary": "\"I love Pokémon.\"I'm sure there are many people who can say that.But,\"So, if you met someone who loves Pokémon, what would you talk about?\"If you think about it, some people might be a little ...",
-  "source": "note",
-  "publisherUrl": "https://note.com",
-  "sourceUrl": "https://note.com/enjoyhappys/n/nf782b5fe5b28?hl=en",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.DTpezkwFoGFSW66aTK-5JQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "When Pokémon fans get together, this is what they talk about. A Pokémon meetup that goes beyond just the games"
-   }
-  ],
-  "imageLookupAt": "2026-11-24T05:44:05.597Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://note.com/enjoyhappys/n/nf782b5fe5b28?hl=en",
-  "siteUrl": "https://note.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-24T05:44:05.597Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.DTpezkwFoGFSW66aTK-5JQ&pid=News&w=480&h=360&c=14"
  }
 ]
