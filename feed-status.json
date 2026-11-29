@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 96,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 48
       },
       {
         "name": "Deals",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
-      "itemsWithImages": 112,
+      "pagesChecked": 18,
+      "itemsWithImages": 107,
       "verifiedProductPages": 1,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 52,
-      "productDetailPagesChecked": 13,
+      "retailerSearchFallbacks": 66,
+      "productSearchLinksAvailable": 66,
+      "productPagesMissing": 53,
+      "productDetailPagesChecked": 15,
       "imageErrors": 0,
       "search": {
-        "requests": 11,
-        "successfulQueries": 11,
-        "resultLinks": 103,
+        "requests": 76,
+        "successfulQueries": 76,
+        "resultLinks": 721,
         "errors": 0,
-        "bingRequests": 11,
+        "bingRequests": 76,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 178,
-    "uniqueLeads": 114,
+    "searchResults": 173,
+    "uniqueLeads": 117,
     "savedLeads": 10,
     "directEntryLinksFound": 10,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 18,
+    "entryLookupsThisRun": 19,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -72,7 +72,7 @@
       {
         "name": "TCG raffles",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Pokémon card giveaways",
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 4
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "GameStop giveaways",
@@ -127,7 +127,7 @@
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 11
+        "results": 9
       },
       {
         "name": "Costco giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 18,
-    "qualifiedLeads": 18,
-    "rejectedLeads": 96,
+    "entrySearchFallbacks": 19,
+    "qualifiedLeads": 19,
+    "rejectedLeads": 98,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 18,
-      "prizeDetailsFound": 8,
-      "startDatesFound": 1,
-      "endDatesFound": 0,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 96,
+      "publisherPagesChecked": 19,
+      "prizeDetailsFound": 7,
+      "startDatesFound": 2,
+      "endDatesFound": 1,
+      "prizeImagesFound": 8,
+      "rejectedFalsePositives": 98,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 23,
-        "successfulQueries": 23,
-        "resultLinks": 215,
+        "requests": 88,
+        "successfulQueries": 88,
+        "resultLinks": 833,
         "errors": 0,
-        "bingRequests": 23,
+        "bingRequests": 88,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-11-29T02:26:11.584Z",
+    "checkedAt": "2026-11-29T10:48:51.933Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 10,
     "withImage": 10,
-    "newsImagesAdded": 0
+    "newsImagesAdded": 1
   }
 }
