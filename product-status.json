@@ -1,6 +1,6 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-11-29T13:12:24.445Z",
+  "lastScanAt": "2026-11-29T21:20:26.492Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
@@ -113,8 +113,8 @@
     "duckduckgoRequests": 10,
     "successfulSearches": 0,
     "resultLinks": 0,
-    "blockedResponses": 2,
-    "errors": 4
+    "blockedResponses": 3,
+    "errors": 5
   },
   "note": "Stock states come from validated product pages. A page that cannot be reached retains its last verified stock state and is marked with a failed check.",
   "discord": {
