@@ -37,7 +37,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -117,7 +117,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -157,7 +157,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -197,7 +197,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -237,7 +237,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -277,7 +277,7 @@
   "status": "Closed",
   "statusNote": "Closed Sun, Nov 1, 10:00 AM ET.",
   "statusDate": "2026-11-01T15:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -317,7 +317,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Oct 28, 6:00 PM ET.",
   "statusDate": "2026-10-28T22:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  },
  {
   "origin": "drop-feed",
@@ -357,46 +357,6 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Oct 21, 6:00 PM ET.",
   "statusDate": "2026-10-21T22:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-pokemon-center-queue-is-live-right-now",
-  "title": "Pokémon Center queue is live right now",
-  "date": "2026-10-15T16:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now/",
-  "store": "Pokémon Center",
-  "retailer": "Pokémon Center",
-  "summary": "Queue just opened on Pokémon Center. Get Discord alerts for the cart. Delta Reign links inside.",
-  "prize": "Delta Reign Elite Trainer Box",
-  "startDate": "",
-  "endDate": "",
-  "hint": "live",
-  "entryUrl": "https://www.pokemoncenter.com/",
-  "entryLinkLabel": "Pokémoncenter.com",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Pokémon Center",
-  "productName": "Delta Reign Elite Trainer Box",
-  "productSearchUrl": "https://www.pokemoncenter.com/search/Delta%20Reign%20Elite%20Trainer%20Box",
-  "productSearchRetailer": "Pokémon Center",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Delta Reign Elite Trainer Box"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Reported live on the day it was posted.",
-  "statusDate": "2026-10-15T16:00:00.000Z",
-  "lastVerifiedAt": "2026-11-29T10:48:51.933Z"
+  "lastVerifiedAt": "2026-11-29T18:59:17.331Z"
  }
 ]

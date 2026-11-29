@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 96,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 48
+        "results": 12
       },
       {
         "name": "Deals",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 18,
-      "itemsWithImages": 107,
+      "pagesChecked": 6,
+      "itemsWithImages": 111,
       "verifiedProductPages": 1,
-      "retailerSearchFallbacks": 66,
-      "productSearchLinksAvailable": 66,
-      "productPagesMissing": 53,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 51,
       "productDetailPagesChecked": 15,
       "imageErrors": 0,
       "search": {
-        "requests": 76,
-        "successfulQueries": 76,
-        "resultLinks": 721,
+        "requests": 20,
+        "successfulQueries": 20,
+        "resultLinks": 161,
         "errors": 0,
-        "bingRequests": 76,
+        "bingRequests": 20,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,10 +55,10 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 117,
-    "savedLeads": 10,
-    "directEntryLinksFound": 10,
+    "searchResults": 176,
+    "uniqueLeads": 119,
+    "savedLeads": 9,
+    "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
     "entryLookupsThisRun": 19,
     "entryLookupErrors": 0,
@@ -72,7 +72,7 @@
       {
         "name": "TCG raffles",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Pokémon card giveaways",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "GameStop giveaways",
@@ -127,7 +127,7 @@
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Costco giveaways",
@@ -157,39 +157,39 @@
     ],
     "entrySearchFallbacks": 19,
     "qualifiedLeads": 19,
-    "rejectedLeads": 98,
+    "rejectedLeads": 100,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 19,
-      "prizeDetailsFound": 7,
-      "startDatesFound": 2,
-      "endDatesFound": 1,
+      "prizeDetailsFound": 6,
+      "startDatesFound": 1,
+      "endDatesFound": 0,
       "prizeImagesFound": 8,
-      "rejectedFalsePositives": 98,
+      "rejectedFalsePositives": 100,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 88,
-        "successfulQueries": 88,
-        "resultLinks": 833,
+        "requests": 32,
+        "successfulQueries": 32,
+        "resultLinks": 273,
         "errors": 0,
-        "bingRequests": 88,
+        "bingRequests": 32,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-11-29T10:48:51.933Z",
+    "checkedAt": "2026-11-29T18:59:17.331Z",
     "sources": [
       "TCG Drop Radar"
     ],
     "alertPostsSeen": 14,
     "newEvents": 0,
-    "events": 10,
+    "events": 9,
     "open": 0,
     "upcoming": 0,
-    "withEntryLink": 10,
-    "withImage": 10,
-    "newsImagesAdded": 1
+    "withEntryLink": 9,
+    "withImage": 9,
+    "newsImagesAdded": 0
   }
 }
