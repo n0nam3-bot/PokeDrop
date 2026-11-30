@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 76,
+    "searchResults": 74,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 28
+        "results": 26
       },
       {
         "name": "Deals",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
+      "pagesChecked": 9,
       "itemsWithImages": 110,
       "verifiedProductPages": 1,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 52,
-      "productDetailPagesChecked": 15,
+      "retailerSearchFallbacks": 64,
+      "productSearchLinksAvailable": 64,
+      "productPagesMissing": 55,
+      "productDetailPagesChecked": 16,
       "imageErrors": 0,
       "search": {
-        "requests": 13,
-        "successfulQueries": 13,
-        "resultLinks": 125,
+        "requests": 28,
+        "successfulQueries": 28,
+        "resultLinks": 251,
         "errors": 0,
-        "bingRequests": 13,
+        "bingRequests": 28,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,19 +55,19 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 172,
-    "uniqueLeads": 112,
+    "searchResults": 191,
+    "uniqueLeads": 147,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 20,
+    "entryLookupsThisRun": 18,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
       {
         "name": "TCG giveaways",
         "ok": true,
-        "results": 12
+        "results": 53
       },
       {
         "name": "TCG raffles",
@@ -82,7 +82,7 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Booster box prizes",
@@ -97,17 +97,17 @@
       {
         "name": "TCG sweepstakes",
         "ok": true,
-        "results": 12
+        "results": 6
       },
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 12
+        "results": 3
       },
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 12
+        "results": 0
       },
       {
         "name": "Target giveaways",
@@ -122,22 +122,22 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Pokémon Center lotteries",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Local card shop contests",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 20,
-    "qualifiedLeads": 20,
-    "rejectedLeads": 92,
+    "entrySearchFallbacks": 17,
+    "qualifiedLeads": 17,
+    "rejectedLeads": 130,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 20,
-      "prizeDetailsFound": 6,
+      "publisherPagesChecked": 18,
+      "prizeDetailsFound": 4,
       "startDatesFound": 1,
-      "endDatesFound": 1,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 92,
+      "endDatesFound": 0,
+      "prizeImagesFound": 5,
+      "rejectedFalsePositives": 130,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 37,
-        "successfulQueries": 37,
-        "resultLinks": 341,
+        "requests": 60,
+        "successfulQueries": 60,
+        "resultLinks": 559,
         "errors": 0,
-        "bingRequests": 37,
+        "bingRequests": 60,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-11-30T01:13:35.370Z",
+    "checkedAt": "2026-11-30T10:13:06.560Z",
     "sources": [
       "TCG Drop Radar"
     ],
