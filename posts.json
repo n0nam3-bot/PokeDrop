@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-11-29T11:11:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Champions Celebration Brings Eight Legendary Raid Bosses to Pokémon GO",
+  "summary": "Get the Pokémon GO Champions Celebration raid lineup, Special Background dates, GO Pass bonuses, and steps to unlock Professor Willow's outfit in Pokémon Champions.",
+  "source": "Pokémon GO Hub",
+  "publisherUrl": "https://pokemongohub.net",
+  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/",
+  "imageUrls": [
+   {
+    "url": "https://pokemongohub.net/wp-content/uploads/2025/04/cst-me-300x300.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "MeteorAsh15"
+   },
+   {
+    "url": "https://db.pokemongohub.net/images/items/raid-tier-1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Raid Egg (1-Star) icon"
+   },
+   {
+    "url": "https://db.pokemongohub.net/images/items/raid-tier-3.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Raid Egg (3-Star) icon"
+   },
+   {
+    "url": "https://db.pokemongohub.net/images/items/raid-tier-5.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Raid Egg (5-Star) icon"
+   },
+   {
+    "url": "https://db.pokemongohub.net/images/items/candy.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Candy icon"
+   },
+   {
+    "url": "https://db.pokemongohub.net/images/items/xp.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "XP icon"
+   }
+  ],
+  "imageLookupAt": "2026-11-26T12:04:09.986Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/",
+  "thumbUrl": "",
+  "siteUrl": "https://pokemongohub.net",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-26T12:04:09.986Z",
+  "productLookupVersion": 7
+ },
+ {
   "date": "2026-11-29T05:44:00.000Z",
   "cat": "Release",
   "title": "[Pokémon Card Game] Triple Slowpoke Cup Battle Report! Reviewing a Special-Rule 3-Player Team Tournament with 'Cynthia's Garchomp ex' and Meta Analysis",
@@ -19,7 +75,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/masax_12/n/neab6e36efe9e?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.fBPtbxPi3Y7AfWp0ueoaJg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -45,6 +100,68 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-29T18:59:09.291Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.fBPtbxPi3Y7AfWp0ueoaJg&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-11-29T00:42:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Fans Can Get a Free Gift, But There's a Catch",
+  "summary": "Pokémon fans are being given a special gift based on the franchise's starter Pokémon, but not all fans will be able to claim it.",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/pokemon-center-free-starter-stickers-japan/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-center-sticker-set-starters-japan.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A happy Squirtle from the Pokemon anime"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-tcg-psa-mega-hyper-rare-grading.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Mega Darkrai ex Mega Hyper Rare from the Pokemon TCG"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-center-japan-stickers.jpg?q=49&fit=crop&w=528&h=374&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A set of Pokemon stickers being given away by Japanese Pokemon Center stores"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-anniversary-collaboration-duolingo.jpg?q=49&fit=crop&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pikachu from the Pokemon anime"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/09/pokemon-100-thieves-pikachu-bulbasaur-charmander-squirtle-chairs.jpg?q=49&fit=crop&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-100-thieves-pikachu-bulbasaur-charmander-squirtle-chairs"
+   }
+  ],
+  "imageLookupAt": "2026-11-30T01:13:24.518Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/pokemon-center-free-starter-stickers-japan/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ghiSFZ_ezr1-30RK8RES3Q&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-30T01:13:24.518Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -163,21 +280,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-officially-returns-to-johto-in-new-2027-release/ar-AA2iuqDU",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.5GLkpYYi7rgBAGq_qVEmLQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-29T18:59:09.293Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-28T19:45:28.000Z",
@@ -207,217 +312,8 @@
  {
   "date": "2026-11-28T18:59:00.000Z",
   "cat": "Deals",
-  "title": "Pokémon TCG Mega Forces Tins are under market price at Amazon - save nearly $15",
-  "summary": "TL;DR: The Pokémon TCG Mega Forces Tin is on sale for $35.16 at Amazon, down from its $49.99 list price. The Pokémon TCG Mega Forces Tins only came out a few months ago, but in what turns out to be ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/nov-29-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/04YhIUd9UFIRmJZhGnRgaIF/hero-image.fill.size_1248x702.v1795942752.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "All three Pokémon TCG: Mega Forces Tin (Mega Darkrai ex, Mega Zeraora ex, and Mega Dragonite ex), on a black background with orange and purple dots"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/04YhIUd9UFIRmJZhGnRgaIF/images-2.fill.size_195x256.v1795942752.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: Mega Forces Tin (Mega Darkrai ex edition)"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/07zbRQNOa4BI7S52mJXgMb6/hero-image.fill.size_220x133.v1789976069.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: Mega Moonlit — Mega Clefable ex Tin on a green, orange, and red background"
-   }
-  ],
-  "imageLookupAt": "2026-11-29T10:48:41.515Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/nov-29-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.LVRQeTrUjcVl0Nb7ubV3EA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-29T10:48:41.515Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-11-28T18:59:00.000Z",
-  "cat": "Deals",
-  "title": "The best Cyber Monday trading card deals: Pokémon, Magic: The Gathering, Yu-Gi-Oh!, and more on sale",
-  "summary": "With Black Friday here at last, Amazon has unleashed some of its biggest trading card discounts of the year, with prices on select Pokémon, Magic: The Gathering, and Yu-Gi-Oh! products dropping to new ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/cyber-monday-best-trading-card-deals-2026",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/hero-image.fill.size_1248x702.v1795939022.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: 30th Celebration Tech Sticker Collection and Magic The Gathering: Marvel Super Heroes Play Booster Box on a purple, red, and purple background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-9.fit_lim.size_123x133.v1795939022.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon TCG: Mega Evolution&mdash;Pitch Black Booster Bundle"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-8.fit_lim.size_152x133.v1795939022.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Magic The Gathering: Marvel Super Heroes Play Booster Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-9.fill.size_236x256.v1795939022.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon TCG: Mega Evolution&mdash;Pitch Black Booster Bundle"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-8.fill.size_256x225.v1795939022.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Magic The Gathering: Marvel Super Heroes Play Booster Box on a white background"
-   }
-  ],
-  "imageLookupAt": "2026-11-29T10:48:41.688Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/cyber-monday-best-trading-card-deals-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.RGwXqHdPj4Ek-mJzSn4gxg&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://mashable.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-29T10:48:41.688Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1
- },
- {
-  "date": "2026-11-28T18:59:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG Destined Rivals ETB is $50 off at Walmart this Black Friday - now well under market price",
-  "summary": "As of Nov. 29, the Pokémon TCG Destined Rivals Elite Trainer Box is on sale for $99.86 at Walmart, with a third of its $149.99 list price wiped away. The $50.13 discount comes courtesy of marketplace ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/nov-29-pokemon-tcg-destined-rivals-booster-bundle-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/061xJsyAeqfT73KYV0MG2MH/hero-image.fill.size_1248x702.v1795946393.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box and the Wobbuffet on a navy blue background with purple and blue dots"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/061xJsyAeqfT73KYV0MG2MH/images-1.fill.size_256x244.v1795945471.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG's Destined Rivals Elite Trainer Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/06AbJBLc8UX6ZSW6BTOL7sf/hero-image.fill.size_220x133.v1789470777.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box on a green, orange, and red background"
-   }
-  ],
-  "imageLookupAt": "2026-11-29T18:59:09.294Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/nov-29-pokemon-tcg-destined-rivals-booster-bundle-deal",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.G2RPhlb3wKIbFUP7Ug9ubQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-29T18:59:09.294Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-11-28T18:59:00.000Z",
-  "cat": "Deals",
   "title": "The best Cyber Monday Pokémon deals: Save on 30th Celebration, Delta Reign, and more",
-  "summary": "If you're a Pokémon TCG collector who's hoping to catch up on the Delta Reign expansion with more packs for less this Black Friday, the price for this huge 36-pack Booster Display Box has been knocked ...",
+  "summary": "The sale carries on until the end of Cyber Monday on Nov. 30, and we've rounded up the best Pokémon deals currently available across Amazon and other retailers, covering everything from Elite Trainer ...",
   "source": "Mashable",
   "publisherUrl": "https://mashable.com",
   "sourceUrl": "https://mashable.com/life/cyber-monday-best-pokemon-deals-2026",
@@ -486,6 +382,207 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-11-28T18:59:00.000Z",
+  "cat": "Deals",
+  "title": "The Pokémon TCG Destined Rivals ETB is $50 off at Walmart this Black Friday - now well under market price",
+  "summary": "As of Nov. 29, the Pokémon TCG Destined Rivals Elite Trainer Box is on sale for $99.86 at Walmart, with a third of its $149.99 list price wiped away. The $50.13 discount comes courtesy of marketplace ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/nov-29-pokemon-tcg-destined-rivals-booster-bundle-deal",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/061xJsyAeqfT73KYV0MG2MH/hero-image.fill.size_1248x702.v1795946393.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box and the Wobbuffet on a navy blue background with purple and blue dots"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/061xJsyAeqfT73KYV0MG2MH/images-1.fill.size_256x244.v1795945471.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG's Destined Rivals Elite Trainer Box on a white background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/06AbJBLc8UX6ZSW6BTOL7sf/hero-image.fill.size_220x133.v1789470777.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box on a green, orange, and red background"
+   }
+  ],
+  "imageLookupAt": "2026-11-29T18:59:09.294Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/nov-29-pokemon-tcg-destined-rivals-booster-bundle-deal",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.G2RPhlb3wKIbFUP7Ug9ubQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Walmart",
+    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market"
+   }
+  ],
+  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20destined%20rivals%20black%20friday%20well%20under%20market",
+  "productSearchRetailer": "Walmart",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-11-29T18:59:09.294Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-11-28T18:59:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon TCG Mega Forces Tins are under market price at Amazon - save nearly $15",
+  "summary": "TL;DR: The Pokémon TCG Mega Forces Tin is on sale for $35.16 at Amazon, down from its $49.99 list price. The Pokémon TCG Mega Forces Tins only came out a few months ago, but in what turns out to be ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/nov-29-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/04YhIUd9UFIRmJZhGnRgaIF/hero-image.fill.size_1248x702.v1795942752.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "All three Pokémon TCG: Mega Forces Tin (Mega Darkrai ex, Mega Zeraora ex, and Mega Dragonite ex), on a black background with orange and purple dots"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/04YhIUd9UFIRmJZhGnRgaIF/images-2.fill.size_195x256.v1795942752.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: Mega Forces Tin (Mega Darkrai ex edition)"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/07zbRQNOa4BI7S52mJXgMb6/hero-image.fill.size_220x133.v1789976069.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG: Mega Moonlit — Mega Clefable ex Tin on a green, orange, and red background"
+   }
+  ],
+  "imageLookupAt": "2026-11-29T10:48:41.515Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/nov-29-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20forces%20tins%20under%20market%20save%20nearly",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-11-29T10:48:41.515Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.LVRQeTrUjcVl0Nb7ubV3EA&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-11-28T18:59:00.000Z",
+  "cat": "Deals",
+  "title": "The best Cyber Monday trading card deals: Pokémon, Magic: The Gathering, Yu-Gi-Oh!, and more on sale",
+  "summary": "With Black Friday here at last, Amazon has unleashed some of its biggest trading card discounts of the year, with prices on select Pokémon, Magic: The Gathering, and Yu-Gi-Oh! products dropping to new ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/cyber-monday-best-trading-card-deals-2026",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/hero-image.fill.size_1248x702.v1795939022.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG: 30th Celebration Tech Sticker Collection and Magic The Gathering: Marvel Super Heroes Play Booster Box on a purple, red, and purple background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-9.fit_lim.size_123x133.v1795939022.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG: Mega Evolution&mdash;Pitch Black Booster Bundle"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-8.fit_lim.size_152x133.v1795939022.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Magic The Gathering: Marvel Super Heroes Play Booster Box on a white background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-9.fill.size_236x256.v1795939022.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG: Mega Evolution&mdash;Pitch Black Booster Bundle"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03GqDRNG2EsZFfXAs2P20gw/images-8.fill.size_256x225.v1795939022.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Magic The Gathering: Marvel Super Heroes Play Booster Box on a white background"
+   }
+  ],
+  "imageLookupAt": "2026-11-29T10:48:41.688Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/cyber-monday-best-trading-card-deals-2026",
+  "siteUrl": "https://mashable.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-29T10:48:41.688Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 1,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RGwXqHdPj4Ek-mJzSn4gxg&pid=News&w=480&h=360&c=14"
+ },
+ {
   "date": "2026-11-28T17:32:00.000Z",
   "cat": "Rare Drop",
   "title": "30th Anniversary Lugia Reprint Plummets, Booster Boxes Also Trending Down - This Week's Pokémon Card News 11/23-11/29",
@@ -523,7 +620,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://note.com/rokusandaya/n/n9c358b492c04?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.161mY-H3gXzL2qgdlz489w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -551,7 +647,8 @@
   "productLookupAt": "2026-11-29T18:59:09.295Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.161mY-H3gXzL2qgdlz489w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-28T16:00:00.000Z",
@@ -597,12 +694,12 @@
  },
  {
   "date": "2026-11-28T13:35:12.000Z",
-  "cat": "Restock",
+  "cat": "Promo",
   "title": "Pokémon brings back Gold & Silver with 8 delicious new releases coming January",
   "summary": "Pokémon Gold & Silver fans will be able to express their love for the Johto region to others in 2027 through eight new Valentine's Day releases.",
   "source": "Comic Book Resources on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-brings-back-gold-silver-with-8-delicious-new-releases-coming-january/ar-AA2isQYs",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-brings-back-gold-silver-with-8-delicious-new-releases-coming-january/ar-AA2isQYs",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.3prNnP8JFG_X_t7vEqmVRA&pid=News&w=480&h=360&c=14",
@@ -614,7 +711,7 @@
   "imageLookupAt": "2026-11-29T10:48:41.924Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-brings-back-gold-silver-with-8-delicious-new-releases-coming-january/ar-AA2isQYs",
+  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-brings-back-gold-silver-with-8-delicious-new-releases-coming-january/ar-AA2isQYs",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.3prNnP8JFG_X_t7vEqmVRA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-29T10:48:41.924Z",
@@ -681,7 +778,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://finance.yahoo.com/small-business/articles/colorado-couple-allegedly-stole-180k-183000755.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ef5ZuDPCGOYPQknQ397qoQ&pid=News&w=480&h=360&c=14",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tg7PwQPJ6tqddLaPMeVxsg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-28T21:10:19.298Z",
   "productLookupVersion": 7
@@ -756,6 +853,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-gb/gaming/the-pokemon-company/crazyrussianhacker-hits-charizard-chase-in-pok%C3%A9mon-obsidian-flame-box/vi-AA2iqiQA",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.CZ4fbztYToCTdIlSW7Xfhw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -774,8 +872,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-28T21:10:19.299Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.CZ4fbztYToCTdIlSW7Xfhw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-28T07:41:12.000Z",
@@ -838,7 +935,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/ccl_advance_note/n/n4c29f0ce0288?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9uM8XSygI_iUWLrbJLZMuw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -866,7 +962,8 @@
   "productLookupAt": "2026-11-29T18:59:09.795Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9uM8XSygI_iUWLrbJLZMuw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-28T03:18:00.000Z",
@@ -918,11 +1015,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/anime/news/pokemon-anime-confirms-2027-return-after-longest-hiatus-in-30-years/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.pxXJ7gkTFwdUKrVZc1Y1eA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-28T21:10:19.299Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.pxXJ7gkTFwdUKrVZc1Y1eA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-28T02:31:00.000Z",
@@ -944,7 +1041,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/honest_hound8794/n/n1b5f18efb1c9?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.LvaYi_hMoKSGzamh5Lkbig&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -972,7 +1068,8 @@
   "productLookupAt": "2026-11-29T18:59:10.040Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.LvaYi_hMoKSGzamh5Lkbig&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-28T02:12:37.000Z",
@@ -1411,13 +1508,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDFVRnFGNl92cEEwWWZ4Y2lPaVJHQ3hDTFBScmt3TnB0SU9QTjk1ZUFYVW9TTGs5Q2FXNTFGRFE1eUFjdjkzTmlySmtKd1BoMGdqY1JoOWQwNTg4LThkbU1LWUdCMl9ObGZES2tYemNabFl4cjNTSWY0Y0poMG50VU5GUk13TlVlWjZoY3pWV0RiZVRRVW9tSl9tNTJwUEJ4SC1KRWM3b2pPU2ZGbVczTENjSjNDQm5TeHh2SmhyNnpQMEhKTndldm9wMXE?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -1436,9 +1526,7 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-29T10:48:42.705Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-27T13:44:00.000Z",
@@ -1804,10 +1892,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://finalweapon.net/2026/11/27/pokemon-anime-new-season-october-2027/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.HniU5Y8M9Xkast_ZA1_xOQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-27T22:14:21.083Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.HniU5Y8M9Xkast_ZA1_xOQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-27T09:29:00.000Z",
@@ -1885,11 +1973,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-s-anime-officially-announces-2027-update-leaving-its-future-in-jeopardy/ar-AA2iptgc",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.M3-cXr-7Dch-CR6lA3YJsw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-28T13:25:26.228Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.M3-cXr-7Dch-CR6lA3YJsw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-27T08:48:26.000Z",
@@ -1904,21 +1992,9 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV29wSWpRcFMtZW50WUNVUjNFbFRaYkpqbmRESktIUUpQYzlrQUpueG94Q25ZNnhKVFBuOTRHQnJoWl9wMzJMSE5CUlRrOUVZMzlKbHRTLUh1MkpuTVp5TnJuZGZuNktjQllZM2lETlAwTFU3RFVZalFHaElLSG04cndCU28tMEZlazVBcw?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-29T10:48:42.762Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-27T08:28:36.000Z",
@@ -1964,7 +2040,7 @@
  },
  {
   "date": "2026-11-27T08:21:00.000Z",
-  "cat": "Restock",
+  "cat": "Deals",
   "title": "Pokémon officially sets 2027 anime comeback to launch with Winds and Waves",
   "summary": "If you haven't kept up with the Pokémon anime for a while, then you may not recognize most of the cast of Horizons. The show first aired in 2023 and replaced the iconic trio of Ash, Brock, and Misty ...",
   "source": "Polygon",
@@ -2031,21 +2107,9 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYenROLUpMQ1dMQW9zMlRLMXlialhGSGpQMzUxZ19PYmw5R2s5amc0OHdiU3F5eU9xVFc4djYzWk5SVTY5WG9qOXVpd2NiSDczc3F1eEpzc1ZLOTRoaWhDM1VsblpQOUxtNGc?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-29T10:48:43.014Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-27T07:48:00.000Z",
@@ -2298,7 +2362,7 @@
  },
  {
   "date": "2026-11-27T06:55:00.000Z",
-  "cat": "Restock",
+  "cat": "Release",
   "title": "Colorado couple posed as Walmart vendor to steal $40K in Pokémon, sports cards, indictment alleges",
   "summary": "Levi Barela and Sophia Leclair also stole trailers from storage yards in Weld, Arapahoe and Summit counties, for a total of $180K stolen, according to the indictment.",
   "source": "The Denver Post",
@@ -2386,6 +2450,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.inyourarea.co.uk/news/families-invited-to-connect-and-learn-together-at-special-pokemon-card-sessions",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4-5H4UZwU5d9TjTr2BP9YA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.inyourarea.co.uk",
   "productSearchLinks": [
    {
@@ -2406,8 +2471,7 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-27T22:14:22.333Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4-5H4UZwU5d9TjTr2BP9YA&pid=News&w=480&h=360&c=14"
+  "productPageChecks": 1
  },
  {
   "date": "2026-11-27T04:57:00.000Z",
@@ -3219,6 +3283,35 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.fcZvJ-Wi0KnErKpXHbB4CQ&pid=News&w=480&h=360&c=14"
  },
  {
+  "date": "2026-11-26T18:13:06.000Z",
+  "cat": "Restock",
+  "title": "Nintendo Issues New Official Statement on Metroid Dread Restock",
+  "summary": "Nintendo Issues New Official Statement on Metroid Dread Restock GameRant",
+  "source": "GameRant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LVkZWZUk5NmZpZzhMWVRmbjYxUXFwRWtWbTJBU3lqc2dsUHVWR0s0WWg2T0gwUnEwSTE5ZE0yUnUtaHdQVVBBcWJDVVlNMDBIUERNVzZDcnE5dUJ3dTduRTBn?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-11-30T01:13:24.519Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LVkZWZUk5NmZpZzhMWVRmbjYxUXFwRWtWbTJBU3lqc2dsUHVWR0s0WWg2T0gwUnEwSTE5ZE0yUnUtaHdQVVBBcWJDVVlNMDBIUERNVzZDcnE5dUJ3dTduRTBn?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-30T01:13:24.519Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-11-26T17:53:00.000Z",
   "cat": "Release",
   "title": "[Free] Got Pokémon Cards at a Convenience Store This Morning! Even as an Adult, I Want to Keep That Feeling of Excitement Alive.",
@@ -3300,11 +3393,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66130867/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5ddmKJjzz1Rk_5CZNZY3vg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-25T01:14:27.492Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.5ddmKJjzz1Rk_5CZNZY3vg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-26T16:00:00.000Z",
@@ -3326,11 +3419,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66130787/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rmUyxkUpL1tYUiZO62ZLMg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-11-27T22:14:23.298Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rmUyxkUpL1tYUiZO62ZLMg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-26T16:00:00.000Z",
@@ -3930,6 +4023,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.si.com/collectibles/2026-black-friday-cyber-monday-cards-collectibles-deal-sales-tracker",
+  "thumbUrl": "",
   "siteUrl": "https://www.si.com",
   "productSearchLinks": [
    {
@@ -3950,8 +4044,7 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-26T21:48:39.882Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "thumbUrl": ""
+  "productPageChecks": 1
  },
  {
   "date": "2026-11-26T04:57:00.000Z",
@@ -4389,62 +4482,6 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.xYW-sOaA0v3gE1V0Tb8uXQ&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-11-25T21:19:00.000Z",
-  "cat": "Promo",
-  "title": "Pokémon Champions Celebration Brings Eight Legendary Raid Bosses to Pokémon GO",
-  "summary": "Get the Pokémon GO Champions Celebration raid lineup, Special Background dates, GO Pass bonuses, and steps to unlock Professor Willow's outfit in Pokémon Champions.",
-  "source": "Pokémon GO Hub",
-  "publisherUrl": "https://pokemongohub.net",
-  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/",
-  "imageUrls": [
-   {
-    "url": "https://pokemongohub.net/wp-content/uploads/2025/04/cst-me-300x300.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "MeteorAsh15"
-   },
-   {
-    "url": "https://db.pokemongohub.net/images/items/raid-tier-1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Raid Egg (1-Star) icon"
-   },
-   {
-    "url": "https://db.pokemongohub.net/images/items/raid-tier-3.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Raid Egg (3-Star) icon"
-   },
-   {
-    "url": "https://db.pokemongohub.net/images/items/raid-tier-5.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Raid Egg (5-Star) icon"
-   },
-   {
-    "url": "https://db.pokemongohub.net/images/items/candy.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Candy icon"
-   },
-   {
-    "url": "https://db.pokemongohub.net/images/items/xp.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "XP icon"
-   }
-  ],
-  "imageLookupAt": "2026-11-26T12:04:09.986Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/",
-  "thumbUrl": "",
-  "siteUrl": "https://pokemongohub.net",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-26T12:04:09.986Z",
-  "productLookupVersion": 7
- },
- {
   "date": "2026-11-25T20:15:47.000Z",
   "cat": "Rare Drop",
   "title": "Black Friday Trading Card Roundup: Pokémon Events, Topps and Panini Exclusive Drops",
@@ -4457,13 +4494,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSzVQck9zd19KbnU3SGk2RlFGNUJ6NTJCRU51T3VlOFp0X0REcW9wUVN3NE5yeHlEN2xnelZuWTJOcmF1ZV9ZbUY2Y2dLVDBXYjlZdWZKbDhBbHhGX3dRN1J3TkhMUThVX0EyektKbkNXZ3lLRlFxbUc4VHJJQ3d2aFFNc3JaX2dtaUthd1ZzbUoyaVBBNWdkNzJWVHl5TVMzd0Zpd3ZIV0RQc3NLLTFya1VIWVVPYWZJZlBKM251a2JOdDQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -4482,9 +4512,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-11-29T10:48:43.617Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-11-25T20:08:00.000Z",
@@ -4535,6 +4563,35 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Q4gS29cGVP6sNf-JZgGGDw&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-11-25T19:50:12.000Z",
+  "cat": "Restock",
+  "title": "Digimon Officially Drops Brand-New Free Game Available Now",
+  "summary": "Digimon Officially Drops Brand-New Free Game Available Now Comic Book Resources",
+  "source": "Comic Book Resources",
+  "publisherUrl": "https://www.cbr.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16S2RxdjNLeFpZQ3N6N0t6eTFrYmJ6MEJRT05hQUdvOXh1ZFhKbXZaWEJ6bURJMWcwY3JZTXF6R3ZCTWVqVEd1NzNIUE5PWjNvM19sYmJiREJkS0hLUnRLVzYyd2NDVWVBRjFJSld6TQ?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-11-30T01:13:24.519Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16S2RxdjNLeFpZQ3N6N0t6eTFrYmJ6MEJRT05hQUdvOXh1ZFhKbXZaWEJ6bURJMWcwY3JZTXF6R3ZCTWVqVEd1NzNIUE5PWjNvM19sYmJiREJkS0hLUnRLVzYyd2NDVWVBRjFJSld6TQ?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-11-30T01:13:24.519Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-11-25T18:53:00.000Z",
@@ -5290,7 +5347,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.02ERdexp_6aWLXQ9X0MJoQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.walmart.com",
   "productUrl": "https://www.walmart.com/ip/POKEMON-30TH-ANNIVERSARY-D7-4PK-TIN/21029102792?conditionGroupCode=4",
   "productRetailer": "Walmart",
@@ -5316,7 +5372,8 @@
   "productLookupAt": "2026-11-26T02:58:26.010Z",
   "productLookupVersion": 7,
   "productPageChecks": 2,
-  "productVerifiedAt": "2026-11-26T02:58:26.010Z"
+  "productVerifiedAt": "2026-11-26T02:58:26.010Z",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.02ERdexp_6aWLXQ9X0MJoQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-11-25T04:12:18.000Z",
@@ -5763,134 +5820,5 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.2YkHblnpTzeKgvRYXbXM-A&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-11-25T00:00:00.000Z",
-  "cat": "Deals",
-  "title": "How YouTube, LEGO, Pokémon, and McDonald's are winning with Gen Alpha",
-  "summary": "Enduring brand relevance with Gen Alpha means listening to what children want and how they want to feel and baking that into the core of the brand experience ...",
-  "source": "Yahoo",
-  "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.yahoo.com/lifestyle/articles/youtube-lego-pok-mon-mcdonalds-080000160.html",
-  "imageUrls": [
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/744d66352ddedcce67aad1a3c13d7b47913c19f38f0c2c38ce9bb3bc1dfeba56/lightyear_networkapi/resizefill_h100%3Bquality_100%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2022-08%2Fea9096e0-2945-11ed-bfaf-dcd7217ac51c",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Creative Bloq"
-   },
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/d570c3b4241c45919e5fae6e4aa37807a72a1a32b06c2d414a83599d57bf6f4b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcreative_bloq_161%2Fa450ef131f4c730beffb5aab690c6dd9.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Children sitting in a group."
-   },
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/30904ff69e91644cf300ff6de8e6458457c06063f28b65aa61b48671245d7568/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcreative_bloq_161%2F15cf6d8eecc4e44e6af0e0023857619a.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "YouTube logo"
-   },
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/85056c2635f53a7d6ce31f1b1d3cae4820066c2cd33cb7d5494f76dd75a5e044/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcreative_bloq_161%2Fb367072ba410088be36c64b2b55e5369.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "McDonald's sign"
-   },
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/8879b31585951c185f7df59b7f0008c90c404876669989dc080f3acd88f10aef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcreative_bloq_161%2Fefab5bb24d4dfffe74b56f47f127be36.gif",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Lego Pokemon sets"
-   }
-  ],
-  "imageLookupAt": "2026-11-25T20:02:13.007Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.yahoo.com/lifestyle/articles/youtube-lego-pok-mon-mcdonalds-080000160.html",
-  "siteUrl": "https://www.creativebloq.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-25T20:02:13.007Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.GtC22BbQIoWETUPMaZ3yCQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-11-24T23:34:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Savings, Stocks, and Pokémon Cards: Where and How Much to Allocate Your Money",
-  "summary": "Before deciding \"what to buy,\" decide \"where to put it.\" Here is an allocation map for your future self ten years down the road.Introduction: Savings bring anxiety, stocks feel scary, and Pokémon ...",
-  "source": "note",
-  "publisherUrl": "https://note.com",
-  "sourceUrl": "https://note.com/shoukinopokeka/n/n05cf68e2f332?hl=en",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.jBCxXVttvkSn19gjIVDJTA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Savings, Stocks, and Pokémon Cards: Where and How Much to Allocate Your Money"
-   }
-  ],
-  "imageLookupAt": "2026-11-26T02:58:27.253Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://note.com/shoukinopokeka/n/n05cf68e2f332?hl=en",
-  "siteUrl": "https://note.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20savings%20stocks%20much%20allocate%20money%20deciding%20decide"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20savings%20stocks%20much%20allocate%20money%20deciding%20decide"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20savings%20stocks%20much%20allocate%20money%20deciding%20decide"
-   }
-  ],
-  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20savings%20stocks%20much%20allocate%20money%20deciding%20decide",
-  "productSearchRetailer": "Target",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-11-26T02:58:27.253Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.jBCxXVttvkSn19gjIVDJTA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-11-24T22:52:15.000Z",
-  "cat": "Deals",
-  "title": "Camarillo Man Punched, Robbed of Pokémon Cards at Vons Lot",
-  "summary": "Camarillo Man Punched, Robbed of Pokémon Cards at Vons Lot Hoodline",
-  "source": "Hoodline",
-  "publisherUrl": "https://hoodline.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWxiSG9wOEFOWHoxcGJTTU9oNVZ2ZDF4UjdXUDh6MXE1dHZ5YmhUQnVyUDNHTjFJTWVTai1fWXZYeHlhMTVBM2VKWmlwMy1mS1dDaUdDdDAzdTZRNmxfRDlSM3dLS1Q5Qzc4Y1JrWGxRTEo5M1BTSGo5akt1cE5MLW1lZlYxZGxkY1FWQkw5Y0Z2eUhRTndadWY5Q1RSMG54T0V2OA?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-11-25T01:14:23.965Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWxiSG9wOEFOWHoxcGJTTU9oNVZ2ZDF4UjdXUDh6MXE1dHZ5YmhUQnVyUDNHTjFJTWVTai1fWXZYeHlhMTVBM2VKWmlwMy1mS1dDaUdDdDAzdTZRNmxfRDlSM3dLS1Q5Qzc4Y1JrWGxRTEo5M1BTSGo5akt1cE5MLW1lZlYxZGxkY1FWQkw5Y0Z2eUhRTndadWY5Q1RSMG54T0V2OA?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-11-25T01:14:23.965Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
  }
 ]
