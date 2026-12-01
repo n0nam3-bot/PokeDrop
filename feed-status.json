@@ -1,32 +1,30 @@
 {
   "schemaVersion": 1,
-  "state": "partial",
+  "state": "ok",
   "news": {
     "sourceCount": 5,
-    "sourcesResponded": 3,
-    "searchResults": 142,
+    "sourcesResponded": 5,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
-        "ok": false,
-        "results": 0,
-        "error": "HTTP 429"
+        "ok": true,
+        "results": 12
       },
       {
         "name": "Deals",
         "ok": true,
-        "results": 57
+        "results": 12
       },
       {
         "name": "Rare Drop",
         "ok": true,
-        "results": 73
+        "results": 12
       },
       {
         "name": "Release",
-        "ok": false,
-        "results": 0,
-        "error": "HTTP 429"
+        "ok": true,
+        "results": 12
       },
       {
         "name": "Promo",
@@ -37,19 +35,19 @@
     "itemImageDiscovery": {
       "version": 7,
       "pagesChecked": 20,
-      "itemsWithImages": 83,
+      "itemsWithImages": 91,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 56,
-      "productSearchLinksAvailable": 56,
-      "productPagesMissing": 64,
-      "productDetailPagesChecked": 10,
+      "retailerSearchFallbacks": 50,
+      "productSearchLinksAvailable": 50,
+      "productPagesMissing": 70,
+      "productDetailPagesChecked": 8,
       "imageErrors": 0,
       "search": {
-        "requests": 90,
-        "successfulQueries": 90,
-        "resultLinks": 866,
+        "requests": 66,
+        "successfulQueries": 66,
+        "resultLinks": 625,
         "errors": 0,
-        "bingRequests": 90,
+        "bingRequests": 66,
         "duckDuckGoRequests": 0
       }
     }
@@ -57,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 178,
-    "uniqueLeads": 141,
+    "searchResults": 177,
+    "uniqueLeads": 119,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 22,
+    "entryLookupsThisRun": 19,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -74,7 +72,7 @@
       {
         "name": "TCG raffles",
         "ok": true,
-        "results": 10
+        "results": 12
       },
       {
         "name": "Pokémon card giveaways",
@@ -84,12 +82,12 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 0
+        "results": 4
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -104,12 +102,12 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 2
+        "results": 12
       },
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 0
+        "results": 12
       },
       {
         "name": "Target giveaways",
@@ -124,7 +122,7 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Best Buy giveaways",
@@ -134,22 +132,22 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 4
+        "results": 11
       },
       {
         "name": "Pokémon Center lotteries",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Local card shop contests",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 50
+        "results": 12
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -157,34 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 21,
-    "qualifiedLeads": 21,
-    "rejectedLeads": 120,
+    "entrySearchFallbacks": 18,
+    "qualifiedLeads": 18,
+    "rejectedLeads": 101,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 22,
-      "prizeDetailsFound": 3,
+      "publisherPagesChecked": 19,
+      "prizeDetailsFound": 7,
       "startDatesFound": 0,
-      "endDatesFound": 0,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 120,
+      "endDatesFound": 1,
+      "prizeImagesFound": 8,
+      "rejectedFalsePositives": 101,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 142,
-        "successfulQueries": 142,
-        "resultLinks": 1374,
+        "requests": 74,
+        "successfulQueries": 74,
+        "resultLinks": 705,
         "errors": 0,
-        "bingRequests": 142,
+        "bingRequests": 74,
         "duckDuckGoRequests": 0
       }
     }
   },
-  "failures": [
-    "Restock: HTTP 429",
-    "Release: HTTP 429"
-  ],
+  "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-11-30T23:31:34.924Z",
+    "checkedAt": "2026-12-01T13:58:37.536Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -195,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 9,
     "withImage": 9,
-    "newsImagesAdded": 10
+    "newsImagesAdded": 0
   }
 }
