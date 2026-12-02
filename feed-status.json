@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 129,
     "sources": [
       {
         "name": "Restock",
@@ -14,7 +14,7 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 12
+        "results": 82
       },
       {
         "name": "Rare Drop",
@@ -24,7 +24,7 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Promo",
@@ -35,32 +35,32 @@
     "itemImageDiscovery": {
       "version": 7,
       "pagesChecked": 20,
-      "itemsWithImages": 91,
+      "itemsWithImages": 74,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 50,
-      "productSearchLinksAvailable": 50,
-      "productPagesMissing": 70,
-      "productDetailPagesChecked": 8,
+      "retailerSearchFallbacks": 49,
+      "productSearchLinksAvailable": 49,
+      "productPagesMissing": 71,
+      "productDetailPagesChecked": 12,
       "imageErrors": 0,
       "search": {
-        "requests": 66,
-        "successfulQueries": 66,
-        "resultLinks": 625,
+        "requests": 80,
+        "successfulQueries": 78,
+        "resultLinks": 676,
         "errors": 0,
-        "bingRequests": 66,
-        "duckDuckGoRequests": 0
+        "bingRequests": 79,
+        "duckDuckGoRequests": 1
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 177,
-    "uniqueLeads": 119,
+    "searchResults": 179,
+    "uniqueLeads": 140,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 19,
+    "entryLookupsThisRun": 25,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -72,12 +72,12 @@
       {
         "name": "TCG raffles",
         "ok": true,
-        "results": 12
+        "results": 10
       },
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 11
+        "results": 25
       },
       {
         "name": "Pokémon card raffles",
@@ -117,12 +117,12 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 11
+        "results": 9
       },
       {
         "name": "Best Buy giveaways",
@@ -132,7 +132,7 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 11
+        "results": 4
       },
       {
         "name": "Pokémon Center lotteries",
@@ -142,12 +142,12 @@
       {
         "name": "Local card shop contests",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 18,
-    "qualifiedLeads": 18,
-    "rejectedLeads": 101,
+    "entrySearchFallbacks": 24,
+    "qualifiedLeads": 24,
+    "rejectedLeads": 116,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 19,
+      "publisherPagesChecked": 25,
       "prizeDetailsFound": 7,
-      "startDatesFound": 0,
+      "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 8,
-      "rejectedFalsePositives": 101,
+      "rejectedFalsePositives": 116,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 74,
-        "successfulQueries": 74,
-        "resultLinks": 705,
+        "requests": 120,
+        "successfulQueries": 118,
+        "resultLinks": 1056,
         "errors": 0,
-        "bingRequests": 74,
-        "duckDuckGoRequests": 0
+        "bingRequests": 119,
+        "duckDuckGoRequests": 1
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-01T13:58:37.536Z",
+    "checkedAt": "2026-12-02T12:21:32.343Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 9,
     "withImage": 9,
-    "newsImagesAdded": 0
+    "newsImagesAdded": 6
   }
 }
