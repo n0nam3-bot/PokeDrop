@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 58,
+    "searchResults": 163,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 28
       },
       {
         "name": "Deals",
@@ -24,30 +24,30 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Promo",
         "ok": true,
-        "results": 12
+        "results": 100
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
       "pagesChecked": 20,
-      "itemsWithImages": 72,
+      "itemsWithImages": 67,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 44,
-      "productSearchLinksAvailable": 44,
-      "productPagesMissing": 76,
-      "productDetailPagesChecked": 19,
+      "retailerSearchFallbacks": 42,
+      "productSearchLinksAvailable": 42,
+      "productPagesMissing": 78,
+      "productDetailPagesChecked": 16,
       "imageErrors": 0,
       "search": {
-        "requests": 76,
-        "successfulQueries": 76,
-        "resultLinks": 703,
+        "requests": 85,
+        "successfulQueries": 85,
+        "resultLinks": 786,
         "errors": 0,
-        "bingRequests": 76,
+        "bingRequests": 85,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 177,
-    "uniqueLeads": 123,
+    "searchResults": 138,
+    "uniqueLeads": 111,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 19,
+    "entryLookupsThisRun": 18,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,12 +87,12 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 4
+        "results": 0
       },
       {
         "name": "Elite Trainer Box prizes",
         "ok": true,
-        "results": 2
+        "results": 0
       },
       {
         "name": "TCG sweepstakes",
@@ -102,17 +102,17 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 12
+        "results": 4
       },
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 12
+        "results": 0
       },
       {
         "name": "Target giveaways",
         "ok": true,
-        "results": 11
+        "results": 9
       },
       {
         "name": "Walmart giveaways",
@@ -122,17 +122,17 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 11
+        "results": 8
       },
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 11
+        "results": 4
       },
       {
         "name": "Pokémon Center lotteries",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 18,
-    "qualifiedLeads": 18,
-    "rejectedLeads": 105,
+    "entrySearchFallbacks": 17,
+    "qualifiedLeads": 17,
+    "rejectedLeads": 94,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 19,
+      "publisherPagesChecked": 18,
       "prizeDetailsFound": 7,
-      "startDatesFound": 0,
+      "startDatesFound": 1,
       "endDatesFound": 1,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 105,
+      "prizeImagesFound": 6,
+      "rejectedFalsePositives": 94,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 80,
-        "successfulQueries": 80,
-        "resultLinks": 735,
+        "requests": 101,
+        "successfulQueries": 101,
+        "resultLinks": 930,
         "errors": 0,
-        "bingRequests": 80,
+        "bingRequests": 101,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-03T15:13:30.781Z",
+    "checkedAt": "2026-12-04T08:46:42.060Z",
     "sources": [
       "TCG Drop Radar"
     ],
