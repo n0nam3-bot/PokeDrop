@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-04T18:28:00.152Z",
+  "lastScanAt": "2026-12-05T01:16:25.825Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 1,
+  "retailersWithProducts": 0,
   "productsFound": 24,
-  "productsChecked": 27,
-  "productsVerified": 17,
+  "productsChecked": 24,
+  "productsVerified": 5,
   "alertsSent": 0,
   "sources": [
     {
@@ -58,10 +58,10 @@
       "retailer": "Amazon",
       "ok": true,
       "responded": true,
-      "productsFound": 12,
-      "pagesChecked": 17,
-      "method": "retailer-search",
-      "error": "Product detail page did not confirm a Pokémon TCG item"
+      "productsFound": 0,
+      "pagesChecked": 14,
+      "method": "none",
+      "error": "HTTP 503"
     },
     {
       "retailer": "Costco",
@@ -101,18 +101,18 @@
     }
   ],
   "errors": [
-    "Amazon: Product detail page did not confirm a Pokémon TCG item",
+    "Amazon: HTTP 503",
     "Walmart: Final destination is not a retailer product-detail page",
     "Costco: HTTP 429"
   ],
   "search": {
-    "requests": 37,
+    "requests": 40,
     "retailerSearchPages": 10,
-    "bingRssRequests": 9,
-    "bingHtmlRequests": 9,
-    "duckduckgoRequests": 9,
-    "successfulSearches": 1,
-    "resultLinks": 12,
+    "bingRssRequests": 10,
+    "bingHtmlRequests": 10,
+    "duckduckgoRequests": 10,
+    "successfulSearches": 0,
+    "resultLinks": 0,
     "blockedResponses": 2,
     "errors": 4
   },
