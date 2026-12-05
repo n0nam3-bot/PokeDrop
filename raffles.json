@@ -37,7 +37,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -117,7 +117,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -157,7 +157,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -197,7 +197,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -237,7 +237,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -277,7 +277,7 @@
   "status": "Closed",
   "statusNote": "Closed Sun, Nov 1, 10:00 AM ET.",
   "statusDate": "2026-11-01T15:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  },
  {
   "origin": "drop-feed",
@@ -317,46 +317,6 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Oct 28, 6:00 PM ET.",
   "statusDate": "2026-10-28T22:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-walmart-pokemon-drawing-is-open-now-closes-6pm-et",
-  "title": "Walmart Pokémon drawing is open now - closes 6pm ET",
-  "date": "2026-10-21T16:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et/",
-  "store": "Walmart",
-  "retailer": "Walmart",
-  "summary": "Five Pokémon items, free to enter, closes at 6pm ET. Enter link inside.",
-  "prize": "30th Celebration Booster Bundle",
-  "startDate": "",
-  "endDate": "2026-10-21T22:00:00.000Z",
-  "hint": "live",
-  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
-  "entryLinkLabel": "Enter the Walmart drawing",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Walmart",
-  "productName": "30th Celebration Booster Bundle",
-  "productSearchUrl": "https://www.walmart.com/search?q=30th%20Celebration%20Booster%20Bundle",
-  "productSearchRetailer": "Walmart",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704171_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "30th Celebration Booster Bundle"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Wed, Oct 21, 6:00 PM ET.",
-  "statusDate": "2026-10-21T22:00:00.000Z",
-  "lastVerifiedAt": "2026-12-05T08:44:18.833Z"
+  "lastVerifiedAt": "2026-12-05T17:42:47.372Z"
  }
 ]

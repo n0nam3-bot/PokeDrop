@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 8,
-      "itemsWithImages": 91,
+      "pagesChecked": 4,
+      "itemsWithImages": 94,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 59,
-      "productSearchLinksAvailable": 59,
-      "productPagesMissing": 61,
+      "retailerSearchFallbacks": 60,
+      "productSearchLinksAvailable": 60,
+      "productPagesMissing": 60,
       "productDetailPagesChecked": 19,
       "imageErrors": 0,
       "search": {
-        "requests": 28,
-        "successfulQueries": 28,
-        "resultLinks": 258,
+        "requests": 14,
+        "successfulQueries": 14,
+        "resultLinks": 134,
         "errors": 0,
-        "bingRequests": 28,
+        "bingRequests": 14,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 176,
-    "uniqueLeads": 124,
-    "savedLeads": 9,
-    "directEntryLinksFound": 9,
+    "searchResults": 177,
+    "uniqueLeads": 117,
+    "savedLeads": 8,
+    "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 20,
+    "entryLookupsThisRun": 15,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -137,7 +137,7 @@
       {
         "name": "Pokémon Center lotteries",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Local card shop contests",
@@ -155,41 +155,41 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 18,
-    "qualifiedLeads": 18,
-    "rejectedLeads": 106,
+    "entrySearchFallbacks": 14,
+    "qualifiedLeads": 14,
+    "rejectedLeads": 103,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 20,
-      "prizeDetailsFound": 8,
-      "startDatesFound": 2,
+      "publisherPagesChecked": 15,
+      "prizeDetailsFound": 5,
+      "startDatesFound": 1,
       "endDatesFound": 2,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 106,
+      "rejectedFalsePositives": 103,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 36,
-        "successfulQueries": 36,
-        "resultLinks": 322,
+        "requests": 18,
+        "successfulQueries": 18,
+        "resultLinks": 162,
         "errors": 0,
-        "bingRequests": 36,
+        "bingRequests": 18,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-05T08:44:18.833Z",
+    "checkedAt": "2026-12-05T17:42:47.372Z",
     "sources": [
       "TCG Drop Radar"
     ],
     "alertPostsSeen": 14,
     "newEvents": 0,
-    "events": 9,
+    "events": 8,
     "open": 0,
     "upcoming": 0,
-    "withEntryLink": 9,
-    "withImage": 9,
+    "withEntryLink": 8,
+    "withImage": 8,
     "newsImagesAdded": 0
   }
 }
