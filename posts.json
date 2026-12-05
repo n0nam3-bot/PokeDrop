@@ -1,5 +1,92 @@
 [
  {
+  "date": "2026-12-05T14:30:00.000Z",
+  "cat": "Deals",
+  "title": "Woman finds three layered price stickers on a GameStop Pokémon box during Black Friday sale. The price allegedly went up from $84.99 to $99.99",
+  "summary": "She was told that prices change every two weeks ...",
+  "source": "Operation Sports on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/woman-finds-three-layered-price-stickers-on-a-gamestop-pok%C3%A9mon-box-during-black-friday-sale-the-price-allegedly-went-up-from-8499-to-9999/ar-AA2iVR43",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.GGM-XQW8Ks8uiz-KXjXhow&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Woman finds three layered price stickers on a GameStop Pokémon box during Black Friday sale. The price allegedly went up from $84.99 to $99.99"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:46.110Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/woman-finds-three-layered-price-stickers-on-a-gamestop-pok%C3%A9mon-box-during-black-friday-sale-the-price-allegedly-went-up-from-8499-to-9999/ar-AA2iVR43",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.GGM-XQW8Ks8uiz-KXjXhow&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-05T23:46:46.110Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-05T11:45:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon TCG Pocket December 2026 Missions & Rewards",
+  "summary": "Pokémon TCG Pocket hosts a bunch of events each month, from Wonder Picks and Drop events to Emblem matches. Another exciting mode of playthrough includes 'mission events' where players can take on a ...",
+  "source": "Pokémon GO Hub",
+  "publisherUrl": "https://pokemongohub.net",
+  "sourceUrl": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-december-2026-missions-rewards/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.jyqzMMLhiV1i7Qa8luDDGw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon TCG Pocket December 2026 Missions & Rewards"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:46.111Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-december-2026-missions-rewards/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.jyqzMMLhiV1i7Qa8luDDGw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20missions%20rewards%20hosts%20bunch%20events%20each"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20missions%20rewards%20hosts%20bunch%20events%20each"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20missions%20rewards%20hosts%20bunch%20events%20each"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20missions%20rewards%20hosts%20bunch%20events%20each",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-05T23:46:46.111Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 1,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-05T08:18:00.000Z",
   "cat": "Rare Drop",
   "title": "Pokémon's Revived '90s Board Game Gets Its Best Starter Set Yet",
@@ -51,6 +138,112 @@
   "url": "https://essential-japan.com/news/pokemons-revived-90s-board-game-gets-its-most-comprehensive-starter-set-yet/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.J6ceaQkipHTGU7jfKa5LmA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://essential-japan.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-05T17:42:37.060Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-05T06:44:00.000Z",
+  "cat": "Rare Drop",
+  "title": "7 Valuable Delibird Pokémon Cards Collectors Would Love to Find Under the Christmas Tree",
+  "summary": "Celebrate the holiday season with the seven most valuable Delibird Pokémon cards, from rare Japanese exclusives to coveted vintage holos.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/7-valuable-delibird-pokemon-cards-collectors-would-love-to-find-under-the-christmas-tree/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT._jUwKaE9DI-dekhKNFWXHQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "7 Valuable Delibird Pokémon Cards Collectors Would Love to Find Under the Christmas Tree"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:46.112Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/7-valuable-delibird-pokemon-cards-collectors-would-love-to-find-under-the-christmas-tree/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT._jUwKaE9DI-dekhKNFWXHQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "GameStop",
+    "url": "https://www.gamestop.com/search/?q=Pokemon%20TCG%20valuable%20delibird%20collectors%20would%20love%20under%20christmas"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20valuable%20delibird%20collectors%20would%20love%20under%20christmas"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20valuable%20delibird%20collectors%20would%20love%20under%20christmas"
+   }
+  ],
+  "productSearchUrl": "https://www.gamestop.com/search/?q=Pokemon%20TCG%20valuable%20delibird%20collectors%20would%20love%20under%20christmas",
+  "productSearchRetailer": "GameStop",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-05T23:46:46.112Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-05T05:59:00.000Z",
+  "cat": "Release",
+  "title": "29-Year-Old Pokémon Rival Teases 2027 Comeback in Official Update",
+  "summary": "Pokémon rival Digimon is preparing a 2027 anime comeback as its 30th anniversary approaches. Here's what Toei Animation has revealed.",
+  "source": "FandomWire",
+  "publisherUrl": "https://fandomwire.com",
+  "sourceUrl": "https://fandomwire.com/pokemon-rival-digimon-2027-comeback-update/",
+  "imageUrls": [
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/05135836/pokemon-rival-digimon-coming-back.jpg?width=1600&height=900&fit=crop&format=auto&quality=70",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokémon and digimon"
+   },
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/05100147/Digimon-toei.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Tai, Agumon, and the DigiDestined are ready for another adventure!"
+   },
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/04172025/ash-ketchum-return-in-2027.jpg?width=800&height=500&quality=85&sharpen=true&format=webp&aspect_ratio=800%3A500&crop=center",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "ash ketchum return in pokémon"
+   },
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2025/11/05014831/Digimon_Adventure_2020_episode_6.avif?width=800&height=500&quality=85&sharpen=true&format=webp&aspect_ratio=800%3A500&crop=center",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Digimon_Adventure_2020_episode_6"
+   },
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2026/05/10102719/taichi-from-Digimon-Digital-Monsters.jpg?width=800&height=500&quality=85&sharpen=true&format=webp&aspect_ratio=800%3A500&crop=center",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "taichi-from- Digimon-Digital-Monsters"
+   },
+   {
+    "url": "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/05121459/akira-spider-man-beyond-the-spider-verse-demon-slayer-infinity-castle.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "akira spider man beyond the spider verse demon slayer infinity castle"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:46.112Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://fandomwire.com/pokemon-rival-digimon-2027-comeback-update/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.5sXMvm7PVX5b7_8DXKATcg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://fandomwire.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -61,7 +254,7 @@
   "productSearchUrl": "",
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-05T17:42:37.060Z",
+  "productLookupAt": "2026-12-05T23:46:46.112Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -110,7 +303,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://zalebs.com/games/359-98-pokemon-center-upc-bundle-reportedly-requires-an-email-invitation/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q8NYoTbInElUpryw2Un3lQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://zalebs.com",
   "productUrl": "",
   "productRetailer": "",
@@ -123,6 +315,124 @@
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T17:42:37.062Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q8NYoTbInElUpryw2Un3lQ&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-05T01:59:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Card Game Kagawa December Event: 3 Conditions to Check Before Participating",
+  "summary": "On December 26th and 27th, the \"Pokémon Card Game Scramble Battle Kagawa\" will be held in Kagawa Prefecture.Includes advertisementsAdditional entries and venue events have been announced, but the ...",
+  "source": "note",
+  "publisherUrl": "https://note.com",
+  "sourceUrl": "https://note.com/takaki029/n/nae2f601b9f42?hl=en",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.3ECGs7bEMpDEOUSUOvwvPw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Card Game Kagawa December Event: 3 Conditions to Check Before Participating"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:46.706Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://note.com/takaki029/n/nae2f601b9f42?hl=en",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.3ECGs7bEMpDEOUSUOvwvPw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://note.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20game%20kagawa%20event%20conditions%20participating%2026th%2027th"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20game%20kagawa%20event%20conditions%20participating%2026th%2027th"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20game%20kagawa%20event%20conditions%20participating%2026th%2027th"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20game%20kagawa%20event%20conditions%20participating%2026th%2027th",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-05T23:46:46.706Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-04T23:24:00.000Z",
+  "cat": "Release",
+  "title": "New Official Pokémon 30th Anniversary Game Release Brings Gen 1 Starters Back",
+  "summary": "A brand-new Pokémon game and its expansion featuring Gen 1 starters have been released in Japan to celebrate the series' 30th anniversary. 2026 has been a huge year for Pokémon as a franchise, with ...",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/pokemon-plakoro-30th-game-evolution-set-venusaur-charizard-blastoise/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/images-26-2-1.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon FireRed and LeafGreen 2D sprites for all Gen 1 starters and their evolutions on a yellow background"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/03/pokemon-heartgold-soulsilver-version-exclusive-differences.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon heartgold soulsilver version exclusive  differences"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-plakoro-venusaur.jpg?q=49&fit=contain&w=528&h=374&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-plakoro-venusaur"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-plakoro-charizard.jpg?q=49&fit=contain&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-plakoro-charizard"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-plakoro-blastoise.jpg?q=49&fit=contain&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-plakoro-blastoise"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/07/image-2026-07-23t174705-026.jpg?q=49&fit=crop&w=100&h=67&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "An image of blue skies with clouds with an overlay featuring Mega Rayquaza"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:47.272Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/pokemon-plakoro-30th-game-evolution-set-venusaur-charizard-blastoise/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.UPhG-88C6oAD2bM5EKe_Yg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-05T23:46:47.272Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -177,7 +487,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://twistedsifter.com/2026/12/a-pokemon-card-was-listed-at-the-wrong-price-the-owner-wouldnt-honor-it-and-when-the-customer-started-insulting-the-employee-responsible-he-lost-his-patience/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.WQMNOWSM8Wz8oYdlNn-bIw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://twistedsifter.com",
   "productUrl": "",
   "productRetailer": "",
@@ -205,7 +514,8 @@
   "productLookupAt": "2026-12-05T17:42:37.062Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.WQMNOWSM8Wz8oYdlNn-bIw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-04T18:27:00.000Z",
@@ -377,7 +687,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/how-to-tell-if-your-pok%C3%A9mon-cards-are-fake-without-destroying-them/ar-AA2iVhUn",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ga9_bwcm_IZuOnI3ORq05Q&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -403,6 +712,44 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-05T17:42:37.063Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ga9_bwcm_IZuOnI3ORq05Q&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-04T16:50:12.000Z",
+  "cat": "Release",
+  "title": "Pokémon celebrates 30th anniversary with new Unova collection out today",
+  "summary": "The most powerful Pokémon that debuted in the Unova region from Pokémon Black & White are appearing in a new release that launched today.",
+  "source": "Comic Book Resources on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-celebrates-30th-anniversary-with-new-unova-collection-out-today/ar-AA2iUY6N",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.VLWiPVvz_QnBOv6ncvDy5A&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon celebrates 30th anniversary with new Unova collection out today"
+   }
+  ],
+  "imageLookupAt": "2026-12-05T23:46:47.550Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-celebrates-30th-anniversary-with-new-unova-collection-out-today/ar-AA2iUY6N",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.VLWiPVvz_QnBOv6ncvDy5A&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-05T23:46:47.550Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -1387,11 +1734,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/news/us/articles/mom-peels-back-gamestop-99-190039727.html",
+  "thumbUrl": "",
   "siteUrl": "https://wealthofgeeks.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T08:46:30.394Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-03T10:00:00.000Z",
@@ -1880,7 +2227,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/dec-3-pokemon-tcg-30th-celebration-ultra-premium-collection-deal",
-  "thumbUrl": "",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -1900,7 +2246,8 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-03T15:13:14.384Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-03T03:00:00.000Z",
@@ -2429,31 +2776,6 @@
  },
  {
   "date": "2026-12-02T16:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon GO Tour: Alola Global 2027",
-  "summary": "Alola Global weekend on February 27 and 28, 2027. Check raid bosses, habitat times, Egg hatches, and what the ticket includes.",
-  "source": "Pokémon GO Hub",
-  "publisherUrl": "https://pokemongohub.net",
-  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon GO Tour: Alola Global 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-03T15:13:16.107Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-03T15:13:16.107Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-02T16:00:00.000Z",
   "cat": "Release",
   "title": "Pokémon TCG Pocket to Launch New Expansion 'Legend of the Silver Ocean' on Dec. 16",
   "summary": "The Pokémon Company announced that the new expansion pack 'Legend of the Silver Ocean' will be added to Pokémon Trading Card Game Pocket sequentially starting at 10:00 a.m. on December 16.",
@@ -2524,6 +2846,31 @@
   "productLookupAt": "2026-12-03T15:13:16.195Z",
   "productLookupVersion": 7,
   "productPageChecks": 1
+ },
+ {
+  "date": "2026-12-02T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon GO Tour: Alola Global 2027",
+  "summary": "Alola Global weekend on February 27 and 28, 2027. Check raid bosses, habitat times, Egg hatches, and what the ticket includes.",
+  "source": "Pokémon GO Hub",
+  "publisherUrl": "https://pokemongohub.net",
+  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon GO Tour: Alola Global 2027"
+   }
+  ],
+  "imageLookupAt": "2026-12-03T15:13:16.107Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-03T15:13:16.107Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-02T15:46:36.000Z",
@@ -2719,10 +3066,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/food-and-drink/general/mcdonald-s-pok%C3%A9mon-meal-has-2-weeks-left-and-it-s-already-a-reseller-goldmine/ar-AA2iOsjL",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Dmt-Zil9oLqJmTMCGQu6FA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-03T15:13:17.280Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Dmt-Zil9oLqJmTMCGQu6FA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-02T11:00:19.000Z",
@@ -2871,7 +3218,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-announced/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.eH2aQ_D2tnMsWKXDOqiPlg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pocketgamer.com",
   "productSearchLinks": [
    {
@@ -2892,7 +3238,8 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-03T15:13:18.319Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1
+  "productPageChecks": 1,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.eH2aQ_D2tnMsWKXDOqiPlg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-02T09:43:58.000Z",
@@ -5277,388 +5624,5 @@
   "productPageChecks": 1,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.SOZLZw2atceNFxyJXNtV0Q&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T03:24:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th Celebration Booster Bundle is close to market price in extended Cyber Monday sale",
-  "summary": "As of Dec. 1, that Pokémon TCG 30th Celebration Booster Bundle can now be yours for just $66.43 at Walmart - with a 22 PERCENT discount among its Cyber Monday trading card deals. That's a record-low price ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-1-pokemon-tcg-30th-celebration-booster-bundle-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01TTAm9VnYGNcUYsV4eg4X2/hero-image.fill.size_1248x702.v1796122554.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG 30th Celebration Booster Bundle on a red and purple background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01TTAm9VnYGNcUYsV4eg4X2/images-1.fill.size_216x256.v1796122024.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG 30th Celebration Booster Bundle on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/07L0SiBc4PmtsPmYva6EzzM/hero-image.fill.size_220x133.v1794907922.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "30th Celebration booster pack on composite background"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:24.884Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-1-pokemon-tcg-30th-celebration-booster-bundle-deal",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20extended%20cyber%20monday"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20extended%20cyber%20monday"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20extended%20cyber%20monday"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20extended%20cyber%20monday",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-01T13:58:24.884Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NSzsYuuKWJKtnwXXvBCa_A&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T03:24:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG Ascended Heroes Booster Bundle is under market price with extended Cyber Monday deal - save over $10",
-  "summary": "As of Dec. 1, the Pokémon TCG Ascended Heroes Booster Bundle can be bought for just $69 at Walmart. This \"Cyber Deal\" is taking $13.47 off its base $82.47 price, and unexpectedly dipping below its $72 ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-1-pokemon-tcg-ascended-heroes-booster-bundle-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/04yNP03cXBa2ZqyCBkKeiiP/hero-image.fill.size_1248x702.v1796126174.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: Mega Evolution — Ascended Heroes Booster Bundle on a red and orange background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/04yNP03cXBa2ZqyCBkKeiiP/images-1.fill.size_174x256.v1796125459.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: Mega Evolution &mdash; Ascended Heroes Booster Bundle on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02840CqXiyWJJTvOvj5PsNy/hero-image.fill.size_220x133.v1793789659.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: Mega Evolution — Ascended Heroes Elite Trainer Box on a green and purple background"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:23.389Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-1-pokemon-tcg-ascended-heroes-booster-bundle-deal",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%20ascended%20heroes%20bundle%20under%20market%20extended%20cyber"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ascended%20heroes%20bundle%20under%20market%20extended%20cyber"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20ascended%20heroes%20bundle%20under%20market%20extended%20cyber"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20ascended%20heroes%20bundle%20under%20market%20extended%20cyber",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-01T13:58:23.389Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5idB6Pk1v3veMX70zPgP1g&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T03:09:56.000Z",
-  "cat": "Restock",
-  "title": "Report: Democrat Rep. Ro Khanna Beats All Other Members of Congress in Stock Trading",
-  "summary": "Report: Democrat Rep. Ro Khanna Beats All Other Members of Congress in Stock Trading Breitbart",
-  "source": "Breitbart",
-  "publisherUrl": "https://www.breitbart.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzkwblNVbXBuS2tIcWJwdGY5T2lWWUNvZHJ5WkJyY19xUlY4WXYyU0xPN0hnaXRqamZ4NkVJT2c2cUZNdVJmRnhiZU5pMDFLa1U4N1JoY2VHSHhCa1B0SkV5ZTktM3EzNk5idDFjUzdHWG9iTVZJaUhQVG4xYmdWc3RKRjZkWFlKMlYybWZsUVpBREctRWxFUHg2dGhTM0gxY0t5SU9qMUthWDJQb0dqRHVlcmRfdHNjekRhNUd2MTVaQU9ycUlv?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-05T08:44:12.059Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzkwblNVbXBuS2tIcWJwdGY5T2lWWUNvZHJ5WkJyY19xUlY4WXYyU0xPN0hnaXRqamZ4NkVJT2c2cUZNdVJmRnhiZU5pMDFLa1U4N1JoY2VHSHhCa1B0SkV5ZTktM3EzNk5idDFjUzdHWG9iTVZJaUhQVG4xYmdWc3RKRjZkWFlKMlYybWZsUVpBREctRWxFUHg2dGhTM0gxY0t5SU9qMUthWDJQb0dqRHVlcmRfdHNjekRhNUd2MTVaQU9ycUlv?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-05T08:44:12.059Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T02:40:37.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon is giving away a free 2026 Snom holiday ornament - how to claim yours before it sells out",
-  "summary": "No promo code required - just spend $50 sitewide through Dec. 25 while supplies last.",
-  "source": "Mashable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/entertainment/general/pok%C3%A9mon-is-giving-away-a-free-2026-snom-holiday-ornament-how-to-claim-yours-before-it-sells-out/ar-AA2iEIEr",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/07esfXsNV45fJWIrkfOaIhF/hero-image.fill.size_1248x702.v1796116848.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon Center Snom ornament"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/07esfXsNV45fJWIrkfOaIhF/images-8.fill.size_146x256.v1796118558.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Snom 2026 Winter Night Sky Ornament"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/07esfXsNV45fJWIrkfOaIhF/images-9.fill.size_2000x2000.v1796118558.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon Center free Snom Ornament"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:24.902Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/entertainment/general/pok%C3%A9mon-is-giving-away-a-free-2026-snom-holiday-ornament-how-to-claim-yours-before-it-sells-out/ar-AA2iEIEr",
-  "siteUrl": "https://mashable.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-01T13:58:24.902Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.THZsgiO85wO20hujEVt_ew&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T02:29:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon TCG: 30th Celebration & Destined Rivals ETBs Are Still At Market Price in Walmart's Cyber Monday Sale",
-  "summary": "Check out Walmart's best Pokémon TCG Cyber Monday deals, with huge savings on 30th Celebration, Destined Rivals, Prismatic Evolutions, and Delta Reign.",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://www.ign.com/articles/pokemon-tcg-walmart-cyber-monday-deals",
-  "imageUrls": [
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/30/image-removebg-preview-2-1796055332977.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: 30th Celebration Elite Trainer Box"
-   },
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/11/pokemon-tcg-30th-celebration-etb-1794416063158.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: 30th Celebration Booster Bundle"
-   },
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/30/pokemon-tcg-destined-rivals-elite-trainer-box-1796055582703.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: Destined Rivals Elite Trainer Box"
-   },
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/30/pokemon-tcg-destined-rivals-booster-bundle-1796055717438.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Destined Rivals Booster Bundle"
-   },
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/30/32b82be296ad3caacab0cacc9dad7b32-1796055751757.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: Prismatic Evolutions Elite Trainer Box"
-   },
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/30/pokemon-tcg-prismatic-evolutions-1796055952790.png?width=220&dpr=3&format=jpg&auto=webp&quality=80",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: Prismatic Evolutions Booster Bundle"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:23.390Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.ign.com/articles/pokemon-tcg-walmart-cyber-monday-deals",
-  "siteUrl": "https://www.ign.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20destined%20rivals%20etbs%20still%20market"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20destined%20rivals%20etbs%20still%20market"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20destined%20rivals%20etbs%20still%20market"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20destined%20rivals%20etbs%20still%20market",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-01T13:58:23.390Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZM8dsIvUPzFzkSklceigxQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T01:39:00.000Z",
-  "cat": "Rare Drop",
-  "title": "'Gotta catch 'em all': Pokémon opens biggest overseas store in Bangkok",
-  "summary": "Hundreds of Pokémon fans queued from before dawn in Bangkok on Tuesday to get their hands on special Thai-themed Pikachus and other exclusive merchandise as the global franchise opened its largest ...",
-  "source": "Yahoo",
-  "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.yahoo.com/entertainment/articles/gotta-catch-em-pokemon-opens-075541281.html",
-  "imageUrls": [
-   {
-    "url": "https://static.srpcdigital.com/styles/1037xauto/public/2026-12/1897795.jpeg.webp?VersionId=lLGi5Kd9ki2O9NJcD7avHorC0QsUFrxz",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Staff applaud as Pikachu mascots arrive during the official opening of the Pokemon Center in Bangkok on December 1, 2026. (AFP)"
-   },
-   {
-    "url": "https://english.aawsat.com/s3/files/styles/1037xauto/public/2026-12/1897795.jpeg.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Staff applaud as Pikachu mascots arrive during the official opening of the Pokemon Center in Bangkok on December 1, 2026. (AFP)"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:23.934Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.yahoo.com/entertainment/articles/gotta-catch-em-pokemon-opens-075541281.html",
-  "siteUrl": "https://english.aawsat.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-01T13:58:23.934Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.8FTGunZ3uUBc5_luixfJGQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T01:38:00.000Z",
-  "cat": "Deals",
-  "title": "Walmart's Black Friday Pokémon TCG 30th Celebration Poster Collection Deal Is Still Live After Black Friday",
-  "summary": "The Pokémon TCG 30th Celebration Poster Collection is down to $34.99 at Walmart for Black Friday, beating Amazon's best price with a huge discount.",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
-  "imageUrls": [
-   {
-    "url": "https://assets-prd.ignimgs.com/2026/11/28/pokmon-tcg-30th-celebration-poster-collection-3-promo-cards-1-poster-3-boosters-1795884687020.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG 30th Celebration Poster Collection (3 Promo Cards, 1 Poster & 3 Boosters)"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:23.898Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-poster-collection-black-friday-deal",
-  "siteUrl": "https://www.ign.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%20black%20friday%2030th%20celebration%20poster%20still%20down"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20black%20friday%2030th%20celebration%20poster%20still%20down"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20black%20friday%2030th%20celebration%20poster%20still%20down"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20black%20friday%2030th%20celebration%20poster%20still%20down",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-01T13:58:23.898Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
  }
 ]
