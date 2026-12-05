@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 20,
-      "itemsWithImages": 89,
+      "pagesChecked": 8,
+      "itemsWithImages": 91,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 58,
-      "productSearchLinksAvailable": 58,
-      "productPagesMissing": 62,
-      "productDetailPagesChecked": 21,
+      "retailerSearchFallbacks": 59,
+      "productSearchLinksAvailable": 59,
+      "productPagesMissing": 61,
+      "productDetailPagesChecked": 19,
       "imageErrors": 0,
       "search": {
-        "requests": 79,
-        "successfulQueries": 79,
-        "resultLinks": 736,
+        "requests": 28,
+        "successfulQueries": 28,
+        "resultLinks": 258,
         "errors": 0,
-        "bingRequests": 79,
+        "bingRequests": 28,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 177,
-    "uniqueLeads": 123,
+    "searchResults": 176,
+    "uniqueLeads": 124,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
@@ -122,7 +122,7 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 19,
-    "qualifiedLeads": 19,
-    "rejectedLeads": 104,
+    "entrySearchFallbacks": 18,
+    "qualifiedLeads": 18,
+    "rejectedLeads": 106,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 20,
       "prizeDetailsFound": 8,
-      "startDatesFound": 1,
-      "endDatesFound": 1,
+      "startDatesFound": 2,
+      "endDatesFound": 2,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 104,
+      "rejectedFalsePositives": 106,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 83,
-        "successfulQueries": 83,
-        "resultLinks": 776,
+        "requests": 36,
+        "successfulQueries": 36,
+        "resultLinks": 322,
         "errors": 0,
-        "bingRequests": 83,
+        "bingRequests": 36,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-05T00:34:21.690Z",
+    "checkedAt": "2026-12-05T08:44:18.833Z",
     "sources": [
       "TCG Drop Radar"
     ],
