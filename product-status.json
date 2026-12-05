@@ -1,6 +1,6 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-05T01:16:25.825Z",
+  "lastScanAt": "2026-12-05T09:14:27.007Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "HTTP 429"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "TCGplayer",
@@ -102,8 +102,7 @@
   ],
   "errors": [
     "Amazon: HTTP 503",
-    "Walmart: Final destination is not a retailer product-detail page",
-    "Costco: HTTP 429"
+    "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
     "requests": 40,
@@ -113,8 +112,8 @@
     "duckduckgoRequests": 10,
     "successfulSearches": 0,
     "resultLinks": 0,
-    "blockedResponses": 2,
-    "errors": 4
+    "blockedResponses": 3,
+    "errors": 5
   },
   "note": "Stock states come from validated product pages. A page that cannot be reached retains its last verified stock state and is marked with a failed check.",
   "discord": {
