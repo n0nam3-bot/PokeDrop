@@ -34,8 +34,8 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
-      "itemsWithImages": 96,
+      "pagesChecked": 7,
+      "itemsWithImages": 99,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 62,
       "productSearchLinksAvailable": 62,
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 19,
       "imageErrors": 0,
       "search": {
-        "requests": 13,
-        "successfulQueries": 13,
-        "resultLinks": 128,
+        "requests": 27,
+        "successfulQueries": 27,
+        "resultLinks": 242,
         "errors": 0,
-        "bingRequests": 13,
+        "bingRequests": 27,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 177,
-    "uniqueLeads": 121,
+    "searchResults": 178,
+    "uniqueLeads": 120,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Pokémon card raffles",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 17,
     "qualifiedLeads": 17,
-    "rejectedLeads": 104,
+    "rejectedLeads": 103,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 17,
       "prizeDetailsFound": 7,
       "startDatesFound": 1,
-      "endDatesFound": 3,
+      "endDatesFound": 2,
       "prizeImagesFound": 8,
-      "rejectedFalsePositives": 104,
+      "rejectedFalsePositives": 103,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 17,
-        "successfulQueries": 17,
-        "resultLinks": 156,
+        "requests": 31,
+        "successfulQueries": 31,
+        "resultLinks": 278,
         "errors": 0,
-        "bingRequests": 17,
+        "bingRequests": 31,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-06T15:07:59.005Z",
+    "checkedAt": "2026-12-06T22:26:27.509Z",
     "sources": [
       "TCG Drop Radar"
     ],
