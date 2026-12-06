@@ -19,7 +19,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/woman-finds-three-layered-price-stickers-on-a-gamestop-pok%C3%A9mon-box-during-black-friday-sale-the-price-allegedly-went-up-from-8499-to-9999/ar-AA2iVR43",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.GGM-XQW8Ks8uiz-KXjXhow&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -34,7 +33,8 @@
   "productLookupAt": "2026-12-05T23:46:46.110Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.GGM-XQW8Ks8uiz-KXjXhow&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-05T11:45:00.000Z",
@@ -57,13 +57,6 @@
   "imageLookupVersion": 7,
   "url": "https://pokemongohub.net/post/tcg-pocket/pokemon-tcg-pocket-december-2026-missions-rewards/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.jyqzMMLhiV1i7Qa8luDDGw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -83,7 +76,43 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-05T23:46:46.111Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1,
+  "productPageChecks": 1
+ },
+ {
+  "date": "2026-12-05T09:00:12.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon brings back Mewtwo and more with 6 legendary $50 releases",
+  "summary": "Pokémon fans can now bring home six of the most iconic legendary Pokémon of all time as the first entries in a brand-new official line of collectibles ...",
+  "source": "Comic Book Resources on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/pok%C3%A9mon-brings-back-mewtwo-and-more-with-6-legendary-50-releases/ar-AA2iX3p6",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.MF7hqR4wb8r-bhAcqAGIlg&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon brings back Mewtwo and more with 6 legendary $50 releases"
+   }
+  ],
+  "imageLookupAt": "2026-12-06T05:33:48.885Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/general/pok%C3%A9mon-brings-back-mewtwo-and-more-with-6-legendary-50-releases/ar-AA2iX3p6",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MF7hqR4wb8r-bhAcqAGIlg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-06T05:33:48.885Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
   "productVerifiedAt": ""
  },
  {
@@ -136,11 +165,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://essential-japan.com/news/pokemons-revived-90s-board-game-gets-its-most-comprehensive-starter-set-yet/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.J6ceaQkipHTGU7jfKa5LmA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://essential-japan.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T17:42:37.060Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.J6ceaQkipHTGU7jfKa5LmA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-05T06:44:00.000Z",
@@ -164,12 +193,6 @@
   "url": "https://comicbook.com/collectibles/news/7-valuable-delibird-pokemon-cards-collectors-would-love-to-find-under-the-christmas-tree/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT._jUwKaE9DI-dekhKNFWXHQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "GameStop",
@@ -188,9 +211,7 @@
   "productSearchRetailer": "GameStop",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-05T23:46:46.112Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-05T05:59:00.000Z",
@@ -244,20 +265,9 @@
   "url": "https://fandomwire.com/pokemon-rival-digimon-2027-comeback-update/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.5sXMvm7PVX5b7_8DXKATcg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://fandomwire.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T23:46:46.112Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-05T05:25:00.000Z",
@@ -340,7 +350,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/takaki029/n/nae2f601b9f42?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.3ECGs7bEMpDEOUSUOvwvPw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -368,7 +377,8 @@
   "productLookupAt": "2026-12-05T23:46:46.706Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.3ECGs7bEMpDEOUSUOvwvPw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-04T23:24:00.000Z",
@@ -422,20 +432,9 @@
   "url": "https://gamerant.com/pokemon-plakoro-30th-game-evolution-set-venusaur-charizard-blastoise/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.UPhG-88C6oAD2bM5EKe_Yg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T23:46:47.272Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-04T22:15:00.000Z",
@@ -738,21 +737,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-celebrates-30th-anniversary-with-new-unova-collection-out-today/ar-AA2iUY6N",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.VLWiPVvz_QnBOv6ncvDy5A&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T23:46:47.550Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-04T16:00:00.000Z",
@@ -1116,10 +1103,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/pok%C3%A9mon-nocturne-officially-announced-with-release-date/ar-AA2iU917",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.x9EbZdlIKL7cj-Q3ywfPXg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T08:44:11.965Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.x9EbZdlIKL7cj-Q3ywfPXg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-04T06:01:07.000Z",
@@ -1171,7 +1158,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-prismatic-evolutions-super-premium-collection-is-under-market-price-at-amazon-save-almost-15/ar-AA2iUjeN",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.tdRvQqFamgklmEqEjj9YwA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -1191,7 +1177,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T17:41:12.707Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tdRvQqFamgklmEqEjj9YwA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-04T05:07:41.000Z",
@@ -1254,11 +1241,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/entertainment/movies/how-to-watch-pokemon-in-order-a-complete-guide-to-the-tv-show-and-movies/ar-AA1KjU8z",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.fkX43qdT9CYAGPIPCuG6eg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T17:41:11.244Z",
   "productLookupVersion": 7,
-  "productPageChecks": 2,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.fkX43qdT9CYAGPIPCuG6eg&pid=News&w=480&h=360&c=14"
+  "productPageChecks": 2
  },
  {
   "date": "2026-12-04T00:10:00.000Z",
@@ -2776,6 +2763,31 @@
  },
  {
   "date": "2026-12-02T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon GO Tour: Alola Global 2027",
+  "summary": "Alola Global weekend on February 27 and 28, 2027. Check raid bosses, habitat times, Egg hatches, and what the ticket includes.",
+  "source": "Pokémon GO Hub",
+  "publisherUrl": "https://pokemongohub.net",
+  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon GO Tour: Alola Global 2027"
+   }
+  ],
+  "imageLookupAt": "2026-12-03T15:13:16.107Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-03T15:13:16.107Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-02T16:00:00.000Z",
   "cat": "Release",
   "title": "Pokémon TCG Pocket to Launch New Expansion 'Legend of the Silver Ocean' on Dec. 16",
   "summary": "The Pokémon Company announced that the new expansion pack 'Legend of the Silver Ocean' will be added to Pokémon Trading Card Game Pocket sequentially starting at 10:00 a.m. on December 16.",
@@ -2846,31 +2858,6 @@
   "productLookupAt": "2026-12-03T15:13:16.195Z",
   "productLookupVersion": 7,
   "productPageChecks": 1
- },
- {
-  "date": "2026-12-02T16:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon GO Tour: Alola Global 2027",
-  "summary": "Alola Global weekend on February 27 and 28, 2027. Check raid bosses, habitat times, Egg hatches, and what the ticket includes.",
-  "source": "Pokémon GO Hub",
-  "publisherUrl": "https://pokemongohub.net",
-  "sourceUrl": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon GO Tour: Alola Global 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-03T15:13:16.107Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-03T15:13:16.107Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ODHWfQHEX_mzsz5A9JBHzw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-02T15:46:36.000Z",
@@ -3786,11 +3773,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://fishduck.com/card-rips/pokemon-mystery-box/",
+  "thumbUrl": "",
   "siteUrl": "https://fishduck.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T17:41:14.862Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-02T03:57:00.000Z",
@@ -4560,6 +4547,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://cardlines.com/pokemon-tcg-30th-celebration-binder-collection-review-is-it-worth-buying/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.oJ_zBWZQoBVFqtnbd-XvYg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://cardlines.com",
   "productSearchLinks": [
    {
@@ -4579,8 +4567,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-02T12:20:27.760Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.oJ_zBWZQoBVFqtnbd-XvYg&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-01T14:30:15.000Z",
@@ -5557,72 +5544,5 @@
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T03:31:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon opens biggest store outside Japan in Bangkok",
-  "summary": "BANGKOK: Hundreds of Pokémon fans queued from before dawn in Bangkok on Tuesday for Thai-themed Pikachus and other exclusive merchandise as the global ...",
-  "source": "Kuwait Times",
-  "publisherUrl": "https://kuwaittimes.com",
-  "sourceUrl": "https://kuwaittimes.com/article/54733/business/pokemon-opens-biggest-store-outside-japan-in-bangkok/",
-  "imageUrls": [
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/12/01/480264.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "THAILAND: A staff member places soft toys on the counter for a customer as the Pokemon Center opens in Bangkok on December 1, 2026. It is the franchise&#039;s largest store outside"
-   },
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/11/29/479476.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "No Image"
-   },
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/11/30/479699.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "No Image"
-   },
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/11/29/479544.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "No Image"
-   },
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/11/29/479532.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "No Image"
-   },
-   {
-    "url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/11/30/479558.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "No Image"
-   }
-  ],
-  "imageLookupAt": "2026-12-01T13:58:23.389Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://kuwaittimes.com/article/54733/business/pokemon-opens-biggest-store-outside-japan-in-bangkok/",
-  "siteUrl": "https://kuwaittimes.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-01T13:58:23.389Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.SOZLZw2atceNFxyJXNtV0Q&pid=News&w=480&h=360&c=14"
  }
 ]
