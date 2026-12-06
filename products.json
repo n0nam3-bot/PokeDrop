@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://www.amazon.com/pok%c3%a9mon-bundle-legendary-assorted-standard/dp/b01cyzhgc8",
-    "name": "Amazon.com: Pokémon Bundle - 50 Cards, Double Rare Legendary Card & Deck Box | Includes 50 Assorted Pokémon Cards, 1 Double Rare Legendary Card and an LCC Deck Box that Holds up to",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-Bundle-Legendary-assorted-standard/dp/B01CYZHGC8",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
     "id": "https://www.amazon.com/pokemon-trading-booster-trusted-authentic/dp/b0bkgx74wp",
     "name": "Amazon.com: Pokemon Trading Card Game Random Sealed 3 Booster Packs 100% Authentic : Toys & Games",
     "retailer": "Amazon",
@@ -24,7 +9,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-bundle-legendary-assorted-standard/dp/b01cyzhgc8",
+    "name": "Amazon.com: Pokémon Bundle - 50 Cards, Double Rare Legendary Card & Deck Box | Includes 50 Assorted Pokémon Cards, 1 Double Rare Legendary Card and an LCC Deck Box that Holds up to",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-Bundle-Legendary-assorted-standard/dp/B01CYZHGC8",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-05T18:08:52.008Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -39,7 +39,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -54,37 +54,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pokemon-tcg-violet-prismatic-evolutions-super-premium/dp/b0dyr8d7yc",
-    "name": "Amazon.com: Pokemon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection - 15 Booster Packs, 65 Card Sleeves, Full Art Foil Promo Card, Deck Box, Playmat & Code Card",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pokemon-TCG-Violet-Prismatic-Evolutions-Super-Premium/dp/B0DYR8D7YC",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
-    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -99,7 +69,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -114,7 +84,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "ERROR",
     "lastError": "Final destination is not a retailer product-detail page",
     "history": [
@@ -135,7 +105,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -150,7 +120,37 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pokemon-tcg-violet-prismatic-evolutions-super-premium/dp/b0dyr8d7yc",
+    "name": "Amazon.com: Pokemon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection - 15 Booster Packs, 65 Card Sleeves, Full Art Foil Promo Card, Deck Box, Playmat & Code Card",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pokemon-TCG-Violet-Prismatic-Evolutions-Super-Premium/dp/B0DYR8D7YC",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-11-24T23:01:57.686Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
+    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-03T18:25:40.795Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -165,7 +165,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -180,7 +180,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -195,7 +195,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -210,7 +210,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -225,7 +225,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -240,7 +240,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -255,7 +255,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -270,7 +270,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -285,7 +285,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -321,7 +321,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -336,9 +336,9 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
-    "lastCheckStatus": "BLOCKED",
-    "lastError": "HTTP 429",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
     "history": []
   },
   {
@@ -351,7 +351,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -382,7 +382,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -397,7 +397,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -412,7 +412,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -427,7 +427,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckedAt": "2026-12-06T22:52:58.019Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
