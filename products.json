@@ -9,7 +9,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pokemon-trading-booster-trusted-authentic/dp/b0bkgx74wp",
+    "name": "Amazon.com: Pokemon Trading Card Game Random Sealed 3 Booster Packs 100% Authentic : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pokemon-Trading-Booster-Trusted-Authentic/dp/B0BKGX74WP",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-01T20:49:21.427Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -24,7 +39,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -39,22 +54,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
-    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -69,7 +69,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
+    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-03T18:25:40.795Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -84,7 +99,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -99,7 +114,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "ERROR",
     "lastError": "Final destination is not a retailer product-detail page",
     "history": [
@@ -120,22 +135,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pokemon-trading-booster-trusted-authentic/dp/b0bkgx74wp",
-    "name": "Amazon.com: Pokemon Trading Card Game Random Sealed 3 Booster Packs 100% Authentic : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pokemon-Trading-Booster-Trusted-Authentic/dp/B0BKGX74WP",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -150,7 +150,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -165,7 +165,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -180,7 +180,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -195,7 +195,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -210,7 +210,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -225,7 +225,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -240,7 +240,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -255,7 +255,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -270,10 +270,46 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-celebration-booster-bundle/dp/b0h783fy5z",
+    "name": "Amazon.com: Pokémon TCG: 30th Celebration Booster Bundle : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Celebration-Booster-Bundle/dp/B0H783FY5Z",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-11-24T23:01:57.686Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": [
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-11-25T05:24:03.624Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-03T18:25:40.795Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-04T18:28:09.762Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-06T16:27:33.310Z"
+      }
+    ]
   },
   {
     "id": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
@@ -285,7 +321,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -300,7 +336,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "BLOCKED",
     "lastError": "HTTP 429",
     "history": []
@@ -315,7 +351,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -337,37 +373,6 @@
     ]
   },
   {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-celebration-booster-bundle/dp/b0h783fy5z",
-    "name": "Amazon.com: Pokémon TCG: 30th Celebration Booster Bundle : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Celebration-Booster-Bundle/dp/B0H783FY5Z",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "OUT_OF_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": [
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-11-25T05:24:03.624Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-03T18:25:40.795Z"
-      },
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-04T18:28:09.762Z"
-      }
-    ]
-  },
-  {
     "id": "https://www.tcgplayer.com/product/593355/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
     "name": "Your Trusted Marketplace for Collectible Trading Card Games - TCGplayer",
     "retailer": "TCGplayer",
@@ -377,7 +382,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -392,7 +397,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -407,7 +412,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -422,7 +427,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-06T07:15:27.554Z",
+    "lastCheckedAt": "2026-12-06T16:27:33.310Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
