@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 1,
-      "itemsWithImages": 95,
+      "pagesChecked": 3,
+      "itemsWithImages": 96,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 59,
-      "productSearchLinksAvailable": 59,
-      "productPagesMissing": 61,
+      "retailerSearchFallbacks": 62,
+      "productSearchLinksAvailable": 62,
+      "productPagesMissing": 58,
       "productDetailPagesChecked": 19,
       "imageErrors": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 40,
+        "requests": 13,
+        "successfulQueries": 13,
+        "resultLinks": 128,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 13,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 176,
-    "uniqueLeads": 120,
+    "searchResults": 177,
+    "uniqueLeads": 121,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 15,
+    "entryLookupsThisRun": 17,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Pokémon card raffles",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 15,
-    "qualifiedLeads": 15,
-    "rejectedLeads": 105,
+    "entrySearchFallbacks": 17,
+    "qualifiedLeads": 17,
+    "rejectedLeads": 104,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 15,
-      "prizeDetailsFound": 6,
+      "publisherPagesChecked": 17,
+      "prizeDetailsFound": 7,
       "startDatesFound": 1,
-      "endDatesFound": 2,
+      "endDatesFound": 3,
       "prizeImagesFound": 8,
-      "rejectedFalsePositives": 105,
+      "rejectedFalsePositives": 104,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 40,
+        "requests": 17,
+        "successfulQueries": 17,
+        "resultLinks": 156,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 17,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-06T05:33:56.345Z",
+    "checkedAt": "2026-12-06T15:07:59.005Z",
     "sources": [
       "TCG Drop Radar"
     ],
