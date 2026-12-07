@@ -6,7 +6,7 @@
   "summary": "Five seven-figure Pokémon sales, including a first-edition Base Set booster box, headline a week in which TCG dominated the high-end trading card market.",
   "source": "Sports Illustrated on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/a-rare-cgc-squirtle-leads-epic-87-million-week-in-pok%C3%A9mon-sales/ar-AA2iZ4rW",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/a-rare-cgc-squirtle-leads-epic-8-7-million-week-in-pok%C3%A9mon-sales/ar-AA2iZ4rW",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.Wpk4rqalycrqFzPxOcB6Vg&pid=News&w=480&h=360&c=14",
@@ -18,15 +18,8 @@
   "imageLookupAt": "2026-12-06T22:26:17.226Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/a-rare-cgc-squirtle-leads-epic-87-million-week-in-pok%C3%A9mon-sales/ar-AA2iZ4rW",
+  "url": "https://www.msn.com/en-us/gaming/general/a-rare-cgc-squirtle-leads-epic-8-7-million-week-in-pok%C3%A9mon-sales/ar-AA2iZ4rW",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Wpk4rqalycrqFzPxOcB6Vg&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -45,9 +38,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-06T22:26:17.226Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-06T10:37:00.000Z",
@@ -56,7 +47,7 @@
   "summary": "A Florida UPS employee is facing felony charges after allegedly stealing approximately $46,000 worth of Pokémon cards and attempting to sell some of them to a local card dealer.",
   "source": "Yahoo",
   "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.complex.com/pop-culture/a/markelibert/ups-pokemon-card-theft-florida-matthew-mazur",
+  "sourceUrl": "https://www.yahoo.com/news/us/articles/ups-worker-accused-stealing-46-183845408.html",
   "imageUrls": [
    {
     "url": "https://s.yimg.com/lo/mysterio/api/b2dbd80d8619d9350d44bce11530a4f8c666c2aadaecec8bb264c4b06fc8cbb2/lightyear_networkapi/resizefill_h100%3Bquality_100%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2024-09%2Fa9d6d5d0-7cf7-11ef-bddf-d1e44681fbb1",
@@ -89,20 +80,85 @@
   "url": "https://www.yahoo.com/news/us/articles/ups-worker-accused-stealing-46-183845408.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.aouu2FpbjwSfHGtpNNH_NA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.complex.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-06T22:26:17.228Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-06T08:40:11.000Z",
+  "cat": "Release",
+  "title": "Watch how an eBay Pokémon mystery box aims for a holographic card",
+  "summary": "The host opens an eBay Pokémon mystery box while searching for holographic and first-edition trading cards. He pulls several vintage, lightly used cards, including a holographic.",
+  "source": "CRH on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-au/technology/general/watch-how-an-ebay-pokemon-mystery-box-aims-for-a-holographic-card/vi-AA2iYhQB",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.V2XMqS8cMs-g1DwgiXKb0w&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Watch how an eBay Pokémon mystery box aims for a holographic card"
+   }
+  ],
+  "imageLookupAt": "2026-12-07T03:43:32.055Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-au/technology/general/watch-how-an-ebay-pokemon-mystery-box-aims-for-a-holographic-card/vi-AA2iYhQB",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.V2XMqS8cMs-g1DwgiXKb0w&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
   "productPrice": "",
   "productAvailability": "",
   "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-06T22:26:17.228Z",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20watch%20ebay%20mystery%20aims%20holographic%20host%20while"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20watch%20ebay%20mystery%20aims%20holographic%20host%20while"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20watch%20ebay%20mystery%20aims%20holographic%20host%20while"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20watch%20ebay%20mystery%20aims%20holographic%20host%20while",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:32.055Z",
   "productLookupVersion": 7,
-  "productPageChecks": 0,
+  "productPageChecks": 2,
   "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-06T07:00:18.000Z",
+  "cat": "Release",
+  "title": "Pokémon officially reveals stunning new Lugia design for 30th anniversary",
+  "summary": "Lugia is one of the most iconic Pokémon in the history of the franchise, and it's getting another run out as part of the 30th anniversary.",
+  "source": "Screen Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-officially-reveals-stunning-new-lugia-design-for-30th-anniversary/ar-AA2iZxYM",
+  "imageUrls": [
+   {
+    "url": "https://img.opencritic.com/article/8Yn4CQibzPBXAnmw9dTV9N6zmKICum082Dmw0zyTmgRqdyxnZlmEeZlwAdOSK1.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon Officially Reveals Stunning New Lugia Design For 30th Anniversary"
+   }
+  ],
+  "imageLookupAt": "2026-12-06T22:26:18.478Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-officially-reveals-stunning-new-lugia-design-for-30th-anniversary/ar-AA2iZxYM",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Zs3yQQ5JuAcSKkrjFjBiyQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://opencritic.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-06T22:26:18.478Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-06T07:00:00.000Z",
@@ -124,7 +180,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/what-to-look-for-when-shopping-for-pok%C3%A9mon-cards-this-christmas/ar-AA2iY4AF",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.6rcMozC5XMe5hYLSCGvCVw&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -152,7 +207,8 @@
   "productLookupAt": "2026-12-06T22:26:17.229Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.6rcMozC5XMe5hYLSCGvCVw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-06T06:45:43.000Z",
@@ -175,7 +231,112 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/general/game-theory-why-team-mystic-dominates-pokemon-go/vi-AA2iYB3i",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.6fvizg1ijqWFrNoprI80kQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-06T22:26:17.229Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-06T03:09:00.000Z",
+  "cat": "Release",
+  "title": "Day 10 of the New Set, 30th Anniversary BOX Streak Ends After 5 Days. Overseas Markets Rise Slightly, Heading into Day 2 of the First City League Weekend - Pokémon Card Price ...",
+  "summary": "IntroductionHello. This is the TCG Asset Note, tracking Pokémon card market prices every day.In this series, I will forecast \"cards that look like they might rise in price\" based on price data, ...",
+  "source": "note",
+  "publisherUrl": "https://note.com",
+  "sourceUrl": "https://note.com/toreca_asset/n/n7617a7c014e9?hl=en",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.vsejFFR_k1DyawwIcalwLg&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Day 10 of the New Set, 30th Anniversary BOX Streak Ends After 5 Days. Overseas Markets Rise Slightly, Heading into Day 2 of the First City League Weekend - Pokémon Card Price ..."
+   }
+  ],
+  "imageLookupAt": "2026-12-07T03:43:32.056Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://note.com/toreca_asset/n/n7617a7c014e9?hl=en",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vsejFFR_k1DyawwIcalwLg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://note.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Pokémon Center",
+    "url": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%2030th%20anniversary%20streak%20days%20overseas%20markets%20rise"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20anniversary%20streak%20days%20overseas%20markets%20rise"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20anniversary%20streak%20days%20overseas%20markets%20rise"
+   }
+  ],
+  "productSearchUrl": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%2030th%20anniversary%20streak%20days%20overseas%20markets%20rise",
+  "productSearchRetailer": "Pokémon Center",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:32.056Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-06T02:30:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Scarlet and Violet Players Have One Last Time to Get 2 Rare Pokémon",
+  "summary": "Pokémon Scarlet and Violet players might be running out of opportunities to catch two of their rarest exclusive Pokémon. Though the games are no longer hosting VGC tournaments, there are occasional ...",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/pokemon-scarlet-violet-walking-wake-iron-leaves-raid-event-last/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/aa29imnf-2.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Reshiram in Pokemon Scarlet and Violet"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/01/image-62.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-scarlet-violet-replay-new-playthrough-2026-good-why-complete-pokedex-dlc-endgame-farming-home-prepare-gen-10-shiny-hunt-events-missing-return"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2024/09/walking-wake-in-battle-in-pok-mon-violet.jpg?q=49&fit=crop&w=480&h=400&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Walking Wake In Battle In Pokémon Violet"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/10/pokemon-sv-walking-wake.jpg?q=49&fit=crop&w=300&h=273&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-sv-walking-wake"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/12/pokemon-scarlet-and-violet-iron-leaves-area-zero.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-scarlet-and-violet-iron-leaves-area-zero"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/12/pokemon-scarlet-and-violet-iron-leaves-tera-psychic.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-scarlet-and-violet-iron-leaves-tera-psychic"
+   }
+  ],
+  "imageLookupAt": "2026-12-07T03:43:32.057Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/pokemon-scarlet-violet-walking-wake-iron-leaves-raid-event-last/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.q4fIOI6quP0vyrI_dMIppA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -186,7 +347,7 @@
   "productSearchUrl": "",
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-06T22:26:17.229Z",
+  "productLookupAt": "2026-12-07T03:43:32.057Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -242,27 +403,19 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.sUlFe4Pu9u3m1NaMEv5-4Q&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-12-05T16:01:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Officially Reveals Stunning New Lugia Design For 30th Anniversary",
-  "summary": "Lugia is one of the most iconic Pokémon in the history of the franchise, and it's getting another run out as part of the 30th anniversary.",
-  "source": "opencritic",
-  "publisherUrl": "https://opencritic.com",
-  "sourceUrl": "https://opencritic.com/news/40962/pok-mon-officially-reveals-stunning-new-lugia-design-for-30th-anniversary",
-  "imageUrls": [
-   {
-    "url": "https://img.opencritic.com/article/8Yn4CQibzPBXAnmw9dTV9N6zmKICum082Dmw0zyTmgRqdyxnZlmEeZlwAdOSK1.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon Officially Reveals Stunning New Lugia Design For 30th Anniversary"
-   }
-  ],
-  "imageLookupAt": "2026-12-06T22:26:18.478Z",
-  "imageLookupStatus": "found",
+  "date": "2026-12-05T19:50:23.000Z",
+  "cat": "Restock",
+  "title": "Pokémon gets luxury fashion collection featuring $500 Pikachu heels",
+  "summary": "Pokémon gets luxury fashion collection featuring $500 Pikachu heels Dexerto",
+  "source": "Dexerto",
+  "publisherUrl": "https://www.dexerto.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHViRGlJMzVRVlhMTlZlWVJrSmtyRXBtQVllLTNQYXl0Q0tyaFlrUi1DYkhkamItV1BjVGtEZXlra3NYYzM0b09BWTdiX2FScDJZRDZCMy01dWNxWjRwd0QtOG1yMXl1WmR5NlFyellHbmdLeHh1U2lkMnFBLXQwTnpyM244RzlUVEk4ZnJSVG5mUzZrVzJTNHJ5R21LTF9YN2hCcndHa3NGdEk?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:32.058Z",
+  "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://opencritic.com/news/40962/pok-mon-officially-reveals-stunning-new-lugia-design-for-30th-anniversary",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.1_kWKyDfjOQlknVyUZDfGg&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://opencritic.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHViRGlJMzVRVlhMTlZlWVJrSmtyRXBtQVllLTNQYXl0Q0tyaFlrUi1DYkhkamItV1BjVGtEZXlra3NYYzM0b09BWTdiX2FScDJZRDZCMy01dWNxWjRwd0QtOG1yMXl1WmR5NlFyellHbmdLeHh1U2lkMnFBLXQwTnpyM244RzlUVEk4ZnJSVG5mUzZrVzJTNHJ5R21LTF9YN2hCcndHa3NGdEk?oc=5",
+  "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -273,7 +426,49 @@
   "productSearchUrl": "",
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-06T22:26:18.478Z",
+  "productLookupAt": "2026-12-07T03:43:32.058Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-05T17:25:46.000Z",
+  "cat": "Restock",
+  "title": "Men Brawl Over Pokémon Cards at Costco as Shopper Sings Anime Theme Song",
+  "summary": "Men Brawl Over Pokémon Cards at Costco as Shopper Sings Anime Theme Song Hypefresh Magazine, Inc.",
+  "source": "Hypefresh Magazine, Inc.",
+  "publisherUrl": "https://www.hypefresh.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3E3RGxoN3B3T1diQW52NlMwdDJlcF85TFpCZm5iaUdTOXBmNVFIYkFWTjVHX3hqLVBweEtGRGdMMzFEUVpPQkRJVGkzT0tzamh0SVFmakh3NEhtYWpPbllqd0t3cWlFNzhqRGk4RFpaZ3hCNWtNWHk4NTR3WDVyb29pR2h0aTRmb243b05rMUI4dktDaVQydTZxT3JrRzdk?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:32.840Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3E3RGxoN3B3T1diQW52NlMwdDJlcF85TFpCZm5iaUdTOXBmNVFIYkFWTjVHX3hqLVBweEtGRGdMMzFEUVpPQkRJVGkzT0tzamh0SVFmakh3NEhtYWpPbllqd0t3cWlFNzhqRGk4RFpaZ3hCNWtNWHk4NTR3WDVyb29pR2h0aTRmb243b05rMUI4dktDaVQydTZxT3JrRzdk?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Costco",
+    "url": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20brawl%20over%20shopper%20sings%20anime%20theme%20song"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20brawl%20over%20shopper%20sings%20anime%20theme%20song"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20brawl%20over%20shopper%20sings%20anime%20theme%20song"
+   }
+  ],
+  "productSearchUrl": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20brawl%20over%20shopper%20sings%20anime%20theme%20song",
+  "productSearchRetailer": "Costco",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:32.840Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -483,10 +678,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/general/pok%C3%A9mon-brings-back-mewtwo-and-more-with-6-legendary-50-releases/ar-AA2iX3p6",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MF7hqR4wb8r-bhAcqAGIlg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-06T05:33:48.885Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MF7hqR4wb8r-bhAcqAGIlg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-05T08:18:00.000Z",
@@ -725,12 +920,6 @@
   "url": "https://note.com/toreca_asset/n/nb79499e10597?hl=en",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.jTPaBYGzmAiI-m_gyY7OaA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Pokémon Center",
@@ -749,9 +938,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-06T22:26:18.566Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-05T01:59:00.000Z",
@@ -773,7 +960,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://note.com/glossy_raven9994/n/n6187fc32aab3?hl=en",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.vaXnkxLojSLdOHmYjOw1wg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://note.com",
   "productUrl": "",
   "productRetailer": "",
@@ -801,7 +987,8 @@
   "productLookupAt": "2026-12-06T22:26:18.621Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vaXnkxLojSLdOHmYjOw1wg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-05T01:59:00.000Z",
@@ -1153,10 +1340,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-celebrates-30th-anniversary-with-new-unova-collection-out-today/ar-AA2iUY6N",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.VLWiPVvz_QnBOv6ncvDy5A&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-05T23:46:47.550Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.VLWiPVvz_QnBOv6ncvDy5A&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-04T16:00:00.000Z",
@@ -1374,7 +1561,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/mom-hides-pok-mon-cards-184545732.html",
-  "thumbUrl": "",
   "siteUrl": "https://wealthofgeeks.com",
   "productSearchLinks": [
    {
@@ -1394,7 +1580,8 @@
   "productSearchRetailer": "Target",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-05T00:34:10.079Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-04T09:29:00.000Z",
@@ -1734,7 +1921,7 @@
  },
  {
   "date": "2026-12-04T02:23:00.000Z",
-  "cat": "Restock",
+  "cat": "Deals",
   "title": "The Pokémon TCG 30th Celebration Poster Collection is under market price on Amazon - get 40 PERCENT off",
   "summary": "As of Dec. 4, the Pokémon TCG 30th Celebration Poster Collection can be yours for just $29.99 at Amazon - with $20 knocked off its $49.99 asking price, still containing the same set of three booster ...",
   "source": "Mashable",
@@ -1803,6 +1990,35 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T17:41:12.683Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-04T00:18:27.000Z",
+  "cat": "Restock",
+  "title": "When Does Target Restock? (Store & Online Schedule 2025)",
+  "summary": "When Does Target Restock? (Store & Online Schedule 2025) MoneyPantry.com",
+  "source": "MoneyPantry.com",
+  "publisherUrl": "https://moneypantry.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5udjUxTm01OW5vX196bzV6dEdkaFFXU3ExT3BsZFpWWTNPWGVEU2h1TWRzQ2FmaWdrM1lRY0NKNGhNTnlHOF9pMGVCbGY4NVlwbTFVWFhYbnJLR0tYY0E?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:32.908Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5udjUxTm01OW5vX196bzV6dEdkaFFXU3ExT3BsZFpWWTNPWGVEU2h1TWRzQ2FmaWdrM1lRY0NKNGhNTnlHOF9pMGVCbGY4NVlwbTFVWFhYbnJLR0tYY0E?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-07T03:43:32.908Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-04T00:10:00.000Z",
@@ -1981,7 +2197,7 @@
  },
  {
   "date": "2026-12-03T18:01:00.000Z",
-  "cat": "Restock",
+  "cat": "Deals",
   "title": "Pokémon Emerald and Crystal collection officially releasing for series' 30th anniversary",
   "summary": "Pokémon is a classic case of \"if it ain't broke, don't fix it.\" Since its 1996 debut, the Game Freak franchise has released countless entries, most of which follow the familiar formula of collecting ...",
   "source": "Polygon",
@@ -2145,7 +2361,7 @@
   "productVerifiedAt": ""
  },
  {
-  "date": "2026-12-03T11:21:36.000Z",
+  "date": "2026-12-03T11:29:11.000Z",
   "cat": "Deals",
   "title": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price",
   "summary": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price Mashable",
@@ -2164,13 +2380,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjFiOHpsWFc2Qm02eTN3MkszQUpSZExwakp6ZE1BYllZeUNraC1MRzBldHpGRmhSSGFlcVZ5VHpzMXRrRzBlU293SFlmNVVlN1lTUjhSRm5nRXBPQ1V1N19oU2IzQTA1Z0hlWC1HTmlnZ0N5ZTM4RDB6MExhZ1MzZ2tSTUdMeUxNdWVLM0RWWWRxaThX?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2189,9 +2398,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T08:46:29.829Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-03T11:01:00.000Z",
@@ -2315,6 +2522,90 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-03T15:13:15.461Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-03T08:00:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon TCG Mask of Change set: Release date, contents, & everything we know",
+  "summary": "Pokémon TCG Mask of Change set: Release date, contents, & everything we know Dexerto",
+  "source": "Dexerto",
+  "publisherUrl": "https://www.dexerto.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlk1Z3Y1MHlGckhYLWxzR1ItSlhQNkJXUnZLbV92RWNSdUxBVTlOR3dYUFdDdWEtRVF2Y1BpRjF2X3U0b0VtOUlLQkgwTTFpMDJ4MGFsSTZXd1lEdzRqeEZyUkhDeGhycVpyVnBXN0FVblhwbHpFN2paVVJNLTIyV2R1dGpxUUJ5bVJ5RmtKc0lPV0F5ZzlZN0JEcDZZWm5uOTBSaldZdVB0am5TSDJ5MVBB?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:33.003Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlk1Z3Y1MHlGckhYLWxzR1ItSlhQNkJXUnZLbV92RWNSdUxBVTlOR3dYUFdDdWEtRVF2Y1BpRjF2X3U0b0VtOUlLQkgwTTFpMDJ4MGFsSTZXd1lEdzRqeEZyUkhDeGhycVpyVnBXN0FVblhwbHpFN2paVVJNLTIyV2R1dGpxUUJ5bVJ5RmtKc0lPV0F5ZzlZN0JEcDZZWm5uOTBSaldZdVB0am5TSDJ5MVBB?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mask%20change%20date%20contents%20everything%20dexerto"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mask%20change%20date%20contents%20everything%20dexerto"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mask%20change%20date%20contents%20everything%20dexerto"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mask%20change%20date%20contents%20everything%20dexerto",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:33.003Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 2,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-03T08:00:00.000Z",
+  "cat": "Restock",
+  "title": "Best Waifu Pokémon cards and where to buy them",
+  "summary": "Best Waifu Pokémon cards and where to buy them Dexerto",
+  "source": "Dexerto",
+  "publisherUrl": "https://www.dexerto.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdExDZGZ4c1NMVnVpdkhnNjdxNlBla0VJYkNHUkxCWEtHa2JzRlhRang3Ujd5TmV3UE4xeGU1RkcwVUU0MHFhbEUtU0NXRF9rdS13a1B2Y3RYcVhxRmRtZGwxVHJzSHU2T0RBUmU4VmY0Uzg?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:33.676Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GdExDZGZ4c1NMVnVpdkhnNjdxNlBla0VJYkNHUkxCWEtHa2JzRlhRang3Ujd5TmV3UE4xeGU1RkcwVUU0MHFhbEUtU0NXRF9rdS13a1B2Y3RYcVhxRmRtZGwxVHJzSHU2T0RBUmU4VmY0Uzg?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20waifu%20them%20dexerto"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20waifu%20them%20dexerto"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20waifu%20them%20dexerto"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20waifu%20them%20dexerto",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:33.676Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-03T06:53:00.000Z",
@@ -2580,78 +2871,6 @@
  {
   "date": "2026-12-03T03:20:00.000Z",
   "cat": "Restock",
-  "title": "The Pokémon TCG 30th Celebration Binder Collection is back in stock and under market price: Shop now at Amazon",
-  "summary": "As of Dec. 3, the Pokémon TCG 30th Celebration Binder Collection is back in stock and under market price at Amazon. You can shop this collection now for $81.89, while stocks last. The market price is ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-3-pokemon-tcg-30th-celebration-binder-collection-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01IXiiVz7SBBDabjXnqAL5p/hero-image.fill.size_1248x702.v1796294956.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon 30th Collection Binder on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01IXiiVz7SBBDabjXnqAL5p/images-3.fill.size_256x256.v1796294956.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon TCG 30th Celebration Binder Collection"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x133.v1795448616.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG 30th Celebration collection on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x220.v1795448616.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG 30th Celebration collection on composite background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/067MfZMEgikAp9R1FzRdfNk/hero-image.fill.size_220x133.v1796295006.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG 30th Celebration Ultra-Premium Collection, both Day and Night versions, on a red and purple background"
-   }
-  ],
-  "imageLookupAt": "2026-12-03T15:13:14.383Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-3-pokemon-tcg-30th-celebration-binder-collection-deal",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-03T15:13:14.383Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.BXVImP7sx3eSkhfhyA-Aqw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-03T03:20:00.000Z",
-  "cat": "Restock",
   "title": "The Pokémon TCG 30th Celebration Ultra Premium Collection is back in stock and under market price at Walmart - save over $100",
   "summary": "TL;DR: The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Walmart: Shop the Day Box for $319.95, the Night Box for $339.49, or a randomly selected box for $316.52.",
   "source": "Mashable",
@@ -2720,6 +2939,78 @@
   "productLookupAt": "2026-12-03T15:13:14.384Z",
   "productLookupVersion": 7,
   "thumbUrl": ""
+ },
+ {
+  "date": "2026-12-03T03:20:00.000Z",
+  "cat": "Restock",
+  "title": "The Pokémon TCG 30th Celebration Binder Collection is back in stock and under market price: Shop now at Amazon",
+  "summary": "As of Dec. 3, the Pokémon TCG 30th Celebration Binder Collection is back in stock and under market price at Amazon. You can shop this collection now for $81.89, while stocks last. The market price is ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/dec-3-pokemon-tcg-30th-celebration-binder-collection-deal",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/01IXiiVz7SBBDabjXnqAL5p/hero-image.fill.size_1248x702.v1796294956.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon 30th Collection Binder on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/01IXiiVz7SBBDabjXnqAL5p/images-3.fill.size_256x256.v1796294956.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG 30th Celebration Binder Collection"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x133.v1795448616.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG 30th Celebration collection on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x220.v1795448616.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG 30th Celebration collection on composite background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/067MfZMEgikAp9R1FzRdfNk/hero-image.fill.size_220x133.v1796295006.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG 30th Celebration Ultra-Premium Collection, both Day and Night versions, on a red and purple background"
+   }
+  ],
+  "imageLookupAt": "2026-12-03T15:13:14.383Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/dec-3-pokemon-tcg-30th-celebration-binder-collection-deal",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20binder%20under%20market%20while%20stocks",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-03T15:13:14.383Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.BXVImP7sx3eSkhfhyA-Aqw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-03T03:00:00.000Z",
@@ -2893,7 +3184,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.VqToe7YZGDizFHFhCjyyYQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.dexerto.com",
   "productSearchLinks": [
    {
@@ -2913,7 +3203,8 @@
   "productSearchRetailer": "Costco",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T08:46:31.589Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.VqToe7YZGDizFHFhCjyyYQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-03T01:32:57.000Z",
@@ -2928,21 +3219,9 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeWdaYTJRNTdnTGVjMDhFZFE4bGZGY3ZPZnNEYUVqQV9TOFA1OHdkRE82Q2dXQWpxWFVqeUhNaVhkS1IzX2JuX0hjVUNkQko4X0lpS2w4UnJPYmFFWENLZ203S2Z5cUxtdGJhaVBhSHBTOWxoTE5LOEJLT05PMGJPUU1PUThXYmExV0l1NDRiblpVZUdaTG40akpRSzhrSzByRjFYSHQ4b1EtUmZuanJrdmR1dEcxQk1SbzJBM3BSc3hESnc?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T08:46:31.814Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-03T01:32:00.000Z",
@@ -2991,6 +3270,48 @@
   "productLookupAt": "2026-12-04T17:41:13.047Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.ctc0Jed_jK88j7cW9ozykw&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-03T01:10:00.000Z",
+  "cat": "Restock",
+  "title": "Lugia spreads its wings in Pokémon TCG Pocket's Legend of the Silver Ocean",
+  "summary": "Lugia spreads its wings in Pokémon TCG Pocket's Legend of the Silver Ocean Notebookcheck",
+  "source": "Notebookcheck",
+  "publisherUrl": "https://www.notebookcheck.net",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2cteHBDUnZNcmlrVHZLcmFRcEY1TEFWZk9IeHJTeW0xb3VEYzdkM0tzbE95aXQ3N1FpcXlrblhYOHdERkEtZVByTHo4emNlOU52ZWh1X0J6cVpUSVdPakNJSVV0Rmhyc0NnSDljT2ZfSHg1RlR6TDBiYnNNQWFmX1QxYUVRQVlIOWJiN1lhNHhLM1k2YktINnJhclNDU1hudXBvdkhRaWxqalRpOF9tLVB1MXpPWmtjZ2hj?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:33.885Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2cteHBDUnZNcmlrVHZLcmFRcEY1TEFWZk9IeHJTeW0xb3VEYzdkM0tzbE95aXQ3N1FpcXlrblhYOHdERkEtZVByTHo4emNlOU52ZWh1X0J6cVpUSVdPakNJSVV0Rmhyc0NnSDljT2ZfSHg1RlR6TDBiYnNNQWFmX1QxYUVRQVlIOWJiN1lhNHhLM1k2YktINnJhclNDU1hudXBvdkhRaWxqalRpOF9tLVB1MXpPWmtjZ2hj?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20lugia%20spreads%20wings%20pocket%20legend%20silver%20ocean"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20lugia%20spreads%20wings%20pocket%20legend%20silver%20ocean"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20lugia%20spreads%20wings%20pocket%20legend%20silver%20ocean"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20lugia%20spreads%20wings%20pocket%20legend%20silver%20ocean",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-07T03:43:33.885Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 1,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-03T01:01:19.000Z",
@@ -3210,6 +3531,35 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-12-02T17:01:00.000Z",
+  "cat": "Deals",
+  "title": "Best Nintendo Switch 2 Deals: $51 Off Mario Kart World Bundle, $40 Off Consoles and More",
+  "summary": "Best Nintendo Switch 2 Deals: $51 Off Mario Kart World Bundle, $40 Off Consoles and More CNET",
+  "source": "CNET",
+  "publisherUrl": "https://www.cnet.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rbG5fRFFEa1REb0NPcnduYUxpMkpGOHp6Q3V1dXpBeW5xaDBTRHREcnZHbjY4UkxzTmUxNHhEVWFMWEJfYnlxY3NpckM4dWFXSFYxWmpRRlgtN1hCZmlmS093TnJRSGc?oc=5",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-07T03:43:34.481Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rbG5fRFFEa1REb0NPcnduYUxpMkpGOHp6Q3V1dXpBeW5xaDBTRHREcnZHbjY4UkxzTmUxNHhEVWFMWEJfYnlxY3NpckM4dWFXSFYxWmpRRlgtN1hCZmlmS093TnJRSGc?oc=5",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-07T03:43:34.481Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-02T16:44:00.000Z",
   "cat": "Restock",
   "title": "Pokémon Go Tour 2027 Tickets Now Available",
@@ -3357,13 +3707,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHpmdkhfYm9PX2M5TlVhbnY2bUpyYWtKdTEtdW0xcURFeWIxbHJXNEtKaW5TVzE2YnVLUU5ZRWdSMWlLZVNHTTRFVVZMeDRlR0ZGaXgwQXBjYlhSSnhyVWRwVDNlTG1aUUJjS2pnUEpiaS1oWGhZbnNJdDdqbm5XOGY3dkpoSUplencwTE92UlFvN3M1dF94bUpwVzNTRThLQnZLRWhheUJRYnM?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3382,9 +3725,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T08:46:32.882Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-02T15:06:33.000Z",
@@ -3399,13 +3740,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSVjAyRkxDTUo1bjMtMTF4Z1RsQnlRTzlfNXdmSFlmYlF3aE9STUtQYjlIeGdFbGgydm1ZMWxVNzcxR0ZRTDRWUkpmUk9mM3BfSHg3QlR5Z3l6QWZLUGpzWmRSNDA5Q1VsZlRUaG51MEJxNmRaWTRGNQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3424,9 +3758,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-04T08:46:33.074Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-02T14:00:08.000Z",
@@ -3509,7 +3841,7 @@
  },
  {
   "date": "2026-12-02T12:13:00.000Z",
-  "cat": "Restock",
+  "cat": "Deals",
   "title": "UPS worker accused of stealing $46K in Pokémon cards",
   "summary": "A phone call between a trading card dealer and a potential customer helped investigators solve the alleged theft of $46,000 worth of Pokémon cards from a UPS facility in Florida. The Martin County ...",
   "source": "USA Today",
@@ -4013,21 +4345,9 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5LXJYVmdOS1hPUEczQk4zQkZORkVuaVhtaFRSaXNMaHBvNGlPS3hHWld6N0ZoLUdja1NFYTBFTGZXVDNLTS1iNXNjWWRaSU02VDktOFZ5QjVVWmdMamxMV2NxVUhBSEk?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T17:41:13.716Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-02T07:29:00.000Z",
@@ -4182,12 +4502,12 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://peopleofprint.com/editorial/features/ravensburgers-pokemon-celebration-journey-a-40320-piece-jigsaw-puzzle-that-stretches-6-8-metres/",
-  "thumbUrl": "",
   "siteUrl": "https://peopleofprint.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T17:41:14.724Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1
+  "productPageChecks": 1,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-02T04:29:46.000Z",
@@ -4258,11 +4578,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://fishduck.com/card-rips/pokemon-mystery-box/",
-  "thumbUrl": "",
   "siteUrl": "https://fishduck.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-04T17:41:14.862Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-02T03:57:00.000Z",
@@ -4418,7 +4738,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/dec-1-pokemon-tcg-restock-best-buy-invite-only",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rcdrEwU3wl2POayYphsF1w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -4438,7 +4757,8 @@
   "productSearchRetailer": "Best Buy",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-02T12:20:27.053Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rcdrEwU3wl2POayYphsF1w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-02T01:00:00.000Z",
@@ -5055,513 +5375,18 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.oJ_zBWZQoBVFqtnbd-XvYg&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-12-01T14:30:15.000Z",
-  "cat": "Release",
-  "title": "New Pokémon Eeveelution Designs Officially Revealed for 30th Anniversary",
-  "summary": "A new Pokémon 30th anniversary release features brand-new Eeveelution designs.",
-  "source": "Game Rant on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/new-pokemon-eeveelution-designs-officially-revealed-for-30th-anniversary/ar-AA2iHINH",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.4LiVTw41OskTKfG9sj06eQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "New Pokémon Eeveelution Designs Officially Revealed for 30th Anniversary"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:27.844Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/new-pokemon-eeveelution-designs-officially-revealed-for-30th-anniversary/ar-AA2iHINH",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-02T12:20:27.844Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4LiVTw41OskTKfG9sj06eQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T13:07:00.000Z",
+  "date": "2026-12-01T15:24:30.000Z",
   "cat": "Restock",
-  "title": "Check Out Every Pokémon TCG Product Release for December 2026",
-  "summary": "As 2026 comes to a close, anniversary celebrations are wrapping up with two final Pokémon Trading Card Game products for the year. The first is a pair of tins from the awesome 30th Celebration ...",
-  "source": "GoNintendo",
-  "publisherUrl": "https://gonintendo.com",
-  "sourceUrl": "https://gonintendo.com/contents/67743-check-out-every-pokemon-tcg-product-release-for-december-2026",
-  "imageUrls": [
-   {
-    "url": "https://gonintendo.com/attachments/image/89622/file/medium-a0174458fc149d78e6c317898c38a123.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "image"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:28.652Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://gonintendo.com/contents/67743-check-out-every-pokemon-tcg-product-release-for-december-2026",
-  "siteUrl": "https://gonintendo.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Pokémon Center",
-    "url": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20every%20product%20comes%20anniversary%20celebrations%20wrapping%20final"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20every%20product%20comes%20anniversary%20celebrations%20wrapping%20final"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20every%20product%20comes%20anniversary%20celebrations%20wrapping%20final"
-   }
-  ],
-  "productSearchUrl": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20every%20product%20comes%20anniversary%20celebrations%20wrapping%20final",
-  "productSearchRetailer": "Pokémon Center",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-02T12:20:28.652Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5D8Bn2oWoQWpAp-YbxrRRg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T12:28:07.000Z",
-  "cat": "Deals",
-  "title": "Best Pokémon TCG: Ascended Heroes Booster Bundle slides under market price in extended Cyber Monday deal",
-  "summary": "Best Pokémon TCG: Ascended Heroes Booster Bundle slides under market price in extended Cyber Monday deal Mashable",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3ZheWdmOTd6ZE0zRGZYcFk3TFlGRndXSGpMd2NJR3NiMXdGRkQzMFVwUy1RbzRQRDhXV1Fvdmp4UjJkUEZHUUlYdGU2TXlUOUxoOVF6X2lSLVUzV0NFMlU3ZjZES09qdmtUeTNIblc0bURrdGkyRlBUVGdjY1VLdGVZOEZTZw?oc=5",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/668541_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Ascended Heroes Booster Bundle"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:28.662Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3ZheWdmOTd6ZE0zRGZYcFk3TFlGRndXSGpMd2NJR3NiMXdGRkQzMFVwUy1RbzRQRDhXV1Fvdmp4UjJkUEZHUUlYdGU2TXlUOUxoOVF6X2lSLVUzV0NFMlU3ZjZES09qdmtUeTNIblc0bURrdGkyRlBUVGdjY1VLdGVZOEZTZw?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ascended%20heroes%20bundle%20slides%20under%20market%20extended"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20ascended%20heroes%20bundle%20slides%20under%20market%20extended"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20ascended%20heroes%20bundle%20slides%20under%20market%20extended"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ascended%20heroes%20bundle%20slides%20under%20market%20extended",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-02T12:20:28.662Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T12:18:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon Cards",
-  "summary": "Sign Up to get access to the latest drops, exclusive products and insider updates. From Fragment's Thunderbolt Project to Human Made to G-Shocks, here are some of the best Pokémon streetwear ...",
-  "source": "Complex",
-  "publisherUrl": "https://www.complex.com",
-  "sourceUrl": "https://www.complex.com/tag/pok-mon-cards",
-  "imageUrls": [
-   {
-    "url": "https://www.complex.com/tag/g_auto/v1791997900/sanity-new/do9evgtl35bpwsgvml0u",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pg"
-   },
-   {
-    "url": "https://www.complex.com/tag/g_auto/v1774997328/sanity-new/logan-paul-charizard-pokemon-card-floyd-mayweather-fight-press-conference_ep39nd",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Logan Paul talks about his Charizard Pokemon card chain during his press conference following his contracted exhibition boxing match against Floyd Mayweather at Hard Rock Stadium o"
-   },
-   {
-    "url": "https://www.complex.com/tag/g_auto/v1766635913/sanity-new/GettyImages-1448244823_u307yi",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Santa Claus playing a Wii game at a store display, smiling and holding a controller. A child plays beside him."
-   },
-   {
-    "url": "https://www.complex.com/tag/g_auto/v1732135049/20241117_CC_ShantAtarian-051_802ac8",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "ComplexCon 2024 Floor"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:28.771Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.complex.com/tag/pok-mon-cards",
-  "siteUrl": "https://www.complex.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sign%20access%20drops%20exclusive%20products%20insider%20fragment"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20sign%20access%20drops%20exclusive%20products%20insider%20fragment"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20sign%20access%20drops%20exclusive%20products%20insider%20fragment"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sign%20access%20drops%20exclusive%20products%20insider%20fragment",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-02T12:20:28.771Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.dpHfw4aSSd0XWEK4G3UGrA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T10:38:00.000Z",
-  "cat": "Release",
-  "title": "UPS Worker Arrested for Allegedly Stealing $46,000 in Pokémon Cards After Dealer Tips Off Victim",
-  "summary": "Florida UPS worker Matthew Mazur, 40, faces felony grand theft and trafficking charges after allegedly taking a misrouted shipment of 52 Pokémon card packs worth a ...",
-  "source": "Complex",
-  "publisherUrl": "https://www.complex.com",
-  "sourceUrl": "https://www.complex.com/pop-culture/a/markelibert/ups-pokemon-card-theft-florida-matthew-mazur",
-  "imageUrls": [
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/sanity-new/yzfaws2p4yupdqcif0y0",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Boxes of Pokémon trading cards are displayed on a table, featuring colorful artwork and characters from the Pokémon series."
-   },
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/v1794976855/sanity-new/yfwed7drfl31dz5tnky9",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Jayson Tatum, LeBron James, and Victor Wembanyama are among the 50 best players in the NBA."
-   },
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/v1795210498/sanity-new/pqrqzcfuvzfgrwreyxrt",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Yaxel Lendeborg celebrates during a Golden State Warriors-Memphis Grizzlies game. "
-   },
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/v1793901411/sanity-new/q1o4xnztoi2kyhjxoov8",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Stephon Castle, Cooper Flagg, and Yaxel Lendeborg lead a list of the 25 best NBA players under 25. "
-   },
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/v1792075699/sanity-new/qebsr9oaefk8w0xujxzs",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Colorful collage of Ken Carson, GloRilla, and YoungBoy Never Broke Again performing with the text \"20 best rappers in their 20s\" in bold letters."
-   },
-   {
-    "url": "https://www.complex.com/pop-culture/a/markelibert/w_2048/v1779280596/sanity-new/2026_Complex_100HottestRapper-RightNow-socialLead-notext-4x5_msxkmk",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Drake, Playboi Carti, YoungBoy Never Broke Again and J. Cole are pictured together."
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:29.109Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.complex.com/pop-culture/a/markelibert/ups-pokemon-card-theft-florida-matthew-mazur",
-  "siteUrl": "https://www.complex.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-02T12:20:29.109Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-3AllFE3NhRn8SK5kwLnTg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T10:34:00.000Z",
-  "cat": "Deals",
-  "title": "Florida UPS worker accused of stealing thousands of dollars worth of Pokémon cards",
-  "summary": "The stolen Pokémon cards are worth more than $46,000, according to the Martin County Sheriff's Office. Drones fitted with thermal cameras can assess how much heat is escaping from homes. Worried pet ...",
-  "source": "Yahoo",
-  "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.wtsp.com/video/news/florida-ups-worker-accused-stealing-thousands-pokemon-cards/67-bf6eabf2-6272-4491-af73-b0ea4a022735",
-  "imageUrls": [
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/d25632cc9f8bf1f78ead01f1218f02acc6e9dd37b27ae878dab5c24cf4581157/lightyear_networkapi/resizefill_h100%3Bquality_100%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2FWTSP-Dark.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "WTSP"
-   },
-   {
-    "url": "https://s.yimg.com/lo/mysterio/api/9855ab6371e2f7ab4f1c0240e27be733dd5284ae2eeabb249173d1de2e538adb/lightyear_networkapi/resizefill_w640%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwtsp_tegna_videos_473%2Fb2e9357ba5ceb191c6ba191ff6daeb13.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "0 1 0 12H7.688c-.877.657-1.989 1.483-2.688 2v-2.342A6.002 6.002 0 0 1 7 1zM7 2.6a4.4 4.4 0 0 0 0 8.8h2a4.4 4.4 0 0 0 0-8.8z\"> The stolen Pok"
-   }
-  ],
-  "imageLookupAt": "2026-12-05T00:34:10.966Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.yahoo.com/news/videos/florida-ups-worker-accused-stealing-183430658.html",
-  "siteUrl": "https://www.wtsp.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-05T00:34:10.966Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.0tHBFXwag0aCjqH6ptZsdQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T09:38:39.000Z",
-  "cat": "Deals",
-  "title": "One of the Pokémon TCG's most affordable 30th Celebration sets is now over half-price for Black Friday",
-  "summary": "One of the Pokémon TCG's most affordable 30th Celebration sets is now over half-price for Black Friday IGN",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGtLTkFlcV9RWmhsajBlejhsWHJBU29OMnVtQnQ2U3BRbjRJdXlrendfNDBrYkRwandZb0hkV3NFb3BmeEJ1Y015ZG9keVJrNnpva09oVU85UEZFa1NReUNHV1lzSXNUMjBfUEFPQ1RIRDY5ZVhLU1JJTThQS3V6RGpiMkZFcFFEZ3dWS2pTZTBqNkJzVmhWcQ?oc=5",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704143_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "30th Celebration Elite Trainer Box"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:29.182Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGtLTkFlcV9RWmhsajBlejhsWHJBU29OMnVtQnQ2U3BRbjRJdXlrendfNDBrYkRwandZb0hkV3NFb3BmeEJ1Y015ZG9keVJrNnpva09oVU85UEZFa1NReUNHV1lzSXNUMjBfUEFPQ1RIRDY5ZVhLU1JJTThQS3V6RGpiMkZFcFFEZ3dWS2pTZTBqNkJzVmhWcQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20affordable%2030th%20celebration%20sets%20over%20half"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20affordable%2030th%20celebration%20sets%20over%20half"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20affordable%2030th%20celebration%20sets%20over%20half"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20affordable%2030th%20celebration%20sets%20over%20half",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-02T12:20:29.182Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T09:34:12.000Z",
-  "cat": "Deals",
-  "title": "You Can Now Pick Up Six Pokémon TCG Delta Reign Booster Packs for Less Than $50",
-  "summary": "You Can Now Pick Up Six Pokémon TCG Delta Reign Booster Packs for Less Than $50 IGN",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjF6VnhPS3J6NGFMY2JWRVJRTVVMWGR3YVU4cFpPLWxqU2NyU00yNGl4SG15ZDJyWWpxbHhPZHkyLXZrRl9pNTA3MHE4MGJLbnBnWkRpek44S093SnFuejdIaUg3YWZmRjNQQlRKWTh5UEFCTVFMaHBfeDdPZUhqTGJuUXpMdmFlTjFwYXJn?oc=5",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Delta Reign Elite Trainer Box"
-   }
-  ],
-  "imageLookupAt": "2026-12-02T12:20:29.481Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjF6VnhPS3J6NGFMY2JWRVJRTVVMWGR3YVU4cFpPLWxqU2NyU00yNGl4SG15ZDJyWWpxbHhPZHkyLXZrRl9pNTA3MHE4MGJLbnBnWkRpek44S093SnFuejdIaUg3YWZmRjNQQlRKWTh5UEFCTVFMaHBfeDdPZUhqTGJuUXpMdmFlTjFwYXJn?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pick%20delta%20reign%20less%20than"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pick%20delta%20reign%20less%20than"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pick%20delta%20reign%20less%20than"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pick%20delta%20reign%20less%20than",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-02T12:20:29.481Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T09:31:00.000Z",
-  "cat": "Release",
-  "title": "Live Florida news updates: UPS employee accused in Pokémon card heist",
-  "summary": "Follow our updates for developing Florida news, weather, politics, things to do and other stories from around the state Dec. 1, 2026.",
-  "source": "Jets Wire",
-  "publisherUrl": "https://jetswire.usatoday.com",
-  "sourceUrl": "https://jetswire.usatoday.com/story/news/state/2026/12/01/florida-news-today-breaking-latest-updates--live/93023030007/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.Ej8UlLdrhOykBHSQManjpw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Live Florida news updates: UPS employee accused in Pokémon card heist"
-   }
-  ],
-  "imageLookupAt": "2026-12-05T00:34:11.193Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://jetswire.usatoday.com/story/news/state/2026/12/01/florida-news-today-breaking-latest-updates--live/93023030007/",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20florida%20news%20employee%20accused%20heist%20follow%20developing"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20florida%20news%20employee%20accused%20heist%20follow%20developing"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20florida%20news%20employee%20accused%20heist%20follow%20developing"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20florida%20news%20employee%20accused%20heist%20follow%20developing",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-05T00:34:11.193Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ej8UlLdrhOykBHSQManjpw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-01T09:30:54.000Z",
-  "cat": "Deals",
-  "title": "Amazon Is Selling Pokémon TCG Tins Worth Over $53 for Just $35 This Black Friday",
-  "summary": "Amazon Is Selling Pokémon TCG Tins Worth Over $53 for Just $35 This Black Friday IGN",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMG5VTmRNZXNjSkl5VmI2eHExU3JxWlpYR2FlZ3BqZlo5U19XRGhGRXozUkV1dlc4OFRXOUhHTENqN19XcHFSVXNpSHR0UTF3TmZMSHlsa0lwa2xCOHJqdUplb0VoQUVUQ1d1UGxDQkNJOWhLZEZlVXNhNjZSUFo0ZQ?oc=5",
+  "title": "All Pokémon Legends Z-A Mystery Gift Codes and Rewards (December 2026)",
+  "summary": "All Pokémon Legends Z-A Mystery Gift Codes and Rewards (December 2026) GamesRadar PLUS",
+  "source": "GamesRadar PLUS",
+  "publisherUrl": "https://www.gamesradar.com",
+  "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOem1sODhaQWJRVHhaYzNGWW8yYlp2VlVBQ0E5bnZkWHluWm82UGszQkIxQjc3c0FWMldXcENvWldJXzR3QmlWTmMyRnUtcjBpV3IxVEZHRk9CR1NTY25tbVpBbjUxdHEtMXNNSWd5NFR5OWRuSEptc3ZGVERmTnM5dzVfbkJLVTQ?oc=5",
   "imageUrls": [],
-  "imageLookupAt": "2026-12-05T00:34:11.496Z",
+  "imageLookupAt": "2026-12-07T03:43:34.833Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMG5VTmRNZXNjSkl5VmI2eHExU3JxWlpYR2FlZ3BqZlo5U19XRGhGRXozUkV1dlc4OFRXOUhHTENqN19XcHFSVXNpSHR0UTF3TmZMSHlsa0lwa2xCOHJqdUplb0VoQUVUQ1d1UGxDQkNJOWhLZEZlVXNhNjZSUFo0ZQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20selling%20tins%20worth%20over%20just%20black%20friday"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20selling%20tins%20worth%20over%20just%20black%20friday"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20selling%20tins%20worth%20over%20just%20black%20friday"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20selling%20tins%20worth%20over%20just%20black%20friday",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-05T00:34:11.496Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-01T09:16:00.000Z",
-  "cat": "Promo",
-  "title": "Florida UPS employee accused in grand theft of $46K in Pokémon cards",
-  "summary": "Matthew Mazur, 40, a UPS employee, was arrested Nov. 27 on charges of grand theft and dealing in stolen property.",
-  "source": "Saints Wire",
-  "publisherUrl": "https://saintswire.usatoday.com",
-  "sourceUrl": "https://saintswire.usatoday.com/story/news/crime/martin-county/2026/12/01/florida-ups-employee-accused-stealing-pokemon-cards-stuart-facility/93032951007/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.At7g00cYd8KYBPmrfYDfZg&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Florida UPS employee accused in grand theft of $46K in Pokémon cards"
-   }
-  ],
-  "imageLookupAt": "2026-12-05T00:34:11.687Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://saintswire.usatoday.com/story/news/crime/martin-county/2026/12/01/florida-ups-employee-accused-stealing-pokemon-cards-stuart-facility/93032951007/",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOem1sODhaQWJRVHhaYzNGWW8yYlp2VlVBQ0E5bnZkWHluWm82UGszQkIxQjc3c0FWMldXcENvWldJXzR3QmlWTmMyRnUtcjBpV3IxVEZHRk9CR1NTY25tbVpBbjUxdHEtMXNNSWd5NFR5OWRuSEptc3ZGVERmTnM5dzVfbkJLVTQ?oc=5",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -5573,10 +5398,9 @@
   "productSearchUrl": "",
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-05T00:34:11.687Z",
+  "productLookupAt": "2026-12-07T03:43:34.833Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.At7g00cYd8KYBPmrfYDfZg&pid=News&w=480&h=360&c=14"
+  "productVerifiedAt": ""
  }
 ]
