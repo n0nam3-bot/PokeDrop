@@ -34,31 +34,31 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 7,
-      "itemsWithImages": 91,
+      "pagesChecked": 13,
+      "itemsWithImages": 95,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 66,
-      "productSearchLinksAvailable": 66,
-      "productPagesMissing": 54,
-      "productDetailPagesChecked": 23,
+      "retailerSearchFallbacks": 69,
+      "productSearchLinksAvailable": 69,
+      "productPagesMissing": 51,
+      "productDetailPagesChecked": 22,
       "imageErrors": 0,
       "search": {
-        "requests": 25,
-        "successfulQueries": 21,
-        "resultLinks": 198,
+        "requests": 45,
+        "successfulQueries": 45,
+        "resultLinks": 426,
         "errors": 0,
-        "bingRequests": 23,
-        "duckDuckGoRequests": 2
+        "bingRequests": 45,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 178,
-    "uniqueLeads": 121,
-    "savedLeads": 8,
-    "directEntryLinksFound": 8,
+    "searchResults": 180,
+    "uniqueLeads": 123,
+    "savedLeads": 9,
+    "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
     "entryLookupsThisRun": 15,
     "entryLookupErrors": 0,
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Pokémon card raffles",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "GameStop giveaways",
@@ -156,30 +156,30 @@
       }
     ],
     "entrySearchFallbacks": 13,
-    "qualifiedLeads": 13,
-    "rejectedLeads": 108,
+    "qualifiedLeads": 14,
+    "rejectedLeads": 109,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 15,
-      "prizeDetailsFound": 5,
+      "prizeDetailsFound": 6,
       "startDatesFound": 1,
-      "endDatesFound": 1,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 108,
-      "entryLinksValidated": 0,
+      "endDatesFound": 2,
+      "prizeImagesFound": 8,
+      "rejectedFalsePositives": 109,
+      "entryLinksValidated": 1,
       "search": {
-        "requests": 29,
-        "successfulQueries": 25,
-        "resultLinks": 230,
+        "requests": 49,
+        "successfulQueries": 49,
+        "resultLinks": 462,
         "errors": 0,
-        "bingRequests": 27,
-        "duckDuckGoRequests": 2
+        "bingRequests": 49,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-08T03:57:55.671Z",
+    "checkedAt": "2026-12-08T15:16:02.046Z",
     "sources": [
       "TCG Drop Radar"
     ],
