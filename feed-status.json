@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 112,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
@@ -14,7 +14,7 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 64
+        "results": 12
       },
       {
         "name": "Rare Drop",
@@ -34,33 +34,33 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 16,
-      "itemsWithImages": 89,
+      "pagesChecked": 7,
+      "itemsWithImages": 91,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 62,
-      "productSearchLinksAvailable": 62,
-      "productPagesMissing": 58,
+      "retailerSearchFallbacks": 66,
+      "productSearchLinksAvailable": 66,
+      "productPagesMissing": 54,
       "productDetailPagesChecked": 23,
       "imageErrors": 0,
       "search": {
-        "requests": 64,
-        "successfulQueries": 64,
-        "resultLinks": 588,
+        "requests": 25,
+        "successfulQueries": 21,
+        "resultLinks": 198,
         "errors": 0,
-        "bingRequests": 64,
-        "duckDuckGoRequests": 0
+        "bingRequests": 23,
+        "duckDuckGoRequests": 2
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 217,
-    "uniqueLeads": 158,
+    "searchResults": 178,
+    "uniqueLeads": 121,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 16,
+    "entryLookupsThisRun": 15,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Pokémon card raffles",
@@ -92,7 +92,7 @@
       {
         "name": "Elite Trainer Box prizes",
         "ok": true,
-        "results": 2
+        "results": 3
       },
       {
         "name": "TCG sweepstakes",
@@ -147,7 +147,7 @@
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 50
+        "results": 11
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 15,
-    "qualifiedLeads": 15,
-    "rejectedLeads": 143,
+    "entrySearchFallbacks": 13,
+    "qualifiedLeads": 13,
+    "rejectedLeads": 108,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 16,
+      "publisherPagesChecked": 15,
       "prizeDetailsFound": 5,
       "startDatesFound": 1,
-      "endDatesFound": 2,
+      "endDatesFound": 1,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 143,
+      "rejectedFalsePositives": 108,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 76,
-        "successfulQueries": 76,
-        "resultLinks": 704,
+        "requests": 29,
+        "successfulQueries": 25,
+        "resultLinks": 230,
         "errors": 0,
-        "bingRequests": 76,
-        "duckDuckGoRequests": 0
+        "bingRequests": 27,
+        "duckDuckGoRequests": 2
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-07T14:37:02.268Z",
+    "checkedAt": "2026-12-08T03:57:55.671Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 8,
     "withImage": 8,
-    "newsImagesAdded": 1
+    "newsImagesAdded": 0
   }
 }
