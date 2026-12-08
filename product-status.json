@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-08T04:09:49.557Z",
+  "lastScanAt": "2026-12-08T15:29:40.217Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
   "productsFound": 27,
-  "productsChecked": 29,
-  "productsVerified": 22,
+  "productsChecked": 30,
+  "productsVerified": 21,
   "alertsSent": 0,
   "sources": [
     {
@@ -59,7 +59,7 @@
       "ok": true,
       "responded": true,
       "productsFound": 12,
-      "pagesChecked": 19,
+      "pagesChecked": 20,
       "method": "retailer-search",
       "error": "Product detail page did not confirm a Pokémon TCG item"
     },
