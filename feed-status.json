@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 13,
-      "itemsWithImages": 95,
+      "pagesChecked": 17,
+      "itemsWithImages": 103,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 69,
-      "productSearchLinksAvailable": 69,
-      "productPagesMissing": 51,
-      "productDetailPagesChecked": 22,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
+      "productDetailPagesChecked": 21,
       "imageErrors": 0,
       "search": {
-        "requests": 45,
-        "successfulQueries": 45,
-        "resultLinks": 426,
+        "requests": 57,
+        "successfulQueries": 57,
+        "resultLinks": 522,
         "errors": 0,
-        "bingRequests": 45,
+        "bingRequests": 57,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 180,
-    "uniqueLeads": 123,
+    "searchResults": 178,
+    "uniqueLeads": 122,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 15,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "GameStop giveaways",
@@ -137,7 +137,7 @@
       {
         "name": "Pokémon Center lotteries",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Local card shop contests",
@@ -155,12 +155,12 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 13,
-    "qualifiedLeads": 14,
+    "entrySearchFallbacks": 12,
+    "qualifiedLeads": 13,
     "rejectedLeads": 109,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 15,
+      "publisherPagesChecked": 13,
       "prizeDetailsFound": 6,
       "startDatesFound": 1,
       "endDatesFound": 2,
@@ -168,18 +168,18 @@
       "rejectedFalsePositives": 109,
       "entryLinksValidated": 1,
       "search": {
-        "requests": 49,
-        "successfulQueries": 49,
-        "resultLinks": 462,
+        "requests": 57,
+        "successfulQueries": 57,
+        "resultLinks": 522,
         "errors": 0,
-        "bingRequests": 49,
+        "bingRequests": 57,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-08T15:16:02.046Z",
+    "checkedAt": "2026-12-09T01:23:05.971Z",
     "sources": [
       "TCG Drop Radar"
     ],
