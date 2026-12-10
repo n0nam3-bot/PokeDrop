@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 58,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Deals",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 11
+        "results": 12
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 11,
-      "itemsWithImages": 103,
+      "pagesChecked": 16,
+      "itemsWithImages": 110,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 65,
-      "productSearchLinksAvailable": 65,
-      "productPagesMissing": 55,
-      "productDetailPagesChecked": 24,
+      "retailerSearchFallbacks": 67,
+      "productSearchLinksAvailable": 67,
+      "productPagesMissing": 53,
+      "productDetailPagesChecked": 23,
       "imageErrors": 0,
       "search": {
-        "requests": 35,
-        "successfulQueries": 35,
-        "resultLinks": 329,
+        "requests": 57,
+        "successfulQueries": 57,
+        "resultLinks": 510,
         "errors": 0,
-        "bingRequests": 35,
+        "bingRequests": 57,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 178,
-    "uniqueLeads": 120,
+    "searchResults": 176,
+    "uniqueLeads": 122,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 13,
+    "entryLookupsThisRun": 18,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -117,17 +117,17 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Costco giveaways",
@@ -142,12 +142,12 @@
       {
         "name": "Local card shop contests",
         "ok": true,
-        "results": 12
+        "results": 10
       },
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 12,
-    "qualifiedLeads": 13,
-    "rejectedLeads": 107,
+    "entrySearchFallbacks": 15,
+    "qualifiedLeads": 16,
+    "rejectedLeads": 106,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 13,
-      "prizeDetailsFound": 7,
-      "startDatesFound": 1,
+      "publisherPagesChecked": 18,
+      "prizeDetailsFound": 6,
+      "startDatesFound": 3,
       "endDatesFound": 2,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 107,
+      "rejectedFalsePositives": 106,
       "entryLinksValidated": 1,
       "search": {
-        "requests": 35,
-        "successfulQueries": 35,
-        "resultLinks": 329,
+        "requests": 65,
+        "successfulQueries": 65,
+        "resultLinks": 588,
         "errors": 0,
-        "bingRequests": 35,
+        "bingRequests": 65,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-09T13:12:15.005Z",
+    "checkedAt": "2026-12-10T19:59:07.170Z",
     "sources": [
       "TCG Drop Radar"
     ],
