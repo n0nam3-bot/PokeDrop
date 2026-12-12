@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 12,
-      "itemsWithImages": 112,
+      "pagesChecked": 10,
+      "itemsWithImages": 113,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 66,
       "productSearchLinksAvailable": 66,
       "productPagesMissing": 54,
-      "productDetailPagesChecked": 22,
+      "productDetailPagesChecked": 23,
       "imageErrors": 0,
       "search": {
-        "requests": 47,
-        "successfulQueries": 47,
-        "resultLinks": 430,
+        "requests": 38,
+        "successfulQueries": 38,
+        "resultLinks": 363,
         "errors": 0,
-        "bingRequests": 47,
+        "bingRequests": 38,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,7 +55,7 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 175,
+    "searchResults": 174,
     "uniqueLeads": 122,
     "savedLeads": 9,
     "directEntryLinksFound": 9,
@@ -147,7 +147,7 @@
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -161,25 +161,25 @@
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 14,
-      "prizeDetailsFound": 7,
+      "prizeDetailsFound": 5,
       "startDatesFound": 1,
       "endDatesFound": 2,
       "prizeImagesFound": 7,
       "rejectedFalsePositives": 109,
       "entryLinksValidated": 1,
       "search": {
-        "requests": 51,
-        "successfulQueries": 51,
-        "resultLinks": 463,
+        "requests": 38,
+        "successfulQueries": 38,
+        "resultLinks": 363,
         "errors": 0,
-        "bingRequests": 51,
+        "bingRequests": 38,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-11T10:04:20.580Z",
+    "checkedAt": "2026-12-12T03:34:58.770Z",
     "sources": [
       "TCG Drop Radar"
     ],
