@@ -37,7 +37,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -117,7 +117,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -157,7 +157,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -197,7 +197,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -237,7 +237,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "origin": "drop-feed",
@@ -277,47 +277,7 @@
   "status": "Closed",
   "statusNote": "Closed Sun, Nov 1, 10:00 AM ET.",
   "statusDate": "2026-11-01T15:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-walmart-pokemon-drawing-is-open-now-closes-6pm-et-9687",
-  "title": "Walmart Pokémon drawing is open now - closes 6pm ET",
-  "date": "2026-10-28T16:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9687/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9687/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9687/",
-  "store": "Walmart",
-  "retailer": "Walmart",
-  "summary": "Ascended Heroes ETB, Prismatic Evolutions ETB and a 30th Celebration bundle. Free to enter until 6pm ET.",
-  "prize": "Ascended Heroes Elite Trainer Box",
-  "startDate": "",
-  "endDate": "2026-10-28T22:00:00.000Z",
-  "hint": "live",
-  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
-  "entryLinkLabel": "Enter the Walmart drawing",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Walmart",
-  "productName": "Ascended Heroes Elite Trainer Box",
-  "productSearchUrl": "https://www.walmart.com/search?q=Ascended%20Heroes%20Elite%20Trainer%20Box",
-  "productSearchRetailer": "Walmart",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/668496_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Ascended Heroes Elite Trainer Box"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Wed, Oct 28, 6:00 PM ET.",
-  "statusDate": "2026-10-28T22:00:00.000Z",
-  "lastVerifiedAt": "2026-12-12T03:34:58.770Z"
+  "lastVerifiedAt": "2026-12-12T19:14:53.380Z"
  },
  {
   "date": "2026-11-02T01:42:00.000Z",
@@ -325,9 +285,9 @@
   "summary": "Greysun is a Senior Editor (Guides) at GameRant, where he oversees game help coverage for everything from the biggest AAA releases to standout indie and live-service titles. Professionally, Greysun ...",
   "source": "Game Rant",
   "store": "Target",
-  "status": "Open",
+  "status": "Closed",
   "statusDate": "2026-12-12T04:59:59.000Z",
-  "statusNote": "The event page lists a future entry deadline; confirm eligibility and rules.",
+  "statusNote": "The listed entry deadline has passed.",
   "url": "https://gamerant.com/target-pokemon-tcg-lottery-drawing-system-explained/",
   "sourceUrl": "https://gamerant.com/target-pokemon-tcg-lottery-drawing-system-explained/",
   "publisherUrl": "https://gamerant.com",
