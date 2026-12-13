@@ -1,5 +1,109 @@
 [
  {
+  "date": "2026-12-13T05:32:50.000Z",
+  "cat": "Release",
+  "title": "McDonald's is replacing Pokémon Happy Meals with a brand new anime collection",
+  "summary": "Anime fans may be visiting McDonald's pretty soon, as a new Uno X Anime promotion is headed to the fast food chain. Has multiple anime series included.",
+  "source": "Men's Journal on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/entertainment/general/mcdonald-s-is-replacing-pok%C3%A9mon-happy-meals-with-a-brand-new-anime-collection/ar-AA2jrMME",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-13T23:58:45.724Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/entertainment/general/mcdonald-s-is-replacing-pok%C3%A9mon-happy-meals-with-a-brand-new-anime-collection/ar-AA2jrMME",
+  "thumbUrl": "",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-13T23:58:45.724Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-13T01:53:00.000Z",
+  "cat": "Deals",
+  "title": "Ultra Rare Promo Pokémon Card From 1999 Sells For Over $610,000",
+  "summary": "Pokémon TCG has seen some extraordinary sales in 2026, with rare promotional cards and vintage collectibles attracting increasingly eye-watering prices, such as a super rare promo going for over $600k ...",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/pokemon-tcg-snap-promo-koffing-card-613000-dollars-sale/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon_firered_leafgreen_pokemon_mansion_walkthrough_2-1-1.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "An image of the Pokemon Mansion in Pokemon FRLG with a Japanese Pokemon card background as overlay"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/01/mixcollage-12-jan-2025-05-55-am-7534.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Valuable Pikachu Promo Cards"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/09/1999-pokemon-snap-articuno-card.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "1999 pokemon snap articuno card"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-snap-tcg-card-charmander.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-snap-tcg-card-charmander"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/team-rocket-from-pokemon-looking-shocked-1.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokemon anime's Team Rocket behind bars"
+   }
+  ],
+  "imageLookupAt": "2026-12-13T23:58:45.725Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/pokemon-tcg-snap-promo-koffing-card-613000-dollars-sale/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.67FxLay0W7aAvcT7c_PMKA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ultra%201999%20sells%20over%20seen%20some%20extraordinary"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20ultra%201999%20sells%20over%20seen%20some%20extraordinary"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20ultra%201999%20sells%20over%20seen%20some%20extraordinary"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ultra%201999%20sells%20over%20seen%20some%20extraordinary",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-13T23:58:45.725Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-13T00:00:00.000Z",
   "cat": "Deals",
   "title": "Playtime's over: adult money fuels Singapore's Pokémon boom",
@@ -19,7 +123,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.scmp.com/week-asia/economics/article/3377780/playtimes-over-adult-money-fuels-singapores-pokemon-boom",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.aS_gPstyo8toHkkX1neoHw&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -34,7 +137,105 @@
   "productLookupAt": "2026-12-13T08:04:26.532Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.aS_gPstyo8toHkkX1neoHw&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-12T21:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "How Pokémon became the biggest franchise in the world",
+  "summary": "Somehow, a game about imaginary creatures stuffed into tiny red-and-white balls grew into a universe so vast it's outlasted nearly everything that came after it. Pokémon began quietly in 1996, with ...",
+  "source": "Savvy Gamer on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/how-pok%C3%A9mon-became-the-biggest-franchise-in-the-world/ar-AA2jrTJq",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.uXham7lc55cKtnsmxUk2TA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "How Pokémon became the biggest franchise in the world"
+   }
+  ],
+  "imageLookupAt": "2026-12-13T23:58:45.726Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/general/how-pok%C3%A9mon-became-the-biggest-franchise-in-the-world/ar-AA2jrTJq",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.uXham7lc55cKtnsmxUk2TA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-13T23:58:45.726Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
   "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-12T14:53:13.000Z",
+  "cat": "Deals",
+  "title": "Pokémon Card Burglary Ends in Car Chase",
+  "summary": "A Pokémon card theft incident involving thousands of dollars of value ended in a dangerous card chase.",
+  "source": "Game Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-in/news/other/pokemon-card-burglary-ends-in-car-chase/ar-AA2jsqgO",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/team-rocket-from-pokemon-looking-shocked-1.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokemon anime's Team Rocket behind bars"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/07/pokemon-anime-officer-jenny.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-anime-officer-jenny"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-tcg-price-inflation-drop-expert-analysis-gamerant-1.jpg?q=49&fit=crop&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pikachu pokemon tcg cards featured in the pokemon 30th anniversary event."
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/pokemon-winds-and-waves-beating-persona-6.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-winds-and-waves-beating-persona-6"
+   }
+  ],
+  "imageLookupAt": "2026-12-13T08:04:27.164Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-in/news/other/pokemon-card-burglary-ends-in-car-chase/ar-AA2jsqgO",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AOulurRSu6WKx06ldc9l4A&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
+   }
+  ],
+  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked",
+  "productSearchRetailer": "Target",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-13T08:04:27.164Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-12T12:08:00.000Z",
@@ -57,21 +258,9 @@
   "imageLookupVersion": 7,
   "url": "https://en.softonic.com/articles/kirbys-game-key-card-could-mean-very-bad-news-for-the-future-of-pokemon",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.OXykSPAm8YnqjcyFRW1-7Q&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-13T08:04:26.533Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-12T10:33:09.000Z",
@@ -93,7 +282,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-au/gaming/the-pokemon-company/8-strongest-humanoid-pokemon-ranked/ar-AA2jrweJ",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-84vKZ5rqooe-iX1fxADaA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -108,7 +296,8 @@
   "productLookupAt": "2026-12-13T08:04:26.534Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-84vKZ5rqooe-iX1fxADaA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-12T06:18:13.000Z",
@@ -166,7 +355,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-gb/news/other/10-pok%C3%A9mon-that-the-community-ruined/ar-AA2jpUbR",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ugkRs_yidCrB3olN0GQ9hQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -181,75 +369,8 @@
   "productLookupAt": "2026-12-13T08:04:26.535Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-12T02:53:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon Card Burglary Ends in Car Chase",
-  "summary": "An alleged Pokémon TCG heist incident involving two masked men saw Anaheim police pulling out helicopters during a dangerous car chase. The Pokémon Trading Card Game has grown into one of the world's ...",
-  "source": "Game Rant",
-  "publisherUrl": "https://gamerant.com",
-  "sourceUrl": "https://gamerant.com/pokemon-tcg-cards-theft-anaheim-10000-dollars/",
-  "imageUrls": [
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/team-rocket-from-pokemon-looking-shocked-1.jpg?&fit=crop&w=1600&h=900",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokemon anime's Team Rocket behind bars"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/07/pokemon-anime-officer-jenny.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon-anime-officer-jenny"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-tcg-price-inflation-drop-expert-analysis-gamerant-1.jpg?q=49&fit=crop&w=252&h=183&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pikachu pokemon tcg cards featured in the pokemon 30th anniversary event."
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/pokemon-winds-and-waves-beating-persona-6.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon-winds-and-waves-beating-persona-6"
-   }
-  ],
-  "imageLookupAt": "2026-12-13T08:04:27.164Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://gamerant.com/pokemon-tcg-cards-theft-anaheim-10000-dollars/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.zQCSH5vRBTCoZK8eihsBYA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked"
-   }
-  ],
-  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20burglary%20chase%20alleged%20heist%20incident%20involving%20masked",
-  "productSearchRetailer": "Target",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-13T08:04:27.164Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ugkRs_yidCrB3olN0GQ9hQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-12T02:00:00.000Z",
@@ -272,13 +393,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.nytimes.com/2026/12/12/movies/joey-graziadei-holiday-spark-traitors.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.J0i08iIYereXibm1lj8Vbw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -297,9 +411,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-13T08:04:27.377Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-11T22:18:00.000Z",
@@ -537,12 +649,12 @@
  },
  {
   "date": "2026-12-11T18:25:11.000Z",
-  "cat": "Release",
+  "cat": "Promo",
   "title": "5 most valuable Pikachu Pokémon cards released in 2026, ranked by price",
   "summary": "The Pokémon Trading Card Game has released a lot of Pikachu cards in 2026, but only a handful have retained any significant value.",
   "source": "Comic Book Resources on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/5-most-valuable-pikachu-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jpgwQ",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/5-most-valuable-pikachu-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jpgwQ",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.h_xGsYNca_0CS8_hZ6sncg&pid=News&w=480&h=360&c=14",
@@ -554,7 +666,7 @@
   "imageLookupAt": "2026-12-12T19:14:18.532Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/5-most-valuable-pikachu-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jpgwQ",
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/5-most-valuable-pikachu-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jpgwQ",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.h_xGsYNca_0CS8_hZ6sncg&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -870,6 +982,45 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.zwU6zW66Mad4xGBWdUfkQQ&pid=News&w=480&h=360&c=14"
  },
  {
+  "date": "2026-12-11T12:43:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon card heist ends in wrong-way police chase, crash on Orange County freeway",
+  "summary": "Police leapt into action to \"catch 'em all\" after a Pokémon heist at an Anaheim card shop lead to a wrong-way chase on several Orange County freeways.",
+  "source": "KTLA",
+  "publisherUrl": "https://ktla.com",
+  "sourceUrl": "https://ktla.com/video/pok%c3%a9mon-card-heist-ends-in-wrong-way-police-chase-crash-on-orange-county-freeway/12455878/",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-13T23:58:45.726Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://ktla.com/video/pok%c3%a9mon-card-heist-ends-in-wrong-way-police-chase-crash-on-orange-county-freeway/12455878/",
+  "thumbUrl": "",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20heist%20wrong%20police%20chase%20crash%20orange%20county"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20heist%20wrong%20police%20chase%20crash%20orange%20county"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20heist%20wrong%20police%20chase%20crash%20orange%20county",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-13T23:58:45.726Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-11T12:34:34.000Z",
   "cat": "Release",
   "title": "Pokémon: Wild Card Trailer Includes Unreleased Tcg Cards",
@@ -987,7 +1138,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ph/gaming/the-pokemon-company/man-wants-20-000-for-a-pok%C3%A9mon-card-that-last-sold-for-460-then-gets-angry-when-nobody-buys-it/vi-AA2jmISW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.fvj9442hWjFLrUrK3tS73g&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -1015,7 +1165,8 @@
   "productLookupAt": "2026-12-13T08:04:27.510Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.fvj9442hWjFLrUrK3tS73g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-11T07:44:25.000Z",
@@ -1574,10 +1725,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://pokemongohub.net/post/event/pokemon-fossil-museum-in-gwangju-korea-exclusive-event/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.L8IsgfC1_aI0vBMbpfLBHQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-11T10:04:10.257Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.L8IsgfC1_aI0vBMbpfLBHQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-10T21:38:00.000Z",
@@ -1854,7 +2005,7 @@
  },
  {
   "date": "2026-12-10T16:00:00.000Z",
-  "cat": "Release",
+  "cat": "Promo",
   "title": "Fortnite Gets Palworld Crossover Before Pokémon, Get Free Depresso Skin with Purchase",
   "summary": "Fortnite gets a Palworld crossover before Pokémon, and you can get the Depresso skin for free in-game as an in-game purchase.",
   "source": "Beebom",
@@ -1978,6 +2129,43 @@
   "productLookupAt": "2026-12-13T08:04:27.675Z",
   "productLookupVersion": 7,
   "productPageChecks": 1,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-10T11:43:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Every Pokémon Now Available on Pokémon Center's 30th Celebration Character T-Shirts",
+  "summary": "Great news for fans of Bulbasaur, Pecharunt, or any Pokémon in between: Every single Pokémon, from Kanto to Paldea, can now be featured on a custom T-shirt at Pokémon Center! The 30th Celebration ...",
+  "source": "GoNintendo",
+  "publisherUrl": "https://gonintendo.com",
+  "sourceUrl": "https://gonintendo.com/contents/68108-every-pokemon-now-available-on-pokemon-center-s-30th-celebration-character-t-shirts",
+  "imageUrls": [
+   {
+    "url": "https://gonintendo.com/attachments/image/90066/file/medium-1257ab30330701960e284cfc22892298.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "image"
+   }
+  ],
+  "imageLookupAt": "2026-12-13T23:58:46.373Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gonintendo.com/contents/68108-every-pokemon-now-available-on-pokemon-center-s-30th-celebration-character-t-shirts",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.OeHXCfC22Sc7-o3a2pcx1Q&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gonintendo.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-13T23:58:46.373Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
   "productVerifiedAt": ""
  },
  {
@@ -2139,7 +2327,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-poster-collection-is-under-41-on-amazon-19-off/ar-AA2jk030",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.IwnJxKf-a51d6xx9WtNkLg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -2159,7 +2346,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-10T19:58:56.038Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.IwnJxKf-a51d6xx9WtNkLg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-10T08:22:00.000Z",
@@ -2283,11 +2471,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gamerant.com/pokemon-legends-z-a-free-shiny-yveltal-when-how-to-get/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.buMMj6-NDA2rLF3ctP2Kkw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-10T19:58:54.171Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.buMMj6-NDA2rLF3ctP2Kkw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-10T06:03:00.000Z",
@@ -2339,11 +2527,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/pokemon-plushpalooza-2026-plushies-squishmallows-sitting-cuties-how-to",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NlCItQzemoeE8x0Z7dOvHA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-11T10:04:11.547Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.NlCItQzemoeE8x0Z7dOvHA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-10T05:58:00.000Z",
@@ -2377,11 +2565,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.nerdly.co.uk/card-rips/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.PYxKtG3kVMzH1vcp67Rqeg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.nerdly.co.uk",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-10T19:58:54.172Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.PYxKtG3kVMzH1vcp67Rqeg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-10T05:58:00.000Z",
@@ -3283,12 +3471,12 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://collabo-cafe.com/en/events/collabo/pokemon-wild-card-movie-teaser2-2026/",
-  "thumbUrl": "",
   "siteUrl": "https://collabo-cafe.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-09T13:12:07.243Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1
+  "productPageChecks": 1,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-09T01:40:00.000Z",
@@ -5362,251 +5550,5 @@
   "productLookupAt": "2026-12-08T03:57:46.805Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.UuLNovvj1GehBl2LQZ_oSA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-07T12:34:00.000Z",
-  "cat": "Deals",
-  "title": "Squishies, Pokémon Cards Top Christmas Lists. These Retailers Benefit.",
-  "summary": "Times have changed, but children (and some adults) are still asking Santa for more than just tech. Squishies and collectible cards are among this year's hottest gifts-a Christmas miracle for parents ...",
-  "source": "Barron's",
-  "publisherUrl": "https://www.barrons.com",
-  "sourceUrl": "https://www.barrons.com/articles/squishies-pokemon-christmas-walmart-amazon-d0ebfe09",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.u7fXGPPphOss8cJrElvAzQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Squishies, Pokémon Cards Top Christmas Lists. These Retailers Benefit."
-   }
-  ],
-  "imageLookupAt": "2026-12-08T03:57:46.806Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.barrons.com/articles/squishies-pokemon-christmas-walmart-amazon-d0ebfe09",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20squishies%20christmas%20lists%20these%20retailers%20benefit%20times"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20squishies%20christmas%20lists%20these%20retailers%20benefit%20times"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20squishies%20christmas%20lists%20these%20retailers%20benefit%20times"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20squishies%20christmas%20lists%20these%20retailers%20benefit%20times",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-08T03:57:46.806Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 2,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.u7fXGPPphOss8cJrElvAzQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-07T08:23:14.000Z",
-  "cat": "Release",
-  "title": "[Pokémon TCG] \"Hado Seeker\" Launch Day Price Guide: Top 10 Hits & Release Day Market Trends",
-  "summary": "[Pokémon TCG] \"Hado Seeker\" Launch Day Price Guide: Top 10 Hits & Release Day Market Trends SNKRDUNK",
-  "source": "SNKRDUNK",
-  "publisherUrl": "https://snkrdunk.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmFGLVd5OUZvM1kyM2trT1lZV0t3VUNaNzhCNGFhMFBEYWxtZVdFeGc0MFlnb1czaTM2Tkd5eW1mUUFkbXdveGVlNDQyTWJyNG1RQlUzX1l2bTJlc2hfOG9hVE1lRXlEOGFlNk94NTYyWUtJMUxvTUxzelp4Tk1xUmpUbkU3ZGpHM0RORVozS0dlTVJITWIwdjNXblR1S0ZObDlSRFNCNzUtUXBOZ001ZkptNFJOYWozOXVxUXp5ZTdWZEk2YTNHTQ?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-13T08:04:30.431Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmFGLVd5OUZvM1kyM2trT1lZV0t3VUNaNzhCNGFhMFBEYWxtZVdFeGc0MFlnb1czaTM2Tkd5eW1mUUFkbXdveGVlNDQyTWJyNG1RQlUzX1l2bTJlc2hfOG9hVE1lRXlEOGFlNk94NTYyWUtJMUxvTUxzelp4Tk1xUmpUbkU3ZGpHM0RORVozS0dlTVJITWIwdjNXblR1S0ZObDlSRFNCNzUtUXBOZ001ZkptNFJOYWozOXVxUXp5ZTdWZEk2YTNHTQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20hado%20seeker%20launch%20hits%20market%20trends%20snkrdunk"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20hado%20seeker%20launch%20hits%20market%20trends%20snkrdunk"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20hado%20seeker%20launch%20hits%20market%20trends%20snkrdunk"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20hado%20seeker%20launch%20hits%20market%20trends%20snkrdunk",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-13T08:04:30.431Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-07T08:10:00.000Z",
-  "cat": "Deals",
-  "title": "Sealed box of Pokémon cards '99 could fetch over $40,000",
-  "summary": "The Sealed \"Blue Wing\" Base Set Booster box, dating to 1999, was kept safe by a man who held onto it since childhood. The post Sealed box of Pokémon cards '99 could fetch over $40,000 appeared first ...",
-  "source": "Yahoo",
-  "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.yahoo.com/entertainment/articles/sealed-box-pok-mon-cards-161043419.html",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.xsdEcaMGbgg-ZMiIoPeEcw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Sealed box of Pokémon cards '99 could fetch over $40,000"
-   }
-  ],
-  "imageLookupAt": "2026-12-08T03:57:46.806Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.yahoo.com/entertainment/articles/sealed-box-pok-mon-cards-161043419.html",
-  "siteUrl": "https://talker.news",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sealed%20could%20fetch%20over%20blue%20wing%20base"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20sealed%20could%20fetch%20over%20blue%20wing%20base"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20sealed%20could%20fetch%20over%20blue%20wing%20base"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sealed%20could%20fetch%20over%20blue%20wing%20base",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-08T03:57:46.806Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xsdEcaMGbgg-ZMiIoPeEcw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-07T05:41:00.000Z",
-  "cat": "Deals",
-  "title": "4 Ways to Look Up Pokémon Card Value",
-  "summary": "Type \"Charizard card value\" into a search bar, and you'll get a flood of results. Charizard has appeared on a huge number of cards, so most of those prices have nothing to do with the one in your hand ...",
-  "source": "FingerLakes1.com",
-  "publisherUrl": "https://www.fingerlakes1.com",
-  "sourceUrl": "https://www.fingerlakes1.com/2026/12/07/4-ways-to-look-up-pokemon-card-value/",
-  "imageUrls": [
-   {
-    "url": "https://www.fingerlakes1.com/wp-content/uploads/2022/06/cropped-fingerlakes1_c8928204.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "FingerLakes1.com"
-   },
-   {
-    "url": "https://www.fingerlakes1.com/wp-content/uploads/2026/11/calm-canvas-holiday-mug-promo-2026.gif",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Seneca Falls Mugs for this Christmas Season"
-   }
-  ],
-  "imageLookupAt": "2026-12-08T03:57:46.807Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.fingerlakes1.com/2026/12/07/4-ways-to-look-up-pokemon-card-value/",
-  "siteUrl": "https://www.fingerlakes1.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ways%20look%20value%20type%20charizard%20search%20flood"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20ways%20look%20value%20type%20charizard%20search%20flood"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20ways%20look%20value%20type%20charizard%20search%20flood"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20ways%20look%20value%20type%20charizard%20search%20flood",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-08T03:57:46.807Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.lAkhjaSOIXSj47vv1LHnBg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-07T05:14:00.000Z",
-  "cat": "Rare Drop",
-  "title": "China races into the Mega Evolution era with exclusive Mega Mawile Pokémon card",
-  "summary": "The Chinese Pokémon TCG is about to catch up with the rest of the world, reaching Ascended Heroes by January 2027.",
-  "source": "Wargamer",
-  "publisherUrl": "https://www.wargamer.com",
-  "sourceUrl": "https://www.wargamer.com/pokemon-trading-card-game/mega-mawile-mega-evolution-china",
-  "imageUrls": [
-   {
-    "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-mega-mawile-mega-evolution-china-550x309.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mega Mawile Pokemon card art, showing its massive scary mouth"
-   },
-   {
-    "url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-mega-mawile-mega-evolution-china-card.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mega Mawile Pokemon card"
-   },
-   {
-    "url": "https://www.wargamer.com/wp-content/themes/legion/dist/images/Discord.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Discord"
-   },
-   {
-    "url": "https://www.wargamer.com/wp-content/themes/legion/dist/images/TikTok.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "TikTok"
-   },
-   {
-    "url": "https://www.wargamer.com/wp-content/themes/legion/dist/images/Facebook.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Facebook"
-   },
-   {
-    "url": "https://www.wargamer.com/wp-content/themes/legion/dist/images/X.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "X"
-   }
-  ],
-  "imageLookupAt": "2026-12-07T14:36:46.658Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.wargamer.com/pokemon-trading-card-game/mega-mawile-mega-evolution-china",
-  "siteUrl": "https://www.wargamer.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20china%20races%20mega%20evolution%20exclusive%20mawile%20chinese"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20china%20races%20mega%20evolution%20exclusive%20mawile%20chinese"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20china%20races%20mega%20evolution%20exclusive%20mawile%20chinese"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20china%20races%20mega%20evolution%20exclusive%20mawile%20chinese",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-07T14:36:46.658Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.U1R9XgOkEsLyVsTRIKVScQ&pid=News&w=480&h=360&c=14"
  }
 ]

@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 20,
-      "itemsWithImages": 94,
+      "pagesChecked": 5,
+      "itemsWithImages": 95,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 66,
-      "productSearchLinksAvailable": 66,
-      "productPagesMissing": 54,
-      "productDetailPagesChecked": 22,
+      "retailerSearchFallbacks": 63,
+      "productSearchLinksAvailable": 63,
+      "productPagesMissing": 57,
+      "productDetailPagesChecked": 20,
       "imageErrors": 0,
       "search": {
-        "requests": 97,
-        "successfulQueries": 97,
-        "resultLinks": 908,
+        "requests": 20,
+        "successfulQueries": 20,
+        "resultLinks": 169,
         "errors": 0,
-        "bingRequests": 97,
+        "bingRequests": 20,
         "duckDuckGoRequests": 0
       }
     }
@@ -56,7 +56,7 @@
     "sourceCount": 17,
     "sourcesResponded": 17,
     "searchResults": 175,
-    "uniqueLeads": 120,
+    "uniqueLeads": 119,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 13,
     "qualifiedLeads": 14,
-    "rejectedLeads": 106,
+    "rejectedLeads": 105,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 14,
-      "prizeDetailsFound": 5,
+      "prizeDetailsFound": 6,
       "startDatesFound": 1,
       "endDatesFound": 2,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 106,
+      "rejectedFalsePositives": 105,
       "entryLinksValidated": 1,
       "search": {
-        "requests": 101,
-        "successfulQueries": 101,
-        "resultLinks": 942,
+        "requests": 24,
+        "successfulQueries": 24,
+        "resultLinks": 206,
         "errors": 0,
-        "bingRequests": 101,
+        "bingRequests": 24,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-13T08:04:38.714Z",
+    "checkedAt": "2026-12-13T23:59:03.408Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 7,
     "withImage": 7,
-    "newsImagesAdded": 2
+    "newsImagesAdded": 0
   }
 }
