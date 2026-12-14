@@ -34,8 +34,8 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 5,
-      "itemsWithImages": 95,
+      "pagesChecked": 9,
+      "itemsWithImages": 98,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 63,
       "productSearchLinksAvailable": 63,
@@ -43,24 +43,24 @@
       "productDetailPagesChecked": 20,
       "imageErrors": 0,
       "search": {
-        "requests": 20,
-        "successfulQueries": 20,
-        "resultLinks": 169,
+        "requests": 38,
+        "successfulQueries": 32,
+        "resultLinks": 284,
         "errors": 0,
-        "bingRequests": 20,
-        "duckDuckGoRequests": 0
+        "bingRequests": 35,
+        "duckDuckGoRequests": 3
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 175,
-    "uniqueLeads": 119,
+    "searchResults": 174,
+    "uniqueLeads": 120,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 12,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -142,7 +142,7 @@
       {
         "name": "Local card shop contests",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Community card giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 13,
-    "qualifiedLeads": 14,
-    "rejectedLeads": 105,
+    "entrySearchFallbacks": 12,
+    "qualifiedLeads": 13,
+    "rejectedLeads": 107,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
-      "prizeDetailsFound": 6,
+      "publisherPagesChecked": 12,
+      "prizeDetailsFound": 5,
       "startDatesFound": 1,
       "endDatesFound": 2,
       "prizeImagesFound": 7,
-      "rejectedFalsePositives": 105,
+      "rejectedFalsePositives": 107,
       "entryLinksValidated": 1,
       "search": {
-        "requests": 24,
-        "successfulQueries": 24,
-        "resultLinks": 206,
+        "requests": 38,
+        "successfulQueries": 32,
+        "resultLinks": 284,
         "errors": 0,
-        "bingRequests": 24,
-        "duckDuckGoRequests": 0
+        "bingRequests": 35,
+        "duckDuckGoRequests": 3
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-13T23:59:03.408Z",
+    "checkedAt": "2026-12-14T13:26:15.347Z",
     "sources": [
       "TCG Drop Radar"
     ],
