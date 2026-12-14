@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-13T23:13:19.882Z",
+  "lastScanAt": "2026-12-14T10:49:35.984Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
-  "productsFound": 28,
+  "productsFound": 29,
   "productsChecked": 31,
-  "productsVerified": 22,
+  "productsVerified": 23,
   "alertsSent": 0,
   "sources": [
     {
