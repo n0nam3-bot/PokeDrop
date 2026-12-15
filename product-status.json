@@ -1,11 +1,11 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-14T10:49:35.984Z",
+  "lastScanAt": "2026-12-15T08:04:11.840Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
-  "productsFound": 29,
-  "productsChecked": 31,
+  "productsFound": 30,
+  "productsChecked": 32,
   "productsVerified": 23,
   "alertsSent": 0,
   "sources": [
@@ -59,7 +59,7 @@
       "ok": true,
       "responded": true,
       "productsFound": 12,
-      "pagesChecked": 21,
+      "pagesChecked": 22,
       "method": "retailer-search",
       "error": "HTTP 404"
     },
