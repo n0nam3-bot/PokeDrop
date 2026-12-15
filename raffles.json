@@ -1,6 +1,39 @@
 [
  {
   "origin": "drop-feed",
+  "id": "drop-pokemon-center-queue-is-live-right-now-6832",
+  "title": "Pokémon Center queue is live right now",
+  "date": "2026-12-14T17:00:00.000Z",
+  "url": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now-6832/",
+  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now-6832/",
+  "source": "TCG Drop Radar",
+  "siteName": "TCG Drop Radar",
+  "siteUrl": "https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now-6832/",
+  "store": "Pokémon Center",
+  "retailer": "Pokémon Center",
+  "summary": "The Pokémon Center virtual queue is up. Get in line now.",
+  "prize": "The Pokémon Center virtual queue is up. Get in line now.",
+  "startDate": "",
+  "endDate": "",
+  "hint": "live",
+  "entryUrl": "https://www.pokemoncenter.com/",
+  "entryLinkLabel": "Open Pokémon Center and join the line",
+  "entryLookupStatus": "alert-feed",
+  "entrySearchUrl": "",
+  "productUrl": "",
+  "productRetailer": "Pokémon Center",
+  "productName": "",
+  "productSearchUrl": "https://www.pokemoncenter.com/search/Pok%C3%A9mon%20Center%20is%20right",
+  "productSearchRetailer": "Pokémon Center",
+  "imageUrls": [],
+  "imageType": "",
+  "status": "Closed",
+  "statusNote": "Reported live on the day it was posted.",
+  "statusDate": "2026-12-14T17:00:00.000Z",
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+ },
+ {
+  "origin": "drop-feed",
   "id": "drop-walmart-pokemon-drawing-wednesday-5-6pm-et-30th",
   "title": "Walmart Pokémon drawing Wednesday 5-6pm ET - 30th Celebration and Delta Reign",
   "date": "2026-11-24T17:00:00.000Z",
@@ -37,7 +70,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "origin": "drop-feed",
@@ -117,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "origin": "drop-feed",
@@ -157,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "origin": "drop-feed",
@@ -197,7 +230,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "origin": "drop-feed",
@@ -237,47 +270,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-best-buy-prismatic-evolutions-etb-invites-are",
-  "title": "Best Buy Prismatic Evolutions ETB invites are live - check your account",
-  "date": "2026-10-30T16:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/best-buy-prismatic-evolutions-etb-invites-are/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/best-buy-prismatic-evolutions-etb-invites-are/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/best-buy-prismatic-evolutions-etb-invites-are/",
-  "store": "Best Buy",
-  "retailer": "Best Buy",
-  "summary": "Invited buyers have until Sunday 10am ET. Here&x27;s how to check, and how to get on the list.",
-  "prize": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)",
-  "startDate": "",
-  "endDate": "2026-11-01T15:00:00.000Z",
-  "hint": "live",
-  "entryUrl": "https://www.bestbuy.com/product/pokemon-trading-card-game-scarlet-violet-prismatic-evolutions-elite-trainer-box/JJG2TLCW3L",
-  "entryLinkLabel": "Open the Best Buy Prismatic Evolutions ETB page",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Best Buy",
-  "productName": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)",
-  "productSearchUrl": "https://www.bestbuy.com/site/searchpage.jsp?st=Prismatic%20Evolutions%20Pok%C3%A9mon%20Center%20Elite%20Trainer%20Box%20(Exclusive)",
-  "productSearchRetailer": "Best Buy",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/593324_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Sun, Nov 1, 10:00 AM ET.",
-  "statusDate": "2026-11-01T15:00:00.000Z",
-  "lastVerifiedAt": "2026-12-14T13:26:15.347Z"
+  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
  },
  {
   "date": "2026-11-02T01:42:00.000Z",
