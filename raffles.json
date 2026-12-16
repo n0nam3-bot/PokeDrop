@@ -30,7 +30,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -70,7 +70,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -190,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -230,7 +230,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  },
  {
   "origin": "drop-feed",
@@ -270,77 +270,6 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-12-15T10:56:30.339Z"
- },
- {
-  "date": "2026-11-02T01:42:00.000Z",
-  "title": "Target's Pokémon TCG Lottery and Drawing System, Explained",
-  "summary": "Greysun is a Senior Editor (Guides) at GameRant, where he oversees game help coverage for everything from the biggest AAA releases to standout indie and live-service titles. Professionally, Greysun ...",
-  "source": "Game Rant",
-  "store": "Target",
-  "status": "Closed",
-  "statusDate": "2026-12-12T04:59:59.000Z",
-  "statusNote": "The listed entry deadline has passed.",
-  "url": "https://gamerant.com/target-pokemon-tcg-lottery-drawing-system-explained/",
-  "sourceUrl": "https://gamerant.com/target-pokemon-tcg-lottery-drawing-system-explained/",
-  "publisherUrl": "https://gamerant.com",
-  "targetedSearch": true,
-  "entryUrl": "https://gamerant.com/pokemon-30th-anniversary-countdown-teaser/",
-  "entryLinkLabel": "Pokemon fans",
-  "entrySearchUrl": "",
-  "qualificationStatus": "confirmed",
-  "entryLookupAt": "2026-12-08T15:15:57.158Z",
-  "entryLookupStatus": "found",
-  "entryLookupVersion": 7,
-  "siteName": "GameRant",
-  "siteUrl": "https://gamerant.com",
-  "pageTitle": "Target's Pokemon TCG Lottery and Drawing System, Explained",
-  "pageDescription": "Sorry, scalpers!",
-  "startDate": "2026-12-06T05:00:00.000Z",
-  "endDate": "2026-12-12T04:59:59.000Z",
-  "prize": "GTA 6: A New Winner Every Day for 6 Days Dec 6–11 · PS5 or Xbox Series X|S · Didn't win",
-  "imageUrl": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/11/november-30-is-suddenly-a-big-day-for-pokemon-fans-gamerant.jpg?&fit=crop&w=1600&h=900",
-  "thumbUrl": "",
-  "imageType": "prize",
-  "lastVerifiedAt": "2026-12-08T15:15:57.158Z",
-  "imageUrls": [
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/11/november-30-is-suddenly-a-big-day-for-pokemon-fans-gamerant.jpg?&fit=crop&w=1600&h=900",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "An image of a Gigantamax Pikachu standing in the middle of a golden forest."
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-unite-trophy-sale-400k.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Ash holding a trophy in the Pokemon anime"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/09/pokemon-cards-return-to-mcdonalds.jpg?q=49&fit=crop&w=480&h=400&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Ash and Pikachu from Sun and Moon anime"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/11/pokemon-scarlet-violet-poison-tera-raid-hydreigon.jpg?q=49&fit=crop&w=300&h=273&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon-scarlet-violet-poison-tera-raid-hydreigon"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/10/pokemon-pokopia-campfire-charmander.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon-pokopia-campfire-charmander"
-   },
-   {
-    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/10/pokemon-tcg-mega-rayquaza-tournament-collection.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Rayquaza from the Pokemon anime"
-   }
-  ],
-  "entryLookupError": ""
+  "lastVerifiedAt": "2026-12-16T04:56:37.511Z"
  }
 ]
