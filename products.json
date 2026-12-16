@@ -9,7 +9,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -24,52 +24,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/random-pokemon-japanese-booster-pack/dp/b0d81jczhy",
-    "name": "Amazon.com: Random Pokemon Japanese Booster Pack Lot of 4 : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Random-Pokemon-Japanese-Booster-Pack/dp/B0D81JCZHY",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-hitters-premium-collection/dp/b0hkvjpjgw",
-    "name": "Amazon.com: Pokémon TCG: Unova Heavy Hitters Premium Collection : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Hitters-Premium-Collection/dp/B0HKVJPJGW",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-08T04:09:59.262Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckStatus": "ERROR",
-    "lastError": "HTTP 404",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/official-collection-combination-charizard-detective/dp/b0829ft44s",
-    "name": "Amazon.com: 50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Official-Collection-Combination-Charizard-Detective/dp/B0829FT44S",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -84,7 +39,37 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-hitters-premium-collection/dp/b0hkvjpjgw",
+    "name": "Amazon.com: Pokémon TCG: Unova Heavy Hitters Premium Collection : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Hitters-Premium-Collection/dp/B0HKVJPJGW",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-08T04:09:59.262Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
+    "lastCheckStatus": "ERROR",
+    "lastError": "HTTP 404",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/random-pokemon-japanese-booster-pack/dp/b0d81jczhy",
+    "name": "Amazon.com: Random Pokemon Japanese Booster Pack Lot of 4 : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Random-Pokemon-Japanese-Booster-Pack/dp/B0D81JCZHY",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -99,7 +84,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/official-collection-combination-charizard-detective/dp/b0829ft44s",
+    "name": "Amazon.com: 50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Official-Collection-Combination-Charizard-Detective/dp/B0829FT44S",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-11-22T18:30:15.412Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -114,7 +114,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-10T04:23:32.254Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -129,7 +129,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -144,7 +144,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -159,7 +159,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -174,7 +174,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -189,7 +189,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -204,7 +204,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -219,36 +219,10 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pokemon-tcg-charizard-special-collection/dp/b0dty5228w",
-    "name": "Amazon.com: Pokemon TCG: Charizard ex Special Collection - 5 Packs, Promos : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pokemon-TCG-Charizard-Special-Collection/dp/B0DTY5228W",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": [
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-08T04:09:59.262Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-10T04:23:32.254Z"
-      }
-    ]
   },
   {
     "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-ascended-heroes-booster/dp/b0g3cv6z9d",
@@ -260,7 +234,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -275,7 +249,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -290,7 +264,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -317,25 +291,65 @@
     ]
   },
   {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-delta-booster-display/dp/b0hgtbccxx",
-    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Delta Reign Booster Display Box : Toys & Games",
+    "id": "https://www.amazon.com/pokemon-tcg-charizard-special-collection/dp/b0dty5228w",
+    "name": "Amazon.com: Pokemon TCG: Charizard ex Special Collection - 5 Packs, Promos : Toys & Games",
     "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Delta-Booster-Display/dp/B0HGTBCCXX",
+    "productUrl": "https://www.amazon.com/Pokemon-TCG-Charizard-Special-Collection/dp/B0DTY5228W",
     "imageUrl": "",
     "price": "",
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-14T10:49:45.514Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "firstSeenAt": "2026-11-25T05:24:03.624Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
       {
         "from": "IN_STOCK",
         "to": "OUT_OF_STOCK",
-        "at": "2026-12-15T08:04:21.374Z"
+        "at": "2026-12-08T04:09:59.262Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-10T04:23:32.254Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-16T03:41:06.331Z"
       }
     ]
+  },
+  {
+    "id": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
+    "name": "Pokémon Evolving Skies Elite Trainer Box + Vaporeon Window Tin",
+    "retailer": "Costco",
+    "productUrl": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
+    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:922c6672-4d97-47d0-bb10-59e7c4dbbb3d/as/2351667-847__1.avif",
+    "price": "$47.99",
+    "stockState": "OUT_OF_STOCK",
+    "availabilitySource": "structured-data",
+    "firstSeenAt": "2026-11-21T23:28:33.174Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
+    "name": "Pokémon Elite Trainer Box: Crown Zenith + Koraidon ex Tin + Miraidon Window Tin",
+    "retailer": "Costco",
+    "productUrl": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
+    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:51764070-ab75-410e-ad67-029d0852a659/as/twsk7ksskth75fbt9k3qr98t__1828995-847__1.avif",
+    "price": "$79.99",
+    "stockState": "OUT_OF_STOCK",
+    "availabilitySource": "structured-data",
+    "firstSeenAt": "2026-11-22T23:52:54.890Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
+    "lastCheckStatus": "BLOCKED",
+    "lastError": "HTTP 429",
+    "history": []
   },
   {
     "id": "https://www.walmart.com/ip/pokemon-tcg-30th-celebration-elite-trainer-box/20640569221",
@@ -347,7 +361,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "ERROR",
     "lastError": "Final destination is not a retailer product-detail page",
     "history": [
@@ -364,34 +378,25 @@
     ]
   },
   {
-    "id": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
-    "name": "Pokémon Evolving Skies Elite Trainer Box + Vaporeon Window Tin",
-    "retailer": "Costco",
-    "productUrl": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
-    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:922c6672-4d97-47d0-bb10-59e7c4dbbb3d/as/2351667-847__1.avif",
-    "price": "$47.99",
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-delta-booster-display/dp/b0hgtbccxx",
+    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Delta Reign Booster Display Box : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Delta-Booster-Display/dp/B0HGTBCCXX",
+    "imageUrl": "",
+    "price": "",
     "stockState": "OUT_OF_STOCK",
-    "availabilitySource": "structured-data",
-    "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-14T10:49:45.514Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
-    "name": "Pokémon Elite Trainer Box: Crown Zenith + Koraidon ex Tin + Miraidon Window Tin",
-    "retailer": "Costco",
-    "productUrl": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
-    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:51764070-ab75-410e-ad67-029d0852a659/as/twsk7ksskth75fbt9k3qr98t__1828995-847__1.avif",
-    "price": "$79.99",
-    "stockState": "OUT_OF_STOCK",
-    "availabilitySource": "structured-data",
-    "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
+    "history": [
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-15T08:04:21.374Z"
+      }
+    ]
   },
   {
     "id": "https://www.amazon.com/pok%c3%a9mon-tcg-celebration-booster-bundle/dp/b0h783fy5z",
@@ -403,7 +408,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -444,7 +449,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -475,7 +480,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -490,7 +495,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -505,7 +510,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -520,7 +525,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -535,7 +540,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-16T03:41:06.331Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
