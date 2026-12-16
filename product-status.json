@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-16T14:54:33.981Z",
+  "lastScanAt": "2026-12-16T22:29:48.403Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
   "productsFound": 30,
   "productsChecked": 33,
-  "productsVerified": 25,
+  "productsVerified": 24,
   "alertsSent": 0,
   "sources": [
     {
@@ -61,7 +61,7 @@
       "productsFound": 12,
       "pagesChecked": 23,
       "method": "retailer-search",
-      "error": "HTTP 404"
+      "error": "Product detail page did not confirm a Pokémon TCG item"
     },
     {
       "retailer": "Costco",
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "HTTP 429"
     },
     {
       "retailer": "TCGplayer",
@@ -102,7 +102,7 @@
   ],
   "errors": [
     "Amazon: Product detail page did not confirm a Pokémon TCG item",
-    "Amazon: HTTP 404",
+    "Costco: HTTP 429",
     "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
