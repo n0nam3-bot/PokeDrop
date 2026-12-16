@@ -1,6 +1,46 @@
 [
  {
   "origin": "drop-feed",
+  "id": "drop-sams-club-30th-celebration-drawing-is-open-again",
+  "title": "Sam&x27;s Club 30th Celebration drawing is open again until 10 p.m. ET",
+  "date": "2026-12-16T17:00:00.000Z",
+  "url": "https://buttondown.com/tcgdropradar/archive/sams-club-30th-celebration-drawing-is-open-again/",
+  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/sams-club-30th-celebration-drawing-is-open-again/",
+  "source": "TCG Drop Radar",
+  "siteName": "TCG Drop Radar",
+  "siteUrl": "https://buttondown.com/tcgdropradar/archive/sams-club-30th-celebration-drawing-is-open-again/",
+  "store": "Sam's Club",
+  "retailer": "Sam's Club",
+  "summary": "Heads up: Poke Alerts and PokePings links below are affiliate links, so we may earn a commission at no extra cost to you. Sam&x27;s Club has reopened its 30th...",
+  "prize": "30th Celebration Elite Trainer Box",
+  "startDate": "",
+  "endDate": "2026-12-17T03:00:00.000Z",
+  "hint": "",
+  "entryUrl": "https://www.samsclub.com/shop/collectibles/draw",
+  "entryLinkLabel": "Enter the Sam's Club drawing",
+  "entryLookupStatus": "alert-feed",
+  "entrySearchUrl": "",
+  "productUrl": "",
+  "productRetailer": "Sam's Club",
+  "productName": "30th Celebration Elite Trainer Box",
+  "productSearchUrl": "https://www.samsclub.com/s/30th%20Celebration%20Elite%20Trainer%20Box",
+  "productSearchRetailer": "Sam's Club",
+  "imageUrls": [
+   {
+    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704143_200w.jpg",
+    "label": "PRODUCT IMAGE",
+    "kind": "product",
+    "alt": "30th Celebration Elite Trainer Box"
+   }
+  ],
+  "imageType": "prize",
+  "status": "Open",
+  "statusNote": "Closes Wed, Dec 16, 10:00 PM ET.",
+  "statusDate": "2026-12-17T03:00:00.000Z",
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
+ },
+ {
+  "origin": "drop-feed",
   "id": "drop-pokemon-center-queue-is-live-right-now-6832",
   "title": "Pokémon Center queue is live right now",
   "date": "2026-12-14T17:00:00.000Z",
@@ -30,7 +70,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -70,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -190,7 +230,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -230,7 +270,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  },
  {
   "origin": "drop-feed",
@@ -270,6 +310,6 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 11:00 AM ET.",
   "statusDate": "2026-11-04T16:00:00.000Z",
-  "lastVerifiedAt": "2026-12-16T15:48:58.768Z"
+  "lastVerifiedAt": "2026-12-16T22:52:10.528Z"
  }
 ]
