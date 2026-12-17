@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 146,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 42
       },
       {
         "name": "Deals",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 12
+        "results": 68
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 6,
-      "itemsWithImages": 107,
+      "pagesChecked": 20,
+      "itemsWithImages": 88,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 66,
-      "productSearchLinksAvailable": 66,
-      "productPagesMissing": 54,
-      "productDetailPagesChecked": 17,
+      "retailerSearchFallbacks": 52,
+      "productSearchLinksAvailable": 52,
+      "productPagesMissing": 68,
+      "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
-        "requests": 24,
-        "successfulQueries": 24,
-        "resultLinks": 217,
+        "requests": 88,
+        "successfulQueries": 88,
+        "resultLinks": 815,
         "errors": 0,
-        "bingRequests": 24,
+        "bingRequests": 88,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 171,
-    "uniqueLeads": 115,
+    "searchResults": 178,
+    "uniqueLeads": 135,
     "savedLeads": 8,
     "directEntryLinksFound": 8,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 13,
+    "entryLookupsThisRun": 23,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 11
+        "results": 40
       },
       {
         "name": "Pokémon card raffles",
@@ -87,12 +87,12 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 4
+        "results": 0
       },
       {
         "name": "Elite Trainer Box prizes",
         "ok": true,
-        "results": 3
+        "results": 0
       },
       {
         "name": "TCG sweepstakes",
@@ -102,12 +102,12 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 12
+        "results": 2
       },
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 12
+        "results": 5
       },
       {
         "name": "Target giveaways",
@@ -132,7 +132,7 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Pokémon Center lotteries",
@@ -142,7 +142,7 @@
       {
         "name": "Local card shop contests",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Community card giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 11,
-    "qualifiedLeads": 11,
-    "rejectedLeads": 104,
+    "entrySearchFallbacks": 21,
+    "qualifiedLeads": 21,
+    "rejectedLeads": 114,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 13,
+      "publisherPagesChecked": 23,
       "prizeDetailsFound": 2,
       "startDatesFound": 1,
       "endDatesFound": 1,
-      "prizeImagesFound": 6,
-      "rejectedFalsePositives": 104,
+      "prizeImagesFound": 5,
+      "rejectedFalsePositives": 114,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 24,
-        "successfulQueries": 24,
-        "resultLinks": 217,
+        "requests": 132,
+        "successfulQueries": 132,
+        "resultLinks": 1237,
         "errors": 0,
-        "bingRequests": 24,
+        "bingRequests": 132,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-17T09:26:00.130Z",
+    "checkedAt": "2026-12-17T15:58:28.238Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 8,
     "withImage": 7,
-    "newsImagesAdded": 0
+    "newsImagesAdded": 11
   }
 }
