@@ -1,5 +1,226 @@
 [
  {
+  "date": "2026-12-16T16:24:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Camarillo teen arrested for alleged Pokémon card robbery",
+  "summary": "The Ventura County Sheriff's Office arrested a 15-year-old boy after he allegedly beat and robbed a person selling Pokémon cards.",
+  "source": "CBS News",
+  "publisherUrl": "https://www.cbsnews.com",
+  "sourceUrl": "https://www.cbsnews.com/losangeles/news/camarillo-teen-arrested-for-alleged-pokemon-card-robbery/",
+  "imageUrls": [
+   {
+    "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/23/79c9d370-8d65-4f35-b8e3-f8aabe31d202/thumbnail/192x192/32717a15c2e6d13c0ebd216638479bd2/gettyimages-2203714956.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": " "
+   },
+   {
+    "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/82058a5f-d728-48bf-81af-0d776024c0e3/thumbnail/192x192/81dff6ef0358c3c9dbea75c75f834611/sj-sheriff-recovers-nearly-40k-in-stolen-property-5-sj-sheriff.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": " "
+   },
+   {
+    "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/cff0a5f3-f66d-4a53-acf7-e37f6450152b/thumbnail/192x192/3c5c6d15e0caab06579d429eae37474e/westy-teen-crash-race-power-lines-down-2-wpd.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": " "
+   },
+   {
+    "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/09/30/7cbb1851-4733-4a46-bace-275f8b292110/thumbnail/192x192/beab35535c537da445975fae77441f26/charges-slider.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": " "
+   },
+   {
+    "url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/01/519b863c-f67a-487b-8ec5-bbc4aa94dcdc/thumbnail/192x192/016264d343fec3b8113bbdbe561740dd/gettyimages-1889004791.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": " "
+   }
+  ],
+  "imageLookupAt": "2026-12-17T02:58:06.753Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.cbsnews.com/losangeles/news/camarillo-teen-arrested-for-alleged-pokemon-card-robbery/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9FPV_uw5jOU7-dyBW0YhjA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.cbsnews.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-17T02:58:06.753Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-16T16:00:00.000Z",
+  "cat": "Release",
+  "title": "New Pokémon TCG Pocket Expansion Is Now Live With Lugia ex and Mega Delphox ex",
+  "summary": "Pokémon TCG Pocket's final set of 2026 introduces new deck-building options and a whole lineup of events extending into early 2027.",
+  "source": "opencritic",
+  "publisherUrl": "https://opencritic.com",
+  "sourceUrl": "https://opencritic.com/news/41606/new-pok-mon-tcg-pocket-expansion-is-now-live-with-lugia-ex-and-mega-delphox-ex",
+  "imageUrls": [
+   {
+    "url": "https://img.opencritic.com/article/KZmAz6ySjr7NBTKUwlm2HRlbFetUggp0V6niqZ4BASrWmVEBXROqIVjiTcRSkd.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "New Pokémon TCG Pocket Expansion Is Now Live With Lugia ex and Mega Delphox ex"
+   }
+  ],
+  "imageLookupAt": "2026-12-17T02:58:06.755Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://opencritic.com/news/41606/new-pok-mon-tcg-pocket-expansion-is-now-live-with-lugia-ex-and-mega-delphox-ex",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tAUsiOonP1D6qh8LuMmfPw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://opencritic.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20expansion%20lugia%20mega%20delphox%20final%20introduces"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20expansion%20lugia%20mega%20delphox%20final%20introduces"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20expansion%20lugia%20mega%20delphox%20final%20introduces"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20expansion%20lugia%20mega%20delphox%20final%20introduces",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-17T02:58:06.755Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-16T16:00:00.000Z",
+  "cat": "Release",
+  "title": "Coinbase Launches Pokémon Card Digital Collecting Service With Pack Opening, Shipping and Buyback",
+  "summary": "Coinbase announced the official launch of Coinbase Collect, its digital collecting service, debuting with Pokémon cards. Users can buy card packs with USDC and, after ...",
+  "source": "panews.io",
+  "publisherUrl": "https://panews.io",
+  "sourceUrl": "https://www.panews.io/articles/01a2815d-c129-75cb-8825-4e26e393d210",
+  "imageUrls": [
+   {
+    "url": "https://www.panews.io/PANews_colour.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "PANews Logo"
+   },
+   {
+    "url": "https://www.panews.io/panini01.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "PANews Mascot"
+   },
+   {
+    "url": "https://image.panewslab.com/upload/image/20210202/S12ce6bd0b5c8479a8e53551c85d68ad7.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "PA一线"
+   },
+   {
+    "url": "https://www.panews.io/panini02.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "PANews Mascot"
+   }
+  ],
+  "imageLookupAt": "2026-12-17T02:58:06.755Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://panews.io/articles/01a2815d-c129-75cb-8825-4e26e393d210",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9x69P0d4QW7RWA1fpoA4Mw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.panews.io",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-17T02:58:06.755Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-16T13:38:00.000Z",
+  "cat": "Deals",
+  "title": "Coinbase Collect lets users buy graded Pokémon cards with odds upfront",
+  "summary": "Coinbase launched Coinbase Collect on December 16, 2026, letting users buy graded Pokémon cards by opening packs on their phones. The service pairs $USDC payments with physical, authenticated cards ...",
+  "source": "cryptonews",
+  "publisherUrl": "https://cryptonews.net",
+  "sourceUrl": "https://cryptonews.net/news/market/33910755/",
+  "imageUrls": [
+   {
+    "url": "https://en.cryptonomist.ch/wp-content/uploads/2026/12/buy-graded-pokemon-cards-1200x675.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "buy graded Pokémon cards"
+   }
+  ],
+  "imageLookupAt": "2026-12-16T22:52:03.448Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://cryptonews.net/news/market/33910755/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.drcZSkzxE3rPP0McUjxNuQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://en.cryptonomist.ch",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-16T22:52:03.448Z",
+  "productLookupVersion": 7
+ },
+ {
   "date": "2026-12-16T11:14:00.000Z",
   "cat": "Restock",
   "title": "Reminder: Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Now Available",
@@ -21,12 +242,6 @@
   "url": "https://gonintendo.com/contents/68283-reminder-pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-now-available",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.0AC_sj-TZogeZm4oZSuXRA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gonintendo.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Pokémon Center",
@@ -45,9 +260,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T22:52:03.446Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T11:09:00.000Z",
@@ -69,7 +282,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://thedefiant.io/news/nfts-and-web3/coinbase-launches-pok-mon-card-packs-on-base",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.8i1-xSzNnN55cOyZKX1Eyg&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -97,30 +309,49 @@
   "productLookupAt": "2026-12-16T22:52:03.447Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.8i1-xSzNnN55cOyZKX1Eyg&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-12-16T10:45:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Coinbase Collect lets users buy graded Pokémon cards with odds upfront",
-  "summary": "Discover how to buy graded Pokémon cards through Coinbase Collect, featuring authenticated packs and transparent pull rates for collectors.",
-  "source": "The Cryptonomist",
-  "publisherUrl": "https://en.cryptonomist.ch",
-  "sourceUrl": "https://en.cryptonomist.ch/2026/12/16/buy-graded-pokemon-cards/",
+  "date": "2026-12-16T10:26:00.000Z",
+  "cat": "Deals",
+  "title": "Regular Holo Lucario Pokémon Card From 2011 Pulls In an Astounding $45.6K at Auction",
+  "summary": "A standard holographic Lucario Pokémon card from 2011's Call of Legends set just fetched a staggering $45,600 at auction in PSA 10 condition.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/regular-holo-lucario-pokemon-card-from-2011-pulls-in-an-astounding-45-6k-at-auction/",
   "imageUrls": [
    {
-    "url": "https://en.cryptonomist.ch/wp-content/uploads/2026/12/buy-graded-pokemon-cards-1200x675.webp",
+    "url": "https://sb.scorecardresearch.com/p?c1=2&c2=8568956&cj=1",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "buy graded Pokémon cards"
+    "alt": "var _comscore = _comscore || []; _comscore.push({ c1: '2', c2: \"8568956\", options: { enableFirstPartyCookie: true, bypassUserConsentRequirem"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Robert-Downey-Jr-as-Tony-Stark.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A Screen-Matched Tony Stark Arc Reactor Signed by Robert Downey Jr. Just Sold for a Heroic Price at Auction"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/krull_Wm4P5B-e1796938833415.jpg?w=300",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Liam Neeson’s Dagger from a Forgotten Cult 80s Fantasy Just Sold at Auction for a Price as Disappointing as the Movie"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Bride-of-Frankenstein.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "One of Universal’s Most Iconic Monsters Had Just One Toy for Decades — And It’s Up for Auction"
    }
   ],
-  "imageLookupAt": "2026-12-16T22:52:03.448Z",
+  "imageLookupAt": "2026-12-17T02:58:06.756Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://en.cryptonomist.ch/2026/12/16/buy-graded-pokemon-cards/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.drcZSkzxE3rPP0McUjxNuQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://en.cryptonomist.ch",
+  "url": "https://comicbook.com/collectibles/news/regular-holo-lucario-pokemon-card-from-2011-pulls-in-an-astounding-45-6k-at-auction/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.v2y6MdGuRVitc_HCllQFuw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -130,28 +361,28 @@
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20regular%20holo%20lucario%20pulls%20astounding%20auction%20standard"
    },
    {
     "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20regular%20holo%20lucario%20pulls%20astounding%20auction%20standard"
    },
    {
     "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront"
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20regular%20holo%20lucario%20pulls%20astounding%20auction%20standard"
    }
   ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20collect%20lets%20users%20graded%20odds%20upfront",
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20regular%20holo%20lucario%20pulls%20astounding%20auction%20standard",
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T22:52:03.448Z",
+  "productLookupAt": "2026-12-17T02:58:06.756Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
  },
  {
   "date": "2026-12-16T09:54:00.000Z",
-  "cat": "Restock",
+  "cat": "Release",
   "title": "Pokémon TCG Pocket's latest booster pack, Legend of the Silver Ocean, is now live",
   "summary": "Legend of the Silver Ocean is almost certain to be the final booster pack of the year, and focuses on both aquatic themes and fan-favourite legendary Pokémon Lugia. You'll be able to collect a variety ...",
   "source": "Pocket Gamer",
@@ -195,12 +426,6 @@
   "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-now-live/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.eH2aQ_D2tnMsWKXDOqiPlg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pocketgamer.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -219,9 +444,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T22:52:03.449Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T09:46:00.000Z",
@@ -257,12 +480,6 @@
   "url": "https://www.casino.org/news/coinbase-enters-digital-rips-arena-with-emphasis-on-pokemon-cards/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.rpqiaaTTfDNIKxnUivA-IQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.casino.org",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -281,6 +498,54 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T22:52:03.986Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-16T08:45:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon TCG Pocket: Best Mega Starmie ex deck guide",
+  "summary": "Mega Starmie ex makes its Pokémon TCG Pocket debut in the Legend of the Silver Ocean expansion. This card works rather simply, as the only battle text on it is its move Galaxy Knuckle.",
+  "source": "Sportskeeda",
+  "publisherUrl": "https://www.sportskeeda.com",
+  "sourceUrl": "https://www.sportskeeda.com/pokemon/pokemon-tcg-pocket-best-mega-starmie-ex-deck-guide",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.K_nJgtmHQs_pJYdU5SMEfA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon TCG Pocket: Best Mega Starmie ex deck guide"
+   }
+  ],
+  "imageLookupAt": "2026-12-17T02:58:07.255Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.sportskeeda.com/pokemon/pokemon-tcg-pocket-best-mega-starmie-ex-deck-guide",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.K_nJgtmHQs_pJYdU5SMEfA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20mega%20starmie%20deck%20makes%20debut%20legend"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20mega%20starmie%20deck%20makes%20debut%20legend"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20mega%20starmie%20deck%20makes%20debut%20legend"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20mega%20starmie%20deck%20makes%20debut%20legend",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-17T02:58:07.255Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -306,21 +571,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/3-fl-teens-accused-of-stealing-5000-in-cards-including-rare-pok%C3%A9mon/ar-AA2jHe2i",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.JMrIICJPucLswkbunxz20Q&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-16T22:52:03.996Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T08:19:00.000Z",
@@ -366,11 +619,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.wharfedaleobserver.co.uk/news/26824843.pok-mon-cards-worth-4-400-stolen-facebook-marketplace-sale/",
-  "thumbUrl": "",
   "siteUrl": "https://www.thetelegraphandargus.co.uk",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-16T15:48:47.826Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-16T08:07:00.000Z",
@@ -424,12 +677,6 @@
   "url": "https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-elite-trainer-box-deal",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.14PWqvNAOsRUAeDSLgINKg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -448,9 +695,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T22:52:04.036Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T07:33:00.000Z",
@@ -823,6 +1068,78 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-12-16T04:04:12.000Z",
+  "cat": "Promo",
+  "title": "The Pokémon TCG 30th celebration poster collection is back under $40 on Amazon",
+  "summary": "That's only $13.30 per pack before factoring in the three promo cards and poster.",
+  "source": "Mashable on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-poster-collection-is-back-under-40-on-amazon/ar-AA2jIBRf",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/00dZ4HsLzKSgTjscVj5Zikg/hero-image.fill.size_1248x702.v1797421510.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG: 30th Celebration Poster Collection on a red and purple background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/00dZ4HsLzKSgTjscVj5Zikg/images-1.fill.size_256x240.v1797421127.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: 30th Celebration Poster Collection on a white background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/02PRv0SYABLVaXik5e5pEQ4/hero-image.fill.size_220x133.v1796917099.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "the Pokémon TCG 30th Celebration Poster Collection on a green and blue background"
+   }
+  ],
+  "imageLookupAt": "2026-12-16T15:48:50.344Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-poster-collection-is-back-under-40-on-amazon/ar-AA2jIBRf",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.LV3W8_jNFOX0b3rPdTzwbw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-16T15:48:50.344Z",
+  "productLookupVersion": 7
+ },
+ {
   "date": "2026-12-16T03:30:00.000Z",
   "cat": "Rare Drop",
   "title": "Leeds men plead guilty over theft of 'high-value' Pokémon cards last Christmas",
@@ -845,6 +1162,78 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.0MUjxl_0XEFUB_NWTBcv1A&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-16T15:48:49.550Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-16T03:29:37.000Z",
+  "cat": "Promo",
+  "title": "The Pokémon TCG 30th celebration figure collection has dropped to a new low price on Amazon",
+  "summary": "The only way to get this special Mewtwo figure, plus five packs and two promo cards.",
+  "source": "Mashable on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-30th-celebration-figure-collection-has-dropped-to-a-new-low-price-on-amazon/ar-AA2jIrrk",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/hero-image.fill.size_1248x702.v1797418672.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon TCG: 30th Celebration Mewtwo Figure Collection on a purple and gold background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/images-2.fill.size_256x183.v1797418672.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: 30th Celebration Mewtwo Figure Collection"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Potato"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x133.v1795448616.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG 30th Celebration collection on composite background"
+   }
+  ],
+  "imageLookupAt": "2026-12-16T15:48:50.576Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-30th-celebration-figure-collection-has-dropped-to-a-new-low-price-on-amazon/ar-AA2jIrrk",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Bx9uhANPzdEIu5UvBFlqmQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-16T15:48:50.576Z",
   "productLookupVersion": 7
  },
  {
@@ -904,7 +1293,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-30th-celebration-binder-collection-is-under-60-on-amazon-save-over-10/ar-AA2jI1Kf",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.tAse1sQDDLDQCYtQLbg7nw&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -932,7 +1320,8 @@
   "productLookupAt": "2026-12-16T22:52:04.203Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tAse1sQDDLDQCYtQLbg7nw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-16T01:43:00.000Z",
@@ -996,7 +1385,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/money/general/logan-paul-sold-a-pok%C3%A9mon-card-for-16-5-million-the-buyer-was-a-former-trump-aide-s-son/vi-AA2jEZAA",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ets1C3_0N608CWp7yAPl-Q&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -1024,7 +1412,8 @@
   "productLookupAt": "2026-12-16T22:52:04.410Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ets1C3_0N608CWp7yAPl-Q&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-16T00:44:00.000Z",
@@ -1078,20 +1467,9 @@
   "url": "https://gamerant.com/pearl-abyss-dokev-pokemon-inspired-release-2028/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.HAApHXmUo0UsRhARJ04Mhg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-16T22:52:04.763Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T00:38:00.000Z",
@@ -1175,166 +1553,6 @@
   "productLookupVersion": 7
  },
  {
-  "date": "2026-12-15T18:59:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th Celebration Poster Collection is back under $40 on Amazon",
-  "summary": "TL;DR: The Pokémon TCG 30th Celebration Poster Collection is back on sale for $39.90 at Amazon, down from its typical $49.99 price. If you missed out on grabbing the Pokémon TCG's 30th Celebration ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-poster-collection-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00dZ4HsLzKSgTjscVj5Zikg/hero-image.fill.size_1248x702.v1797421510.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: 30th Celebration Poster Collection on a red and purple background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00dZ4HsLzKSgTjscVj5Zikg/images-1.fill.size_256x240.v1797421127.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Poster Collection on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02PRv0SYABLVaXik5e5pEQ4/hero-image.fill.size_220x133.v1796917099.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "the Pokémon TCG 30th Celebration Poster Collection on a green and blue background"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:50.344Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-poster-collection-deal",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20down%20typical%20missed",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T15:48:50.344Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hzzVCvSiJtK28bnu69XNCQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-15T18:59:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th Celebration Figure Collection has dropped to a new low price on Amazon",
-  "summary": "As of Dec. 16, the Pokémon TCG 30th Celebration Figure Collection starring Mewtwo is on sale for $64.99 at Amazon - with $4.92 knocked off by third-party seller reVend, offering free delivery for Dec.",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-figure-collection-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/hero-image.fill.size_1248x702.v1797418672.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: 30th Celebration Mewtwo Figure Collection on a purple and gold background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/images-2.fill.size_256x183.v1797418672.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Mewtwo Figure Collection"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x133.v1795448616.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG 30th Celebration collection on composite background"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:50.576Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-16-pokemon-tcg-30th-celebration-figure-collection-deal",
-  "siteUrl": "https://mashable.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T15:48:50.576Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.y3uUx-WijjbZVOJqYqPu-g&pid=News&w=480&h=360&c=14"
- },
- {
   "date": "2026-12-15T18:32:45.000Z",
   "cat": "Restock",
   "title": "Pokémon Pokopia: Delibird's gift swap event guide",
@@ -1354,7 +1572,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/gaming/general/pokemon-pokopia-delibird-s-gift-swap-event-guide/ar-AA2jHpoq",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NGwv6DLH2CqWQfQAGUBoMA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -1369,7 +1586,8 @@
   "productLookupAt": "2026-12-16T22:52:04.852Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.NGwv6DLH2CqWQfQAGUBoMA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-15T18:02:00.000Z",
@@ -1549,11 +1767,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://sports.yahoo.com/collectibles/articles/courtyard-turns-holding-pok-mon-185208884.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9MxunO-DsxBT5bXBQG_m6w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.onmantel.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-16T04:56:24.559Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9MxunO-DsxBT5bXBQG_m6w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-15T10:43:24.000Z",
@@ -1692,13 +1910,8 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.radiotimes.com/technology/gaming/pokemon-flowing-fists-release-date/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.jjkLgU2cedhPhICR6cZLhA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.radiotimes.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Pokémon Center",
@@ -1717,10 +1930,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T04:56:26.414Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.jjkLgU2cedhPhICR6cZLhA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-15T01:30:00.000Z",
@@ -2015,7 +2225,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.player.one/pokemon-tcg-pocket-adds-lugia-ex-three-rental-decks-guaranteed-promo-pack-rewards-164840",
-  "thumbUrl": "",
   "siteUrl": "https://www.player.one",
   "productSearchLinks": [
    {
@@ -2036,7 +2245,8 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T04:56:27.765Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1
+  "productPageChecks": 1,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-14T17:24:00.000Z",
@@ -2146,6 +2356,56 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-15T10:56:21.390Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-14T15:30:18.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon TCG Illustration Rares Are Hitting All-Time Lows",
+  "summary": "Art Rares, some of the best cards in the Pokémon TCG, are hitting unexpectedly low prices.",
+  "source": "TheGamer on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pokemon-tcg-illustration-rares-are-hitting-all-time-lows/ar-AA2jAZoF",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.-AkKNFRPfd6mUBohncNiRg&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon TCG Illustration Rares Are Hitting All-Time Lows"
+   }
+  ],
+  "imageLookupAt": "2026-12-17T02:58:07.379Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/pokemon-tcg-illustration-rares-are-hitting-all-time-lows/ar-AA2jAZoF",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-AkKNFRPfd6mUBohncNiRg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20illustration%20rares%20hitting%20time%20lows%20some%20unexpectedly"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20illustration%20rares%20hitting%20time%20lows%20some%20unexpectedly"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20illustration%20rares%20hitting%20time%20lows%20some%20unexpectedly"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20illustration%20rares%20hitting%20time%20lows%20some%20unexpectedly",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-17T02:58:07.379Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-14T15:15:00.000Z",
@@ -2751,11 +3011,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.SDz58Ka8IOTtn71L9pDOWw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.polygon.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-14T13:26:07.843Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.SDz58Ka8IOTtn71L9pDOWw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-13T16:00:00.000Z",
@@ -2859,7 +3119,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/articles/ultra-rare-promo-pokemon-card-215329432.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.es6nVyxzwcUDHNU4VLrYfA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productSearchLinks": [
    {
@@ -2879,7 +3138,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-13T23:58:45.725Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.es6nVyxzwcUDHNU4VLrYfA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-13T10:15:11.000Z",
@@ -5319,343 +5579,5 @@
   "productLookupAt": "2026-12-10T19:58:54.171Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.buMMj6-NDA2rLF3ctP2Kkw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T06:03:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon's Plushpalooza is back with plushies, squishmallows, and sitting cuties: See the lineup",
-  "summary": "If you buy something through links on our site, Mashable may earn an affiliate commission. Credit: The Pokémon Center TL;DR: Pokémon's Plushpalooza event is live with eight plush collections, ...",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/pokemon-plushpalooza-2026-plushies-squishmallows-sitting-cuties-how-to",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/hero-image.fill.size_1248x702.v1796911277.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon’s Plushpalooza lineup"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/images-1.fill.size_2000x1333.v1796911277.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Paired Pikachu Pok&eacute; Plush"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/images-2.fill.size_2000x1333.v1796911277.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pikachu Plush"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/images-3.fill.size_2000x1333.v1796911277.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Holiday Plush and Plush Key Chains"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/images-4.fill.size_2000x1333.v1796911277.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon Pokopia and Ditto Collections"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/02CUfxDuz7CE8mPLm2VXjoT/images-5.fill.size_2000x1333.v1796911278.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Sitting Cuties"
-   }
-  ],
-  "imageLookupAt": "2026-12-11T10:04:11.547Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/pokemon-plushpalooza-2026-plushies-squishmallows-sitting-cuties-how-to",
-  "siteUrl": "https://mashable.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-11T10:04:11.547Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NlCItQzemoeE8x0Z7dOvHA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T05:58:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon Cards UK: Where to Buy Pokémon Cards Online",
-  "summary": "Pokémon cards UK collectors want are easier to find than ever, from high-street shelves to online rip sites that vault real cards for you. Here is where we buy, ...",
-  "source": "nerdly.co.uk",
-  "publisherUrl": "https://www.nerdly.co.uk",
-  "sourceUrl": "https://www.nerdly.co.uk/card-rips/where-to-buy-pokemon-cards/",
-  "imageUrls": [
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/pkm-liftoff.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Clutchpacks Pokemon Liftoff Pack"
-   },
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/clutchpacks-pokemon-packs.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Clutchpacks Pokemon card packs from 25 to 500 dollars"
-   },
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/courtyard-pokemon-packs.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Courtyard Pokemon pack tiers"
-   }
-  ],
-  "imageLookupAt": "2026-12-10T19:58:55.039Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.nerdly.co.uk/card-rips/where-to-buy-pokemon-cards/",
-  "siteUrl": "https://www.nerdly.co.uk",
-  "productSearchLinks": [
-   {
-    "retailer": "Pokémon Center",
-    "url": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20collectors%20want%20easier%20than%20ever%20high%20street"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20collectors%20want%20easier%20than%20ever%20high%20street"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20collectors%20want%20easier%20than%20ever%20high%20street"
-   }
-  ],
-  "productSearchUrl": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20collectors%20want%20easier%20than%20ever%20high%20street",
-  "productSearchRetailer": "Pokémon Center",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-10T19:58:55.039Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.EEnoWZXV2dxTwwY2OpbLDQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T05:58:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Rip Pokémon Packs Online: Best Card Rip Sites for UK Collectors",
-  "summary": "You can now rip Pokémon packs online from the UK and keep the real cards you pull, stored in a vault until you want them posted. We have opened ...",
-  "source": "nerdly.co.uk",
-  "publisherUrl": "https://www.nerdly.co.uk",
-  "sourceUrl": "https://www.nerdly.co.uk/card-rips/",
-  "imageUrls": [
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/clutchpacks-homepage.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Clutchpacks homepage with series hits and hot packs"
-   },
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/courtyard-homepage.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Courtyard digital packs homepage"
-   },
-   {
-    "url": "https://www.nerdly.co.uk/wp-content/uploads/2026/12/clutchpacks-transparency-pull-stats.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Clutchpacks transparency page with average, minimum and maximum pulls"
-   }
-  ],
-  "imageLookupAt": "2026-12-10T19:58:54.172Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.nerdly.co.uk/card-rips/",
-  "siteUrl": "https://www.nerdly.co.uk",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-10T19:58:54.172Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.PYxKtG3kVMzH1vcp67Rqeg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T03:14:51.000Z",
-  "cat": "Release",
-  "title": "Dobre Brothers open Pokémon card shop with passcode Pikachu",
-  "summary": "The Dobre Brothers open a pop-up Pokémon card shop and let fans enter by saying the passcode Pikachu. They introduce a child they call the youngest Pokémon master, show millions of dollars' worth of ...",
-  "source": "Dobre Brothers on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/dobre-brothers-open-pok%C3%A9mon-card-shop-with-passcode-pikachu/vi-AA2j2r7A",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.I5aUAvDRSA-aUkWs8v5NMA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Dobre Brothers open Pokémon card shop with passcode Pikachu"
-   }
-  ],
-  "imageLookupAt": "2026-12-10T19:58:55.173Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/dobre-brothers-open-pok%C3%A9mon-card-shop-with-passcode-pikachu/vi-AA2j2r7A",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dobre%20brothers%20passcode%20pikachu%20fans%20saying%20they"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dobre%20brothers%20passcode%20pikachu%20fans%20saying%20they"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dobre%20brothers%20passcode%20pikachu%20fans%20saying%20they",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-10T19:58:55.173Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.I5aUAvDRSA-aUkWs8v5NMA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T02:58:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon TCG Phantasmal Flames booster bundles are back under market price at Amazon - save almost $15",
-  "summary": "An increasingly rare expansion down to $12.54 per pack while stocks last.",
-  "source": "Mashable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcg-phantasmal-flames-booster-bundles-are-back-under-market-price-at-amazon-save-almost-15/ar-AA2jiX5D",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00AWDnFJ23uEf7EjfpOUStI/hero-image.fill.size_1248x702.v1796899066.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: Mega Evolution — Phantasmal Flames Booster Bundle on a red and orange background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00AWDnFJ23uEf7EjfpOUStI/images-1.fill.size_234x256.v1796898213.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon TCG: Mega Evolution &mdash; Phantasmal Flames Booster Bundle on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00HyKKnb5C3YrH09owsZleg/hero-image.fill.size_220x133.v1795533697.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "30th collection Pokémon Booster bundle on composite background"
-   }
-  ],
-  "imageLookupAt": "2026-12-10T19:58:55.913Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcg-phantasmal-flames-booster-bundles-are-back-under-market-price-at-amazon-save-almost-15/ar-AA2jiX5D",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20phantasmal%20flames%20bundles%20under%20market%20save%20almost"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20phantasmal%20flames%20bundles%20under%20market%20save%20almost"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20phantasmal%20flames%20bundles%20under%20market%20save%20almost"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20phantasmal%20flames%20bundles%20under%20market%20save%20almost",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-10T19:58:55.913Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.jLOMsk49MFj0F22WTEvOBw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-10T01:01:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pixie Chess is Chess 2 with magical pieces you collect like Pokémon cards",
-  "summary": "Chess is getting a makeover with Pixie Chess, a free-to-play browser game that combines the classic game with the deck-building elements of Pokémon.",
-  "source": "Dexerto",
-  "publisherUrl": "https://www.dexerto.com",
-  "sourceUrl": "https://www.dexerto.com/gaming/pixie-chess-is-chess-2-with-magical-pieces-you-collect-like-pokemon-cards-3435270/",
-  "imageUrls": [
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/02/18/Streamer-category-thumbnails-Youtube.jpg?width=1200&quality=75&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "class=\"text-link-2 font-display w-fit font-semibold underline hover:no-underline\" href=\"https://www.dexerto.com/entertainment/\">View All Ent"
-   },
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/08/21/pokemon-legends-za.jpg?width=1200&quality=75&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon legends za"
-   },
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/pxieie.jpg?width=1200&quality=60&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pixie chess"
-   },
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/bouncer-pixie-chess-1024x576.jpg?width=1200&quality=75&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "bouncer pixie chess gameplay"
-   },
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/04/08/wikipedia-mobile-app-feature-goes-viral.jpg?width=1200&quality=75&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "A photo of the Wikipedia logo next to an image of someone using a smartphone."
-   },
-   {
-    "url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/26/New-Steam-game-turns-chess-into-Dark-Souls-with-brutal-bosses.jpg?width=1200&quality=75&format=auto",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pawned Souls"
-   }
-  ],
-  "imageLookupAt": "2026-12-11T10:04:11.968Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.dexerto.com/gaming/pixie-chess-is-chess-2-with-magical-pieces-you-collect-like-pokemon-cards-3435270/",
-  "siteUrl": "https://www.dexerto.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pixie%20chess%20magical%20pieces%20collect%20like%20getting"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pixie%20chess%20magical%20pieces%20collect%20like%20getting"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pixie%20chess%20magical%20pieces%20collect%20like%20getting"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pixie%20chess%20magical%20pieces%20collect%20like%20getting",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-11T10:04:11.968Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ufKhQztgTy7QCSg96g8sqQ&pid=News&w=480&h=360&c=14"
  }
 ]
