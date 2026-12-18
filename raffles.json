@@ -37,7 +37,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Dec 16, 10:00 PM ET.",
   "statusDate": "2026-12-17T03:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  },
  {
   "origin": "drop-feed",
@@ -70,7 +70,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  },
  {
   "origin": "drop-feed",
@@ -190,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  },
  {
   "origin": "drop-feed",
@@ -230,46 +230,6 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
   "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-walmart-pokemon-drawing-wednesday-5-6pm-et-delta",
-  "title": "Walmart Pokémon drawing Wednesday 5-6pm ET - Delta Reign and 30th Celebration",
-  "date": "2026-11-03T17:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-wednesday-5-6pm-et-delta/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-wednesday-5-6pm-et-delta/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-wednesday-5-6pm-et-delta/",
-  "store": "Walmart",
-  "retailer": "Walmart",
-  "summary": "Delta Reign ETB, 30th Celebration Ultra-Premium and Ditto collections, Prismatic Evolutions ETB. Free to enter for one hour.",
-  "prize": "Delta Reign Elite Trainer Box",
-  "startDate": "2026-11-04T22:00:00.000Z",
-  "endDate": "2026-11-04T23:00:00.000Z",
-  "hint": "",
-  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
-  "entryLinkLabel": "Open the Walmart drawing page",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Walmart",
-  "productName": "Delta Reign Elite Trainer Box",
-  "productSearchUrl": "https://www.walmart.com/search?q=Delta%20Reign%20Elite%20Trainer%20Box",
-  "productSearchRetailer": "Walmart",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Delta Reign Elite Trainer Box"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
-  "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-18T16:26:12.068Z"
+  "lastVerifiedAt": "2026-12-18T20:42:44.305Z"
  }
 ]
