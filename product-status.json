@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-17T23:30:46.696Z",
+  "lastScanAt": "2026-12-18T08:49:25.449Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
   "productsFound": 31,
   "productsChecked": 34,
-  "productsVerified": 27,
+  "productsVerified": 25,
   "alertsSent": 0,
   "sources": [
     {
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "HTTP 429"
     },
     {
       "retailer": "TCGplayer",
@@ -102,7 +102,8 @@
   ],
   "errors": [
     "Amazon: Product detail page did not confirm a Pokémon TCG item",
-    "Walmart: Final destination is not a retailer product-detail page"
+    "Walmart: Final destination is not a retailer product-detail page",
+    "Costco: HTTP 429"
   ],
   "search": {
     "requests": 37,
