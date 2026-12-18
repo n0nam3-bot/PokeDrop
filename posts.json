@@ -19,7 +19,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.sportskeeda.com/pokemon/pokemon-tcg-pocket-best-lugia-ex-legend-silver-ocean-deck-guide",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.fcuUt9NyRATwJhWo_H_CeQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -47,7 +46,8 @@
   "productLookupAt": "2026-12-17T23:45:11.531Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.fcuUt9NyRATwJhWo_H_CeQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T14:12:38.000Z",
@@ -105,7 +105,7 @@
   "summary": "The cards are everywhere. The Pokémon Company printed about 10 billion cards in the year ending March 2026, pushing lifetime production past 85 billion. In 2021, the lifetime total was 34.1 billion.",
   "source": "Yahoo Sports Canada",
   "publisherUrl": "https://ca.sports.yahoo.com",
-  "sourceUrl": "https://news.onmantel.com/2026-is-the-year-pokemon-fandom-in-sports-went-global/",
+  "sourceUrl": "https://ca.sports.yahoo.com/news/2026-pok-mon-fandom-sports-215816066.html",
   "imageUrls": [
    {
     "url": "https://s.yimg.com/lo/mysterio/api/49ee4d646b5b9196cd6399e0df2c19028627fa3570b6102c573954a35e4cba34/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmantel_articles_788%2F115260e207c92055af1b953c43d2dd15.png",
@@ -118,51 +118,53 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://ca.sports.yahoo.com/news/2026-pok-mon-fandom-sports-215816066.html",
-  "thumbUrl": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iC5A4Izg0oflJnM-xE-_Lw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.onmantel.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T23:45:11.532Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
-  "date": "2026-12-17T13:51:40.000Z",
-  "cat": "Restock",
-  "title": "Pokémon: Legend Of The Silver Ocean Is Officially Available Now",
-  "summary": "Pokémon: Legend Of The Silver Ocean Is Officially Available Now ScreenRant",
-  "source": "ScreenRant",
-  "publisherUrl": "https://screenrant.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yeExGQmlHUnVqQlRwelBDLXVMc0g5a0xPbzM5X1pFMHVnRXRCQXdrT1RZV2RMOUI3ckFLcm95MzdUMzc4VTN5VzhBbUpYV2ZWQWk3eTJNVjdybjAxQmdXNUd2MzQ4WE44aEt4Ym9CbmptcURlb3poTjRGYUg?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-17T15:57:20.558Z",
+  "date": "2026-12-17T12:35:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Get Exclusive Cosmetic Rewards This Holiday Season in Pokémon TCG Live",
+  "summary": "It's the giving season, Trainers, and you can bet that Pokémon Trading Card Game Live isn't missing out on the festivities. Pokémon TCG Live's Winter Celebration event begins on December 17, 2026, at ...",
+  "source": "GoNintendo",
+  "publisherUrl": "https://gonintendo.com",
+  "sourceUrl": "https://gonintendo.com/contents/68351-get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.34ghUIc66wFrJtAGQYMoDw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Get Exclusive Cosmetic Rewards This Holiday Season in Pokémon TCG Live"
+   }
+  ],
+  "imageLookupAt": "2026-12-17T20:21:33.130Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yeExGQmlHUnVqQlRwelBDLXVMc0g5a0xPbzM5X1pFMHVnRXRCQXdrT1RZV2RMOUI3ckFLcm95MzdUMzc4VTN5VzhBbUpYV2ZWQWk3eTJNVjdybjAxQmdXNUd2MzQ4WE44aEt4Ym9CbmptcURlb3poTjRGYUg?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-17T15:57:20.558Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "url": "https://gonintendo.com/contents/68351-get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.GNPZh7LWr-LXo_83WUi4qA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.pokemon.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-17T20:21:33.130Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T12:22:00.000Z",
@@ -214,7 +216,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://essential-japan.com/news/pokemon-developer-game-freak-launches-new-free-to-play-magical-girl-rpg-powered-by-real-world-weather/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.yB4A3VpE7zJAcbBLRxilPQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://essential-japan.com",
   "productUrl": "",
   "productRetailer": "",
@@ -229,7 +230,8 @@
   "productLookupAt": "2026-12-17T23:45:11.533Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.yB4A3VpE7zJAcbBLRxilPQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T12:15:06.000Z",
@@ -282,20 +284,9 @@
   "url": "https://en.as.com/meristation/news/amid-the-gta-6-frenzy-at-the-game-awards-a-pokemon-milestone-went-unnoticed-the-franchise-triumphed-once-again-ten-years-later-f202612-n/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.9oQLpDFUWnWDH4yYYBIaeQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://en.as.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T23:45:11.534Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T11:32:09.000Z",
@@ -322,6 +313,86 @@
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T15:57:20.559Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-17T10:58:00.000Z",
+  "cat": "Deals",
+  "title": "4 Uniquely Rare PSA 10 Pokémon Cards from 1997 Combine for a Towering $126.6k in Recent Auction",
+  "summary": "Four rare PSA 10 Pokémon cards, including Charizard and Pikachu, from Bandai's 1997 Carddass set fetched a combined $126.6k at auction.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-auction/",
+  "imageUrls": [
+   {
+    "url": "https://sb.scorecardresearch.com/p?c1=2&c2=8568956&cj=1",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "var _comscore = _comscore || []; _comscore.push({ c1: '2', c2: \"8568956\", options: { enableFirstPartyCookie: true, bypassUserConsentRequirem"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/PSA-10-1997-Carddass-Pokemon-Pocket-Monsters-Prism-Charizard.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Image Courtesy Fanatics Collect"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/PSA-10-1997-Carddass-Pokemon-Pocket-Monsters-Prism-Pikachu.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Image Courtesy Fanatics Collect"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/PSA-10-1997-Carddass-Pokemon-Pocket-Monsters-Holo-Mew.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Image Courtesy Fanatics Collect"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/PSA-10-1997-Carddass-Pokemon-Pocket-Monsters-Prism-Dragonite.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Image Courtesy Fanatics Collect"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Action-Comics-93.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Just in Time For Christmas, Heritage is Set to Auction a Rare High-Grade Copy of This Golden Age Superman Comic"
+   }
+  ],
+  "imageLookupAt": "2026-12-18T03:45:43.733Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-auction/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.dnfeFMxvQL3UXUwGmzrg1g&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20uniquely%201997%20combine%20towering%20recent%20auction%20four"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20uniquely%201997%20combine%20towering%20recent%20auction%20four"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20uniquely%201997%20combine%20towering%20recent%20auction%20four"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20uniquely%201997%20combine%20towering%20recent%20auction%20four",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-18T03:45:43.733Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -554,7 +625,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcg-booster-box-sells-for-13-million-without-ever-being-opened/ar-AA2jNNPg",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9XNGpI1d9eKH4VIPk8Ul9Q&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -573,7 +643,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T20:21:30.914Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9XNGpI1d9eKH4VIPk8Ul9Q&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T08:45:00.000Z",
@@ -649,7 +720,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ie/gaming/the-pokemon-company/man-wants-20-000-for-a-pok%C3%A9mon-card-that-last-sold-for-460-then-gets-angry-when-nobody-buys-it/vi-AA2jmISW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.FGD9Lf5lnbduZ1YM3s2LEQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -668,7 +738,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-13T08:04:27.510Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.FGD9Lf5lnbduZ1YM3s2LEQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T07:13:00.000Z",
@@ -714,13 +785,31 @@
   "thumbUrl": ""
  },
  {
+  "date": "2026-12-17T05:51:40.000Z",
+  "cat": "Restock",
+  "title": "Pokémon: Legend of the Silver Ocean is officially available now",
+  "summary": "With the franchise's monumental anniversary year drawing to a close, Pokémon has one more major release in store for fans.",
+  "source": "Screen Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-legend-of-the-silver-ocean-is-officially-available-now/ar-AA2jP6cO",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-17T15:57:20.558Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-legend-of-the-silver-ocean-is-officially-available-now/ar-AA2jP6cO",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AOGfCZWm8UR8mjQzQm9GRA&pid=News&w=480&h=360&c=14",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-17T15:57:20.558Z",
+  "productLookupVersion": 7
+ },
+ {
   "date": "2026-12-17T04:56:00.000Z",
   "cat": "Rare Drop",
   "title": "Coinbase is adding Pokémon card pack ripping",
   "summary": "When users rip packs on Coinbase, they have the chance of pulling a graded card. If they do, they'll have the option to have the card delivered to them in real life. The card can also be sold back to ...",
   "source": "Shacknews",
   "publisherUrl": "https://www.shacknews.com",
-  "sourceUrl": "http://www.shacknews.com/article/151739/coinbase-pokemon-card-packs",
+  "sourceUrl": "https://www.shacknews.com/article/151739/coinbase-pokemon-card-packs",
   "imageUrls": [
    {
     "url": "https://d1lss44hh2trtw.cloudfront.net/resize?type=webp&url=https%3A%2F%2Fshacknews-www.s3.amazonaws.com%2Fassets%2Farticles%2F2026%2F12%2F17%2Fcollectibles-blog-20261217205451-2ad0e8fe_feature.jpg&width=1032&sign=HI2VI9w5kqay1KzwGCkW-ipkVhKkKCxKlpQTTy1ToX0",
@@ -765,12 +854,6 @@
   "url": "https://www.shacknews.com/article/151739/coinbase-pokemon-card-packs",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.DvJhJoU-sd_tUPD1HGV3pA&pid=News&w=480&h=360&c=14",
   "siteUrl": "http://www.shacknews.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "GameStop",
@@ -789,9 +872,7 @@
   "productSearchRetailer": "GameStop",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T23:45:11.985Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T04:42:23.000Z",
@@ -886,11 +967,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://stocktonia.org/news/events/2026/12/17/things-to-do-stockton-dec-17-20/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Dlue5Qqhi1zyWUKXPYg1Xg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://stocktonia.org",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T20:21:32.369Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Dlue5Qqhi1zyWUKXPYg1Xg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T04:20:00.000Z",
@@ -905,10 +986,60 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.arabianbusiness.com/business-of-sport/saudi-arabia-builds-a-gaming-empire-around-ea-pokemon-go-and-scopely",
-  "thumbUrl": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T20:21:32.379Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
+ },
+ {
+  "date": "2026-12-17T04:13:18.000Z",
+  "cat": "Deals",
+  "title": "Pokémon TCG's Delta Reign Elite Trainer Box is under market price - save over $75 at Walmart",
+  "summary": "Beating market price by over $7.",
+  "source": "Mashable on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcgs-delta-reign-elite-trainer-box-is-under-market-price-save-over-75-at-walmart/ar-AA2jOGkL",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.i7MBLDVm92q9W9qMUNFrpA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon TCG's Delta Reign Elite Trainer Box is under market price - save over $75 at Walmart"
+   }
+  ],
+  "imageLookupAt": "2026-12-18T03:45:43.735Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-tcgs-delta-reign-elite-trainer-box-is-under-market-price-save-over-75-at-walmart/ar-AA2jOGkL",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.i7MBLDVm92q9W9qMUNFrpA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Walmart",
+    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%20delta%20reign%20under%20market%20save%20over%20beating"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20delta%20reign%20under%20market%20save%20over%20beating"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20delta%20reign%20under%20market%20save%20over%20beating"
+   }
+  ],
+  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20delta%20reign%20under%20market%20save%20over%20beating",
+  "productSearchRetailer": "Walmart",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-18T03:45:43.735Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-17T03:53:00.000Z",
@@ -967,7 +1098,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/general/pok%C3%A9mon-inferno-x-phantasmal-flames-box-opening-and-card-hunt/vi-AA1T3qcO",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.BqLu-nRjFn450ecSffvrTg&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -980,6 +1110,57 @@
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T23:45:12.239Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.BqLu-nRjFn450ecSffvrTg&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-17T02:54:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Phantasmal Flames Elite Trainer Box opening",
+  "summary": "Open a Pokémon Phantasmal Flames Elite Trainer Box and explore the cards included in the set. Follow the pack openings and see which Pokémon cards are revealed. Pokémon PhantasmalFlames EliteTraine ...",
+  "source": "CyberKnight on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/entertainment/general/pok%C3%A9mon-phantasmal-flames-elite-trainer-box-opening/vi-AA1Tc6wv",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.Qbu6PluZ4rND1Lx0K_Rmpw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Phantasmal Flames Elite Trainer Box opening"
+   }
+  ],
+  "imageLookupAt": "2026-12-18T03:45:43.735Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/entertainment/general/pok%C3%A9mon-phantasmal-flames-elite-trainer-box-opening/vi-AA1Tc6wv",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Qbu6PluZ4rND1Lx0K_Rmpw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20phantasmal%20flames%20opening%20explore%20included%20follow%20openings"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20phantasmal%20flames%20opening%20explore%20included%20follow%20openings"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20phantasmal%20flames%20opening%20explore%20included%20follow%20openings"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20phantasmal%20flames%20opening%20explore%20included%20follow%20openings",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-18T03:45:43.735Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -1036,12 +1217,6 @@
   "url": "https://gamerant.com/pokemon-tcg-flowing-fists-card-revealed/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.5lJ-qBGfKFZyGRXF1RMWlQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1060,9 +1235,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T23:45:12.287Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T02:03:00.000Z",
@@ -1149,7 +1322,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.radiotimes.com/technology/gaming/three-new-pokemon-cards-revealed-flowing-fists-tcg-launch-exclusive-newsupdate/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZYjnFBn4ZwKSHp6yVnrkWA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.radiotimes.com",
   "productSearchLinks": [
    {
@@ -1169,7 +1341,8 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T15:57:22.828Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZYjnFBn4ZwKSHp6yVnrkWA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T02:00:00.000Z",
@@ -1301,11 +1474,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://egamers.io/pokemons-30th-anniversary-clothing-line-gives-eevee-and-its-evolutions-new-designs/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.QJrCDtWRq7ijXAx_QUca9w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://egamers.io",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T09:25:47.549Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.QJrCDtWRq7ijXAx_QUca9w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T00:25:00.000Z",
@@ -1320,10 +1493,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.al.com/card-rips/pokemon/",
-  "thumbUrl": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T20:21:32.416Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-17T00:18:00.000Z",
@@ -1698,6 +1871,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://panews.io/articles/01a2815d-c129-75cb-8825-4e26e393d210",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9x69P0d4QW7RWA1fpoA4Mw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.panews.io",
   "productSearchLinks": [
    {
@@ -1717,49 +1891,6 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T02:58:06.755Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9x69P0d4QW7RWA1fpoA4Mw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T16:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Get Exclusive Cosmetic Rewards This Holiday Season in Pokémon TCG Live",
-  "summary": "When Trainers log in to Pokémon TCG Live following the start of the Winter Celebration event, they can expect to acquire the following holiday-themed items and digital currency as a thank-you for all ...",
-  "source": "The Official Pokémon Website",
-  "publisherUrl": "https://www.pokemon.com",
-  "sourceUrl": "https://www.pokemon.com/us/news/get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.34ghUIc66wFrJtAGQYMoDw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Get Exclusive Cosmetic Rewards This Holiday Season in Pokémon TCG Live"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T20:21:33.130Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.pokemon.com/us/news/get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.34ghUIc66wFrJtAGQYMoDw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://www.pokemon.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20exclusive%20cosmetic%20rewards%20holiday%20season%20trainers%20following",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T20:21:33.130Z",
   "productLookupVersion": 7
  },
  {
@@ -2257,7 +2388,7 @@
  },
  {
   "date": "2026-12-16T10:26:00.000Z",
-  "cat": "Deals",
+  "cat": "Rare Drop",
   "title": "Regular Holo Lucario Pokémon Card From 2011 Pulls In an Astounding $45.6K at Auction",
   "summary": "A standard holographic Lucario Pokémon card from 2011's Call of Legends set just fetched a staggering $45,600 at auction in PSA 10 condition.",
   "source": "ComicBook.com",
@@ -3225,7 +3356,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-figure-collection-has-dropped-to-a-new-low-price-on-amazon/ar-AA2jIrrk",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Bx9uhANPzdEIu5UvBFlqmQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -3245,7 +3375,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T15:48:50.576Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Bx9uhANPzdEIu5UvBFlqmQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-16T02:30:16.000Z",
@@ -4964,6 +5095,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.polygon.com/pokemon-center-flowing-fists-drop-today-etb-booster-tcg-preorder/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iMPkjRrhkoEqL9aJVLEHuA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.polygon.com",
   "productSearchLinks": [
    {
@@ -4983,8 +5115,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-15T10:56:22.722Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.iMPkjRrhkoEqL9aJVLEHuA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-14T07:48:26.000Z",
@@ -5315,144 +5446,5 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.4JelsdfZn9wUI_dexg4mEA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-14T03:07:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Top 10 Most Valuable Pokémon Cards of 2026",
-  "summary": "Discover the 10 most valuable Pokémon TCG cards of 2026, from Mega Rayquaza ex and exclusive tournament promos to the $4,180 RGB Rare Mew.",
-  "source": "IGN",
-  "publisherUrl": "https://www.ign.com",
-  "sourceUrl": "https://www.ign.com/articles/top-most-valuable-pokemon-cards-2026",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.2PxicQGxgAHz3ty9rmrCdw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Top 10 Most Valuable Pokémon Cards of 2026"
-   }
-  ],
-  "imageLookupAt": "2026-12-14T13:26:07.251Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.ign.com/articles/top-most-valuable-pokemon-cards-2026",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20discover%20mega%20rayquaza%20exclusive%20tournament"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20valuable%20discover%20mega%20rayquaza%20exclusive%20tournament"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20valuable%20discover%20mega%20rayquaza%20exclusive%20tournament"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20discover%20mega%20rayquaza%20exclusive%20tournament",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-14T13:26:07.251Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.2PxicQGxgAHz3ty9rmrCdw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-14T03:06:00.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG Delta Reign Booster Display Box is under $190 at Amazon",
-  "summary": "TL;DR: The Pokémon TCG Mega Evolution Delta Reign Booster Display Box is on sale for $186.44 at Amazon, down from the regular list price of $219.99.",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://mashable.com/life/dec-14-pokemon-tcg-delta-reign-booster-display-box-deal",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03c1DuPL34mRuvyeIegfWUX/hero-image.fill.size_1248x702.v1797255816.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon Delta Reigns Booster Display Box on purple background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03c1DuPL34mRuvyeIegfWUX/images-1.fill.size_193x256.v1797254400.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pok&eacute;mon TCG: Mega Evolution &mdash; Delta Reign Booster Display Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/00Ycwj2KBBBlDrNYRRo6UCD/hero-image.fill.size_220x133.v1791528505.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG: Mega Evolution — Delta Reign Booster Display Box on a red and orange background"
-   }
-  ],
-  "imageLookupAt": "2026-12-15T10:56:23.365Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://mashable.com/life/dec-14-pokemon-tcg-delta-reign-booster-display-box-deal",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20delta%20reign%20display%20under%20mega%20evolution%20down"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20delta%20reign%20display%20under%20mega%20evolution%20down"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20delta%20reign%20display%20under%20mega%20evolution%20down"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20delta%20reign%20display%20under%20mega%20evolution%20down",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-15T10:56:23.365Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.myqDi-gUifZVl9A4FRsrXQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-14T02:48:06.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon prismatic evolutions exclusive box opening",
-  "summary": "Unbox the Pokémon Prismatic Evolutions exclusive box and discover the cards included in this special collection. Pokémon PrismaticEvolutions PokémonCards ...",
-  "source": "CyberKnight on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-prismatic-evolutions-exclusive-box-opening/vi-AA1Smqql",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.-rdDe0TYa5XJFvtrqNIEwQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon prismatic evolutions exclusive box opening"
-   }
-  ],
-  "imageLookupAt": "2026-12-14T13:26:07.747Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-prismatic-evolutions-exclusive-box-opening/vi-AA1Smqql",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-14T13:26:07.747Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 2,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-rdDe0TYa5XJFvtrqNIEwQ&pid=News&w=480&h=360&c=14"
  }
 ]
