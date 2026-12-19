@@ -34,7 +34,7 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
+      "pagesChecked": 1,
       "itemsWithImages": 100,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 70,
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
-        "requests": 7,
-        "successfulQueries": 7,
+        "requests": 5,
+        "successfulQueries": 5,
         "resultLinks": 50,
         "errors": 0,
-        "bingRequests": 7,
+        "bingRequests": 5,
         "duckDuckGoRequests": 0
       }
     }
@@ -168,23 +168,23 @@
       "rejectedFalsePositives": 107,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 7,
-        "successfulQueries": 7,
+        "requests": 5,
+        "successfulQueries": 5,
         "resultLinks": 50,
         "errors": 0,
-        "bingRequests": 7,
+        "bingRequests": 5,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-19T19:41:17.540Z",
+    "checkedAt": "2026-12-19T22:44:09.959Z",
     "sources": [
       "TCG Drop Radar"
     ],
     "alertPostsSeen": 14,
-    "newEvents": 1,
+    "newEvents": 0,
     "events": 6,
     "open": 0,
     "upcoming": 1,
