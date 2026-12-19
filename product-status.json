@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-19T08:31:27.992Z",
+  "lastScanAt": "2026-12-19T14:34:57.257Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
   "productsFound": 31,
   "productsChecked": 31,
-  "productsVerified": 25,
+  "productsVerified": 5,
   "alertsSent": 0,
   "sources": [
     {
@@ -61,7 +61,7 @@
       "productsFound": 0,
       "pagesChecked": 21,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "HTTP 503"
     },
     {
       "retailer": "Costco",
@@ -101,6 +101,7 @@
     }
   ],
   "errors": [
+    "Amazon: HTTP 503",
     "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
@@ -111,8 +112,8 @@
     "duckduckgoRequests": 10,
     "successfulSearches": 0,
     "resultLinks": 0,
-    "blockedResponses": 2,
-    "errors": 4
+    "blockedResponses": 3,
+    "errors": 5
   },
   "note": "Stock states come from validated product pages. A page that cannot be reached retains its last verified stock state and is marked with a failed check.",
   "discord": {
