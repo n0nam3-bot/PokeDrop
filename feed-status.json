@@ -34,8 +34,8 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
-      "itemsWithImages": 97,
+      "pagesChecked": 2,
+      "itemsWithImages": 98,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 68,
       "productSearchLinksAvailable": 68,
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 10,
       "imageErrors": 0,
       "search": {
-        "requests": 11,
-        "successfulQueries": 11,
-        "resultLinks": 91,
+        "requests": 5,
+        "successfulQueries": 5,
+        "resultLinks": 47,
         "errors": 0,
-        "bingRequests": 11,
+        "bingRequests": 5,
         "duckDuckGoRequests": 0
       }
     }
@@ -56,11 +56,11 @@
     "sourceCount": 17,
     "sourcesResponded": 17,
     "searchResults": 172,
-    "uniqueLeads": 116,
+    "uniqueLeads": 119,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 13,
+    "entryLookupsThisRun": 11,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -117,12 +117,12 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 10,
-    "qualifiedLeads": 10,
-    "rejectedLeads": 106,
+    "entrySearchFallbacks": 9,
+    "qualifiedLeads": 9,
+    "rejectedLeads": 110,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 13,
-      "prizeDetailsFound": 2,
+      "publisherPagesChecked": 11,
+      "prizeDetailsFound": 1,
       "startDatesFound": 1,
       "endDatesFound": 1,
-      "prizeImagesFound": 6,
-      "rejectedFalsePositives": 106,
+      "prizeImagesFound": 5,
+      "rejectedFalsePositives": 110,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 11,
-        "successfulQueries": 11,
-        "resultLinks": 91,
+        "requests": 5,
+        "successfulQueries": 5,
+        "resultLinks": 47,
         "errors": 0,
-        "bingRequests": 11,
+        "bingRequests": 5,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-19T11:26:00.638Z",
+    "checkedAt": "2026-12-19T15:59:34.879Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 6,
     "withImage": 5,
-    "newsImagesAdded": 1
+    "newsImagesAdded": 0
   }
 }

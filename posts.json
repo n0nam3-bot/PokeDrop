@@ -49,7 +49,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.edp24.co.uk/news/26804912.norfolk-pok-mon-fans-battle-resellers/",
-  "thumbUrl": "",
   "siteUrl": "https://www.edp24.co.uk",
   "productUrl": "",
   "productRetailer": "",
@@ -62,6 +61,141 @@
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T11:25:54.444Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": ""
+ },
+ {
+  "date": "2026-12-18T18:59:00.000Z",
+  "cat": "Deals",
+  "title": "The best last-minute Pokémon deals: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
+  "summary": "When away from writing, he spends his downtime playing and watching games, films, and shows he loves covering - whether it's replaying The Last of Us Part 2, catching Pokémon, rewatching Fullmetal ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-pokemon-deals-2026",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03F86xlwrhiaycyMFeAKeKZ/hero-image.fill.size_1248x702.v1797680275.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The LEGO Pokémon SMART Play: Umbreon vs. Garchomp Championship Battle set and Pokémon TCG 30th Celebration Poster Collection on a pink and purple background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03F86xlwrhiaycyMFeAKeKZ/images-1.fit_lim.size_142x133.v1797680273.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG 30th Celebration Poster Collection"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03F86xlwrhiaycyMFeAKeKZ/images-2.fit_lim.size_102x133.v1797680274.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: Mega Forces Tin"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03F86xlwrhiaycyMFeAKeKZ/images-6.fit_lim.size_141x133.v1797680275.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pok&eacute;mon TCG: Mega Evolution&mdash;Ascended Heroes Elite Trainer Box"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03F86xlwrhiaycyMFeAKeKZ/images-1.fill.size_256x240.v1797680273.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG 30th Celebration Poster Collection"
+   }
+  ],
+  "imageLookupAt": "2026-12-19T15:59:29.402Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-pokemon-deals-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.0TmmabpOH33d389aPfXRtA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-19T15:59:29.402Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-18T18:59:00.000Z",
+  "cat": "Deals",
+  "title": "24 of the best collectible gifts in Amazon's Super Saturday sale: Deals on Pokémon, Magic: The Gathering, Lego, and more",
+  "summary": "A classy Lego set ready for any mantle or office bookshelf, the Lego Ideas Mineral Collection is on sale at Amazon for under $48. The set features six mineral builders that can be arranged on three ...",
+  "source": "Mashable",
+  "publisherUrl": "https://mashable.com",
+  "sourceUrl": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
+  "imageUrls": [
+   {
+    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Mashable Image"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03OUFDeenixwzaEUjm7zKhH/hero-image.fill.size_1248x702.v1797680214.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "lego mineral set, pokemon tin, and funko pop kpop demon hunters on a green and blue background"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03OUFDeenixwzaEUjm7zKhH/images-1.fit_lim.size_179x133.v1797680213.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Magic: The Gathering Star Trek Bundle"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03OUFDeenixwzaEUjm7zKhH/images-2.fit_lim.size_129x133.v1797680213.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "LEGO Ideas Mineral Collection"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03OUFDeenixwzaEUjm7zKhH/images-3.fit_lim.size_131x133.v1797680213.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pop Mart Peach Riot Rush Hour Series Figures (12 pieces)"
+   },
+   {
+    "url": "https://helios-i.mashable.com/imagery/articles/03OUFDeenixwzaEUjm7zKhH/images-5.fit_lim.size_102x133.v1797680214.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pok&eacute;mon TCG Mega Forces Tin"
+   }
+  ],
+  "imageLookupAt": "2026-12-19T15:59:29.403Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://mashable.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-19T15:59:29.403Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -187,7 +321,7 @@
   "summary": "The mobile app gets new cards to collect and play, 'Hot Wheels Infinite Rush' goes Ferrari, and 'Dune: Spice Wars' gets a soundtrack release. Rick Damigella reports.",
   "source": "CNN on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
+  "sourceUrl": "https://www.msn.com/en-us/entertainment/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14",
@@ -199,7 +333,7 @@
   "imageLookupAt": "2026-12-18T20:42:37.346Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
+  "url": "https://www.msn.com/en-us/entertainment/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -297,7 +431,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://cryptonews.net/news/market/33920919/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://cryptonews.net",
   "productSearchLinks": [
    {
@@ -317,7 +450,8 @@
   "productSearchRetailer": "GameStop",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T20:42:37.348Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T08:08:00.000Z",
@@ -406,7 +540,7 @@
   "summary": "A great last-minute holiday gift idea.",
   "source": "Mashable on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
+  "sourceUrl": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
   "imageUrls": [
    {
     "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
@@ -448,7 +582,7 @@
   "imageLookupAt": "2026-12-18T16:25:58.596Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
+  "url": "https://www.msn.com/en-us/lifestyle/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
@@ -594,7 +728,7 @@
   "summary": "Get it just in time for Christmas.",
   "source": "Mashable on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
@@ -606,7 +740,7 @@
   "imageLookupAt": "2026-12-19T05:34:19.637Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
+  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -704,13 +838,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-booster-bundle-is-close-to-market-price-with-a-record-low-walmart-deal/ar-AA2jTAIO",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.5ntORF8J98uUgsqMN9FJCw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -730,8 +857,7 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-19T11:25:54.445Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": ""
+  "productPageChecks": 1
  },
  {
   "date": "2026-12-18T02:00:00.000Z",
@@ -1258,20 +1384,9 @@
   "url": "https://www.imdb.com/news/ni66157920/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T11:25:54.446Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -1286,10 +1401,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66158080/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-vGh9jB8gqgRS1Tv8VDlfw&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T15:57:20.558Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-vGh9jB8gqgRS1Tv8VDlfw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -2087,6 +2202,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.covers.com/industry/coinbase-begins-rolling-out-pokemon-card-ripping-dec-17-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9EFd6sKVq7_XB49wdvaYww&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.covers.com",
   "productSearchLinks": [
    {
@@ -2106,8 +2222,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T20:21:30.913Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9EFd6sKVq7_XB49wdvaYww&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T08:50:12.000Z",
@@ -5346,91 +5461,5 @@
   "productLookupAt": "2026-12-16T15:48:50.258Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.FMCZ7SnACsf9dk7eQ2ux_A&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-15T18:32:45.000Z",
-  "cat": "Restock",
-  "title": "Pokémon Pokopia: Delibird's gift swap event guide",
-  "summary": "Delibird has arrived in Pokémon Pokopia, so find some Gift Boxes, throw a party, and celebrate the holidays with your Pokémon!",
-  "source": "TheGamer on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-ca/gaming/general/pokemon-pokopia-delibird-s-gift-swap-event-guide/ar-AA2jHpoq",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.NGwv6DLH2CqWQfQAGUBoMA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Pokopia: Delibird's gift swap event guide"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T22:52:04.852Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-ca/gaming/general/pokemon-pokopia-delibird-s-gift-swap-event-guide/ar-AA2jHpoq",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-16T22:52:04.852Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NGwv6DLH2CqWQfQAGUBoMA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-15T18:02:00.000Z",
-  "cat": "Promo",
-  "title": "Pokémon and Digimon Both Are Getting New Anime in 2027",
-  "summary": "Pokémon and Digimon will both have new anime projects in 2027, with one heading to Japanese theatres and the other returning to television. Digimon's 30th-anniversary series, Digimon Crest Azul, is ...",
-  "source": "IGN India",
-  "publisherUrl": "https://in.ign.com",
-  "sourceUrl": "https://in.ign.com/pokemon/279789/pokemon-and-digimon-both-are-getting-new-anime-in-2027",
-  "imageUrls": [
-   {
-    "url": "https://sm.ign.com/t/ign_in/screenshot/default/pokemon-and-digimon_3qxn.2560.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon and Digimon Both Are Getting New Anime in 2027 - Pokemon"
-   },
-   {
-    "url": "https://sm.ign.com/t/ign_in/news/p/pokemons-n/pokemons-newest-collab-with-fender-guitars-sold-out-immediat_h2df.640.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon's Newest Collab With Fender Guitars Sold Out Immediately Today When Preorders Dropped"
-   },
-   {
-    "url": "https://sm.ign.com/t/ign_in/cover/p/pokemon/pokemon_bgvx.512.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:50.615Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://in.ign.com/pokemon/279789/pokemon-and-digimon-both-are-getting-new-anime-in-2027",
-  "siteUrl": "https://in.ign.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-16T15:48:50.615Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.56ZdW6oEDXwTqjr1V3BkwQ&pid=News&w=480&h=360&c=14"
  }
 ]
