@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 148,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
@@ -24,7 +24,7 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 100
+        "results": 12
       },
       {
         "name": "Promo",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 13,
-      "itemsWithImages": 92,
+      "pagesChecked": 3,
+      "itemsWithImages": 97,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 53,
-      "productDetailPagesChecked": 11,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
+      "productDetailPagesChecked": 10,
       "imageErrors": 0,
       "search": {
-        "requests": 65,
-        "successfulQueries": 65,
-        "resultLinks": 593,
+        "requests": 11,
+        "successfulQueries": 11,
+        "resultLinks": 91,
         "errors": 0,
-        "bingRequests": 65,
+        "bingRequests": 11,
         "duckDuckGoRequests": 0
       }
     }
@@ -56,11 +56,11 @@
     "sourceCount": 17,
     "sourcesResponded": 17,
     "searchResults": 172,
-    "uniqueLeads": 114,
+    "uniqueLeads": 116,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 9,
-    "qualifiedLeads": 9,
-    "rejectedLeads": 105,
+    "entrySearchFallbacks": 10,
+    "qualifiedLeads": 10,
+    "rejectedLeads": 106,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
-      "prizeDetailsFound": 1,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 2,
       "startDatesFound": 1,
       "endDatesFound": 1,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 105,
+      "prizeImagesFound": 6,
+      "rejectedFalsePositives": 106,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 65,
-        "successfulQueries": 65,
-        "resultLinks": 593,
+        "requests": 11,
+        "successfulQueries": 11,
+        "resultLinks": 91,
         "errors": 0,
-        "bingRequests": 65,
+        "bingRequests": 11,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-19T05:34:26.544Z",
+    "checkedAt": "2026-12-19T11:26:00.638Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 6,
     "withImage": 5,
-    "newsImagesAdded": 4
+    "newsImagesAdded": 1
   }
 }
