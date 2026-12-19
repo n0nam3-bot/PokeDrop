@@ -1,6 +1,46 @@
 [
  {
   "origin": "drop-feed",
+  "id": "drop-walmart-pokemon-drawing-monday-5-6-pm-et-30th",
+  "title": "Walmart Pokémon drawing Monday 5-6 p.m. ET: 30th Binder, Unova Heavy Hitters and more",
+  "date": "2026-12-19T17:00:00.000Z",
+  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-monday-5-6-pm-et-30th/",
+  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-monday-5-6-pm-et-30th/",
+  "source": "TCG Drop Radar",
+  "siteName": "TCG Drop Radar",
+  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-monday-5-6-pm-et-30th/",
+  "store": "Walmart",
+  "retailer": "Walmart",
+  "summary": "Heads up: Poke Alerts and PokePings links below are Whop affiliate links, and links to our site can include Amazon and eBay affiliate links. We may earn a...",
+  "prize": "30th Celebration Binder Collection",
+  "startDate": "2026-12-21T22:00:00.000Z",
+  "endDate": "2026-12-21T23:00:00.000Z",
+  "hint": "",
+  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
+  "entryLinkLabel": "See Monday's drawing on Walmart's collectibles draw page",
+  "entryLookupStatus": "alert-feed",
+  "entrySearchUrl": "",
+  "productUrl": "",
+  "productRetailer": "Walmart",
+  "productName": "30th Celebration Binder Collection",
+  "productSearchUrl": "https://www.walmart.com/search?q=30th%20Celebration%20Binder%20Collection",
+  "productSearchRetailer": "Walmart",
+  "imageUrls": [
+   {
+    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704169_200w.jpg",
+    "label": "PRODUCT IMAGE",
+    "kind": "product",
+    "alt": "30th Celebration Binder Collection"
+   }
+  ],
+  "imageType": "prize",
+  "status": "Upcoming",
+  "statusNote": "Opens Mon, Dec 21, 5:00 PM ET.",
+  "statusDate": "2026-12-21T23:00:00.000Z",
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
+ },
+ {
+  "origin": "drop-feed",
   "id": "drop-sams-club-30th-celebration-drawing-is-open-again",
   "title": "Sam&x27;s Club 30th Celebration drawing is open again until 10 p.m. ET",
   "date": "2026-12-16T17:00:00.000Z",
@@ -37,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Dec 16, 10:00 PM ET.",
   "statusDate": "2026-12-17T03:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
  },
  {
   "origin": "drop-feed",
@@ -70,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
  },
  {
   "origin": "drop-feed",
@@ -190,46 +230,6 @@
   "status": "Closed",
   "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
   "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-walmart-pokemon-drawing-is-open-now-closes-6pm-et-9154",
-  "title": "Walmart Pokémon drawing is open now - closes 6pm ET",
-  "date": "2026-11-04T17:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9154/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9154/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9154/",
-  "store": "Walmart",
-  "retailer": "Walmart",
-  "summary": "Delta Reign, 30th Celebration and Prismatic Evolutions. Free to enter until 6pm ET.",
-  "prize": "Delta Reign Elite Trainer Box",
-  "startDate": "",
-  "endDate": "2026-11-04T23:00:00.000Z",
-  "hint": "live",
-  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
-  "entryLinkLabel": "Enter the Walmart drawing",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Walmart",
-  "productName": "Delta Reign Elite Trainer Box",
-  "productSearchUrl": "https://www.walmart.com/search?q=Delta%20Reign%20Elite%20Trainer%20Box",
-  "productSearchRetailer": "Walmart",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/712102_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Delta Reign Elite Trainer Box"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Wed, Nov 4, 6:00 PM ET.",
-  "statusDate": "2026-11-04T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-19T15:59:34.879Z"
+  "lastVerifiedAt": "2026-12-19T19:41:17.540Z"
  }
 ]

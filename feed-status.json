@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 2,
-      "itemsWithImages": 98,
+      "pagesChecked": 3,
+      "itemsWithImages": 100,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 68,
-      "productSearchLinksAvailable": 68,
-      "productPagesMissing": 52,
-      "productDetailPagesChecked": 10,
+      "retailerSearchFallbacks": 70,
+      "productSearchLinksAvailable": 70,
+      "productPagesMissing": 50,
+      "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 47,
+        "requests": 7,
+        "successfulQueries": 7,
+        "resultLinks": 50,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 7,
         "duckDuckGoRequests": 0
       }
     }
@@ -56,11 +56,11 @@
     "sourceCount": 17,
     "sourcesResponded": 17,
     "searchResults": 172,
-    "uniqueLeads": 119,
+    "uniqueLeads": 116,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 11,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -117,12 +117,12 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Best Buy giveaways",
@@ -157,37 +157,37 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 110,
+    "rejectedLeads": 107,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 11,
-      "prizeDetailsFound": 1,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 2,
       "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 110,
+      "rejectedFalsePositives": 107,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 47,
+        "requests": 7,
+        "successfulQueries": 7,
+        "resultLinks": 50,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 7,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-19T15:59:34.879Z",
+    "checkedAt": "2026-12-19T19:41:17.540Z",
     "sources": [
       "TCG Drop Radar"
     ],
     "alertPostsSeen": 14,
-    "newEvents": 0,
+    "newEvents": 1,
     "events": 6,
     "open": 0,
-    "upcoming": 0,
+    "upcoming": 1,
     "withEntryLink": 6,
     "withImage": 5,
     "newsImagesAdded": 0
