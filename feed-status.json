@@ -37,15 +37,15 @@
       "pagesChecked": 1,
       "itemsWithImages": 100,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 70,
-      "productSearchLinksAvailable": 70,
-      "productPagesMissing": 50,
+      "retailerSearchFallbacks": 71,
+      "productSearchLinksAvailable": 71,
+      "productPagesMissing": 49,
       "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
         "requests": 5,
         "successfulQueries": 5,
-        "resultLinks": 50,
+        "resultLinks": 46,
         "errors": 0,
         "bingRequests": 5,
         "duckDuckGoRequests": 0
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 172,
-    "uniqueLeads": 116,
+    "searchResults": 173,
+    "uniqueLeads": 118,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -82,7 +82,7 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Booster box prizes",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 107,
+    "rejectedLeads": 109,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 13,
@@ -165,12 +165,12 @@
       "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 107,
+      "rejectedFalsePositives": 109,
       "entryLinksValidated": 0,
       "search": {
         "requests": 5,
         "successfulQueries": 5,
-        "resultLinks": 50,
+        "resultLinks": 46,
         "errors": 0,
         "bingRequests": 5,
         "duckDuckGoRequests": 0
@@ -179,7 +179,7 @@
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-19T22:44:09.959Z",
+    "checkedAt": "2026-12-20T01:39:35.400Z",
     "sources": [
       "TCG Drop Radar"
     ],
