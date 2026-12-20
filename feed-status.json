@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 1,
-      "itemsWithImages": 100,
+      "pagesChecked": 2,
+      "itemsWithImages": 101,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 71,
-      "productSearchLinksAvailable": 71,
-      "productPagesMissing": 49,
+      "retailerSearchFallbacks": 70,
+      "productSearchLinksAvailable": 70,
+      "productPagesMissing": 50,
       "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 46,
+        "requests": 7,
+        "successfulQueries": 7,
+        "resultLinks": 56,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 7,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 118,
+    "searchResults": 172,
+    "uniqueLeads": 116,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -82,7 +82,7 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Booster box prizes",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 109,
+    "rejectedLeads": 107,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 13,
@@ -165,21 +165,21 @@
       "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 109,
+      "rejectedFalsePositives": 107,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 46,
+        "requests": 11,
+        "successfulQueries": 11,
+        "resultLinks": 96,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 11,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-20T01:39:35.400Z",
+    "checkedAt": "2026-12-20T07:31:32.332Z",
     "sources": [
       "TCG Drop Radar"
     ],
