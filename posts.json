@@ -1,12 +1,74 @@
 [
  {
-  "date": "2026-12-19T20:15:11.000Z",
-  "cat": "Restock",
-  "title": "10 most valuable Pokémon cards from 2026, ranked by price",
-  "summary": "2026 was filled with valuable Pokémon cards, but these are the best chase cards of the year.",
-  "source": "Comic Book Resources on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/10-most-valuable-pok%C3%A9mon-cards-from-2026-ranked-by-price/ar-AA2jXCMn",
+  "date": "2026-12-20T04:13:00.000Z",
+  "cat": "Release",
+  "title": "Gangnam, 'Lee Sang-hwa' card used to pay 1 million won for Pokémon cards? \"One-hour explanation\"",
+  "summary": "Gangnam paid for Pokémon cards using Lee Sang-hwa's card. /PhotoSBS \"My Unpretty Little Rascal\" screenshot Singer Gangnam revealed an anecdote about a commotion that erupted after he ...",
+  "source": "Money Today",
+  "publisherUrl": "https://www.mt.co.kr",
+  "sourceUrl": "https://www.mt.co.kr/en/entertainment/2026/12/21/2026122101520891088",
+  "imageUrls": [
+   {
+    "url": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122101520891088_1.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Gangnam paid for Pokémon cards using Lee Sang-hwa's card. /Photo=SBS \"My Unpretty Little Rascal\" screenshot"
+   },
+   {
+    "url": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122101520891088_2.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Gangnam collecting Pokémon cards while watching Lee Sang-hwa's reaction. /Photo=SBS \"My Unpretty Little Rascal\" screenshot"
+   },
+   {
+    "url": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122101520891088_3.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Gangnam bought 1 million won worth of Pokémon cards using Lee Sang-hwa's card. /Photo=SBS \"My Unpretty Little Rascal\" screenshot"
+   }
+  ],
+  "imageLookupAt": "2026-12-20T18:41:41.836Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.mt.co.kr/en/entertainment/2026/12/21/2026122101520891088",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.cZNW6tcJTy0i22X7_DRX-A&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.mt.co.kr",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20gangnam%20sang%20used%20million%20hour%20explanation%20paid"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20gangnam%20sang%20used%20million%20hour%20explanation%20paid"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20gangnam%20sang%20used%20million%20hour%20explanation%20paid"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20gangnam%20sang%20used%20million%20hour%20explanation%20paid",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-20T18:41:41.836Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-19T20:16:00.000Z",
+  "cat": "Release",
+  "title": "10 Most Valuable Pokémon Cards From 2026, Ranked by Price",
+  "summary": "Mew is another RGB Rare from the 30th Celebration. TCGplayer.com's current market price for the blue version of this Mew card sits at $3941, making it pricier than the green version. At one point, it ...",
+  "source": "Yahoo",
+  "publisherUrl": "https://www.yahoo.com",
+  "sourceUrl": "https://www.yahoo.com/entertainment/articles/10-most-valuable-pok-mon-041511634.html",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14",
@@ -18,7 +80,7 @@
   "imageLookupAt": "2026-12-20T07:31:19.961Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/10-most-valuable-pok%C3%A9mon-cards-from-2026-ranked-by-price/ar-AA2jXCMn",
+  "url": "https://www.yahoo.com/entertainment/articles/10-most-valuable-pok-mon-041511634.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -55,12 +117,6 @@
   "url": "https://en.bloomingbit.io/feed/news/126974",
   "thumbUrl": "",
   "siteUrl": "https://en.bloomingbit.io",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -79,9 +135,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T14:01:35.361Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-19T19:00:00.000Z",
@@ -135,6 +189,25 @@
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-sunday-pokemon-deals-2026-clone",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.pRUTizCJC--X4AUrZ5O0gA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-20T14:01:35.362Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-19T16:00:00.000Z",
+  "cat": "Release",
+  "title": "10 Pokémon Ash Should Have Evolved but Didn't",
+  "summary": "Across his journeys across every Region, Ash collects a different team of Pokémon and trains them up as he works his way towards the Pokémon League. As they grow stronger, most of ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66161875/",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-20T18:41:41.838Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66161875/",
+  "thumbUrl": "",
+  "siteUrl": "https://www.imdb.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -145,7 +218,7 @@
   "productSearchUrl": "",
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-20T14:01:35.362Z",
+  "productLookupAt": "2026-12-20T18:41:41.838Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -590,11 +663,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T15:59:29.403Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T14:24:00.000Z",
@@ -1191,7 +1264,7 @@
   "summary": "Get it just in time for Christmas.",
   "source": "Mashable on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
@@ -1203,7 +1276,7 @@
   "imageLookupAt": "2026-12-19T05:34:19.637Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
+  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1810,6 +1883,69 @@
  {
   "date": "2026-12-17T16:00:00.000Z",
   "cat": "Restock",
+  "title": "Pokémon Colosseum Was Officially Confirmed For Nintendo Switch 2 GameCube Library With One Catch",
+  "summary": "Currently spanning nine generations with over 40 individual games under its belt, the Pokémon franchise has become a key figure in the gaming sphere over the past three decades, ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66157920/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Colosseum Was Officially Confirmed For Nintendo Switch 2 GameCube Library With One Catch"
+   }
+  ],
+  "imageLookupAt": "2026-12-19T11:25:54.446Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66157920/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-19T11:25:54.446Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-17T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Shows Off Wild Gengar Redesign For New 30th Anniversary Crocs Collection",
+  "summary": "Gengar has truly become a star in the Pokémon universe. The character appears across multiple eras of the franchise, even when many other characters aren't included in modern reg ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66161468/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.zM2rOw48MDJ-p_h66wsauw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Shows Off Wild Gengar Redesign For New 30th Anniversary Crocs Collection"
+   }
+  ],
+  "imageLookupAt": "2026-12-20T18:41:41.839Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66161468/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.zM2rOw48MDJ-p_h66wsauw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-20T18:41:41.839Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-17T16:00:00.000Z",
+  "cat": "Restock",
   "title": "Pokémon Shows Off Fresh Look At Winds & Waves New Gen 10 Monsters",
   "summary": "With the new year fast approaching, we are almost in the homestretch when it comes to the launch of the next mainline Pokémon entries, Pokémon Winds and Pokémon Waves. First an ...",
   "source": "IMDb",
@@ -1827,12 +1963,12 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66159464/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.DozcNUZnrd474fZNNoA2RQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-18T16:26:00.779Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1
+  "productPageChecks": 1,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.DozcNUZnrd474fZNNoA2RQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -1854,36 +1990,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-18T10:16:57.123Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-17T16:00:00.000Z",
-  "cat": "Restock",
-  "title": "Pokémon Colosseum Was Officially Confirmed For Nintendo Switch 2 GameCube Library With One Catch",
-  "summary": "Currently spanning nine generations with over 40 individual games under its belt, the Pokémon franchise has become a key figure in the gaming sphere over the past three decades, ...",
-  "source": "IMDb",
-  "publisherUrl": "https://www.imdb.com",
-  "sourceUrl": "https://www.imdb.com/news/ni66157920/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Colosseum Was Officially Confirmed For Nintendo Switch 2 GameCube Library With One Catch"
-   }
-  ],
-  "imageLookupAt": "2026-12-19T11:25:54.446Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.imdb.com/news/ni66157920/",
-  "siteUrl": "https://www.imdb.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-19T11:25:54.446Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -2829,6 +2939,13 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ie/gaming/the-pokemon-company/man-wants-20-000-for-a-pok%C3%A9mon-card-that-last-sold-for-460-then-gets-angry-when-nobody-buys-it/vi-AA2jmISW",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2848,16 +2965,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T14:01:35.363Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.FGD9Lf5lnbduZ1YM3s2LEQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.FGD9Lf5lnbduZ1YM3s2LEQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T07:13:00.000Z",
@@ -5416,143 +5526,5 @@
   "productLookupAt": "2026-12-16T15:48:49.550Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.0MUjxl_0XEFUB_NWTBcv1A&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T03:29:37.000Z",
-  "cat": "Promo",
-  "title": "The Pokémon TCG 30th celebration figure collection has dropped to a new low price on Amazon",
-  "summary": "The only way to get this special Mewtwo figure, plus five packs and two promo cards.",
-  "source": "Mashable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-figure-collection-has-dropped-to-a-new-low-price-on-amazon/ar-AA2jIrrk",
-  "imageUrls": [
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/hero-image.fill.size_1248x702.v1797418672.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG: 30th Celebration Mewtwo Figure Collection on a purple and gold background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/03VhFL2lJJ4KXLCAscxuNqd/images-2.fill.size_256x183.v1797418672.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG: 30th Celebration Mewtwo Figure Collection"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/01vuSCYxrMVJyizUPUFJiUi/hero-image.fill.size_220x133.v1795448616.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG 30th Celebration collection on composite background"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:50.576Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-figure-collection-has-dropped-to-a-new-low-price-on-amazon/ar-AA2jIrrk",
-  "siteUrl": "https://mashable.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20figure%20dropped%20starring%20mewtwo%20knocked",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T15:48:50.576Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Bx9uhANPzdEIu5UvBFlqmQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T02:30:16.000Z",
-  "cat": "Restock",
-  "title": "Steam's new free Pokémon-style RPG is a nostalgic trip back to the 1990s",
-  "summary": "Relive the glory days of Pokémon on the Game Boy with this free Steam RPG, featuring 100 monsters and no microtransactions.",
-  "source": "gamingbible.com on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-gb/gaming/game-reviews-and-previews/steam-s-new-free-pok%C3%A9mon-style-rpg-is-a-nostalgic-trip-back-to-the-1990s/ar-AA2jG4xg",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.MwAJwCCB398GPlbrxCEEHQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Steam's new free Pokémon-style RPG is a nostalgic trip back to the 1990s"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:49.659Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-gb/gaming/game-reviews-and-previews/steam-s-new-free-pok%C3%A9mon-style-rpg-is-a-nostalgic-trip-back-to-the-1990s/ar-AA2jG4xg",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-16T15:48:49.659Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MwAJwCCB398GPlbrxCEEHQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T02:10:48.000Z",
-  "cat": "Release",
-  "title": "Pokémon Pocket Just Revealed a Gorgeous Lugia Card for Legend of the Silver Ocean",
-  "summary": "Pokémon Pocket Just Revealed a Gorgeous Lugia Card for Legend of the Silver Ocean Joseph Writer Anderson",
-  "source": "Joseph Writer Anderson",
-  "publisherUrl": "https://www.josephwriteranderson.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURTbFNobG1pMno1QVNpdzYzMGQ5VWt2SnpSSUc1aDUxTG1PZTRfc2V3TXozU1YzLWkwM2lndTZwU2tnN3V5eHVudS1NeE83TVdfWlZCU0JnSFQ0M2hGRHVya0NRV1VZRzI5RzZ0TXZjSzhzTHlYbUl3aGF4SjlZdkUzTzUxQ1RhN3hLY0NMVG9OMjlfYlBMa1BYTjFqTDNRLXVtUTkyNDgxQWRoSXltWkgzSjBqdXNadVJPM1luWQ?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-19T05:34:21.837Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYURTbFNobG1pMno1QVNpdzYzMGQ5VWt2SnpSSUc1aDUxTG1PZTRfc2V3TXozU1YzLWkwM2lndTZwU2tnN3V5eHVudS1NeE83TVdfWlZCU0JnSFQ0M2hGRHVya0NRV1VZRzI5RzZ0TXZjSzhzTHlYbUl3aGF4SjlZdkUzTzUxQ1RhN3hLY0NMVG9OMjlfYlBMa1BYTjFqTDNRLXVtUTkyNDgxQWRoSXltWkgzSjBqdXNadVJPM1luWQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-19T05:34:21.837Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
  }
 ]
