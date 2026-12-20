@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-20T10:15:11.000Z",
+  "cat": "Rare Drop",
+  "title": "5 most valuable Charizard Pokémon cards released in 2026, ranked by price",
+  "summary": "Charizard has always been a fan favorite Pokémon TCG chase card and still is in 2026.",
+  "source": "Comic Book Resources on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/5-most-valuable-charizard-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jZB1U",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.0EfQj9uX4EiWGPOnE02S-g&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "5 most valuable Charizard Pokémon cards released in 2026, ranked by price"
+   }
+  ],
+  "imageLookupAt": "2026-12-20T22:06:01.776Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/5-most-valuable-charizard-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jZB1U",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.0EfQj9uX4EiWGPOnE02S-g&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20charizard%20ranked%20always%20been%20favorite"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20valuable%20charizard%20ranked%20always%20been%20favorite"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20valuable%20charizard%20ranked%20always%20been%20favorite"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20charizard%20ranked%20always%20been%20favorite",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-20T22:06:01.776Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-20T04:13:00.000Z",
   "cat": "Release",
   "title": "Gangnam, 'Lee Sang-hwa' card used to pay 1 million won for Pokémon cards? \"One-hour explanation\"",
@@ -33,12 +83,6 @@
   "url": "https://www.mt.co.kr/en/entertainment/2026/12/21/2026122101520891088",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.cZNW6tcJTy0i22X7_DRX-A&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.mt.co.kr",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -57,9 +101,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T18:41:41.836Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-19T20:16:00.000Z",
@@ -81,7 +123,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/articles/10-most-valuable-pok-mon-041511634.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -100,7 +141,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T07:31:19.961Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-19T19:48:00.000Z",
@@ -115,7 +157,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://en.bloomingbit.io/feed/news/126974",
-  "thumbUrl": "",
   "siteUrl": "https://en.bloomingbit.io",
   "productSearchLinks": [
    {
@@ -135,7 +176,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T14:01:35.361Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-19T19:00:00.000Z",
@@ -208,20 +250,9 @@
   "url": "https://www.imdb.com/news/ni66161875/",
   "thumbUrl": "",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-20T18:41:41.838Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-19T15:15:11.000Z",
@@ -663,11 +694,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T15:59:29.403Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T14:24:00.000Z",
@@ -1264,7 +1295,7 @@
   "summary": "Get it just in time for Christmas.",
   "source": "Mashable on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
@@ -1276,7 +1307,7 @@
   "imageLookupAt": "2026-12-19T05:34:19.637Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmart-s-holiday-deal/ar-AA2jTIuo",
+  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1928,20 +1959,9 @@
   "url": "https://www.imdb.com/news/ni66161468/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.zM2rOw48MDJ-p_h66wsauw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-20T18:41:41.839Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -5501,30 +5521,5 @@
   "productLookupAt": "2026-12-16T15:48:50.344Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.LV3W8_jNFOX0b3rPdTzwbw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T03:30:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Leeds men plead guilty over theft of 'high-value' Pokémon cards last Christmas",
-  "summary": "Brandon Coates, 21, of Broom Terrace, Belle Isle, and Matthew Middleton, 44, of Pawson Street, Morley, appeared at Nottingham Crown Court yesterday (December 15) charged with conspiracy to commit ...",
-  "source": "Yorkshire Evening Post",
-  "publisherUrl": "https://www.yorkshireeveningpost.co.uk",
-  "sourceUrl": "https://www.yorkshireeveningpost.co.uk/news/crime/leeds-men-pokemon-card-theft-guilty-9509182",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.0MUjxl_0XEFUB_NWTBcv1A&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Leeds men plead guilty over theft of 'high-value' Pokémon cards last Christmas"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T15:48:49.550Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.yorkshireeveningpost.co.uk/news/crime/leeds-men-pokemon-card-theft-guilty-9509182",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-16T15:48:49.550Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.0MUjxl_0XEFUB_NWTBcv1A&pid=News&w=480&h=360&c=14"
  }
 ]
