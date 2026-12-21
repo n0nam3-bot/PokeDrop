@@ -1,5 +1,102 @@
 [
  {
+  "date": "2026-12-21T09:42:00.000Z",
+  "cat": "Restock",
+  "title": "More than a childhood hobby: Inside the local Pokémon TCG community",
+  "summary": "What began as a childhood pastime of collecting Pokémon cards has evolved into a lifelong hobby for some adults and a lucrative business for others.",
+  "source": "ABS-CBN",
+  "publisherUrl": "https://www.abs-cbn.com",
+  "sourceUrl": "https://www.abs-cbn.com/lifestyle/2026/12/21/more-than-a-childhood-hobby-inside-the-local-pokemon-tcg-community-1715",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "More than a childhood hobby: Inside the local Pokémon TCG community"
+   }
+  ],
+  "imageLookupAt": "2026-12-21T17:30:41.643Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.abs-cbn.com/lifestyle/2026/12/21/more-than-a-childhood-hobby-inside-the-local-pokemon-tcg-community-1715",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-21T17:30:41.643Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-21T09:28:00.000Z",
+  "cat": "Deals",
+  "title": "Holorado Enters the Digital Collectibles Market With Pokémon Card Ripping Platform",
+  "summary": "Holorado launches a digital Pokémon card ripping platform, combining interactive shopping with physical collectibles and European fulfilment.",
+  "source": "affiversemedia.com",
+  "publisherUrl": "https://www.affiversemedia.com",
+  "sourceUrl": "https://www.affiversemedia.com/holorado-digital-collectibles-pokemon-card-ripping/",
+  "imageUrls": [
+   {
+    "url": "https://www.affiversemedia.com/wp-content/uploads/2026/12/holorado-affiverse-feature-1800x1000-2.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Holorado graded card packs to open online, with every card graded by PSA, BGS or CGC"
+   },
+   {
+    "url": "https://www.affiversemedia.com/wp-content/uploads/2026/12/how-holorado-works-1.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Informative boxes explaining how Holorado works"
+   }
+  ],
+  "imageLookupAt": "2026-12-21T23:59:29.911Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.affiversemedia.com/holorado-digital-collectibles-pokemon-card-ripping/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT._yKkO2jrTpHYXyVEpyJLYA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.affiversemedia.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20holorado%20enters%20digital%20collectibles%20market%20ripping%20platform"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20holorado%20enters%20digital%20collectibles%20market%20ripping%20platform"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20holorado%20enters%20digital%20collectibles%20market%20ripping%20platform"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20holorado%20enters%20digital%20collectibles%20market%20ripping%20platform",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-21T23:59:29.911Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-21T07:09:00.000Z",
   "cat": "Rare Drop",
   "title": "Pokémon Sapphire Version - Review",
@@ -21,20 +118,9 @@
   "url": "https://pk.ign.com/pokemon-sapphire-version/265632/pokemon-sapphire-version",
   "thumbUrl": "",
   "siteUrl": "https://pk.ign.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T17:30:40.670Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T05:55:00.000Z",
@@ -64,12 +150,6 @@
   "url": "https://icv2.com/articles/news/view/64148/the-pokemon-company-unveils-mega-lucario-z-premium-collection-slated-q1-2027",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Kquzl08jJOmRRBVM4y84JQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://icv2.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -88,9 +168,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:40.672Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T04:52:39.000Z",
@@ -113,13 +191,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/gaming/general/pok%C3%A9mon-graded-card-mystery-box-opens-with-a-promo-card/vi-AA2k3qYi",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -138,9 +209,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:40.673Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T03:02:00.000Z",
@@ -163,21 +232,35 @@
   "imageLookupVersion": 7,
   "url": "https://www.comicbasics.com/pokemon-gifts-are-selling-for-up-to-140-above-retail-this-christmas-are-scalpers-to-blame/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.064SVPi4ZgUiLiA9xsDMYQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T17:30:40.674Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-21T02:51:16.000Z",
+  "cat": "Deals",
+  "title": "A popular Pokémon game is officially becoming unplayable in 2027",
+  "summary": "Pokémon Unite isn't long for this world, as it falls by the wayside among competition from within its own franchise.",
+  "source": "Screen Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-ca/gaming/the-pokemon-company/a-popular-pok%C3%A9mon-game-is-officially-becoming-unplayable-in-2027/ar-AA2k52mD",
+  "imageUrls": [
+   {
+    "url": "https://img.opencritic.com/article/pkd4kEartLxyHWfper4vrrWW3o2grrFf3MQ9DuwAg3zAIaLZtqtMd2Jw65qnQ2.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A Popular Pokémon Game Is Officially Becoming Unplayable In 2027"
+   }
+  ],
+  "imageLookupAt": "2026-12-21T17:30:42.178Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/a-popular-pok%C3%A9mon-game-is-officially-becoming-unplayable-in-2027/ar-AA2k52mD",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://opencritic.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-21T17:30:42.178Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T01:39:00.000Z",
@@ -205,7 +288,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.techloy.com/why-is-a-50-pokemon-christmas-present-selling-for-82-on-ebay/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qIy8WRId61aVyQgnu6921Q&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.techloy.com",
   "productUrl": "",
   "productRetailer": "",
@@ -220,30 +302,49 @@
   "productLookupAt": "2026-12-21T17:30:41.432Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qIy8WRId61aVyQgnu6921Q&pid=News&w=480&h=360&c=14"
  },
  {
-  "date": "2026-12-20T19:42:00.000Z",
-  "cat": "Restock",
-  "title": "More than a childhood hobby: Inside the local Pokémon TCG community",
-  "summary": "What began as a childhood pastime of collecting Pokémon cards has evolved into a lifelong hobby for some adults and a lucrative business for others.",
-  "source": "ABS-CBN",
-  "publisherUrl": "https://www.abs-cbn.com",
-  "sourceUrl": "https://www.abs-cbn.com/lifestyle/2026/12/21/more-than-a-childhood-hobby-inside-the-local-pokemon-tcg-community-1715",
+  "date": "2026-12-20T23:40:00.000Z",
+  "cat": "Deals",
+  "title": "Record-breaking Charizard Pokémon card sells for a staggering $96,000",
+  "summary": "A holographic Charizard from 2000's Base Set 2 sold for a record-setting $96,000 as part of Fanatics Collect's most recent weekly auction on Dec. 21. The card, which received a Gem Mint 10 grade from ...",
+  "source": "Polygon",
+  "publisherUrl": "https://www.polygon.com",
+  "sourceUrl": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/",
   "imageUrls": [
    {
-    "url": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "More than a childhood hobby: Inside the local Pokémon TCG community"
+    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/charizard-pokemon-anime.avif?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Charizard Pokemon Anime Screenshot"
+   },
+   {
+    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/charizard-base-set-2-pok-mon-tcg-card.jpg?q=49&fit=crop&w=825&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Charizard Base Set 2 Pokémon TCG Card"
+   },
+   {
+    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/paul.JPG?q=49&fit=crop&w=120&h=80&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Logan Paul holds a perfectly graded CoroCoro magazine during a Pokemon livestream."
+   },
+   {
+    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13481761/anna_and_the_apocalypse_AATA_6_Ella_Hunt_Anna_hasnt_spotted_the_zombie_apocalypse_happening_behind_her_yet_in_Turning_My_Life_Around_rgb.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "a dark-haired woman standing in a suit with a gray overcoat on a street in Anna and the Apocalypse"
    }
   ],
-  "imageLookupAt": "2026-12-21T17:30:41.643Z",
-  "imageLookupStatus": "not-found",
+  "imageLookupAt": "2026-12-21T23:59:29.912Z",
+  "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://www.abs-cbn.com/lifestyle/2026/12/21/more-than-a-childhood-hobby-inside-the-local-pokemon-tcg-community-1715",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
+  "url": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.jVT-XpxrRqFqnskTMdrksQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.polygon.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -252,22 +353,22 @@
   "productLinks": [],
   "productSearchLinks": [
    {
+    "retailer": "Pokémon Center",
+    "url": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
+   },
+   {
     "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
    },
    {
     "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community"
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
    }
   ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20more%20than%20childhood%20hobby%20inside%20local%20community",
-  "productSearchRetailer": "TCGplayer",
+  "productSearchUrl": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base",
+  "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-21T17:30:41.643Z",
+  "productLookupAt": "2026-12-21T23:59:29.912Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -316,7 +417,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/art-academy-cards-dominate-another-5-million-week-in-pok%C3%A9mon-sales/ar-AA2k0chg",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.7zzu5xJxX3zoU6YzmZenag&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.si.com",
   "productSearchLinks": [
    {
@@ -336,44 +436,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T07:38:41.175Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-20T16:00:00.000Z",
-  "cat": "Restock",
-  "title": "A Popular Pokémon Game Is Officially Becoming Unplayable In 2027",
-  "summary": "Pokémon Unite isn't long for this world, as it falls by the wayside among competition from within its own franchise.",
-  "source": "opencritic",
-  "publisherUrl": "https://opencritic.com",
-  "sourceUrl": "https://opencritic.com/news/41873/a-popular-pok-mon-game-is-officially-becoming-unplayable-in-2027",
-  "imageUrls": [
-   {
-    "url": "https://img.opencritic.com/article/pkd4kEartLxyHWfper4vrrWW3o2grrFf3MQ9DuwAg3zAIaLZtqtMd2Jw65qnQ2.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "A Popular Pokémon Game Is Officially Becoming Unplayable In 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-21T17:30:42.178Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://opencritic.com/news/41873/a-popular-pok-mon-game-is-officially-becoming-unplayable-in-2027",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.CqKIzio8HG3UdBUfTLmiig&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://opencritic.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-21T17:30:42.178Z",
   "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7zzu5xJxX3zoU6YzmZenag&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-20T15:47:00.000Z",
@@ -631,7 +695,7 @@
  },
  {
   "date": "2026-12-20T04:52:27.000Z",
-  "cat": "Restock",
+  "cat": "Promo",
   "title": "A Gengar Pokémon Card Just Sold For $1.4 Million Breaking Two World Records",
   "summary": "Another day, another mightily expensive Pokémon TCG world record.",
   "source": "TheGamer on MSN",
@@ -723,6 +787,74 @@
   "productLookupAt": "2026-12-20T18:41:41.836Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.cZNW6tcJTy0i22X7_DRX-A&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-20T01:09:00.000Z",
+  "cat": "Deals",
+  "title": "This cool ESP32-C3 project shows your fave Pokémon cards on an E-Ink display",
+  "summary": "Over on the ESP32 subreddit, zeroshotrobotics uploaded photos of their newest project. It can grab a single card from a bank of 20,000 throughout the Pokémon TCG's history at random and show it on ...",
+  "source": "XDA Developers",
+  "publisherUrl": "https://www.xda-developers.com",
+  "sourceUrl": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+  "imageUrls": [
+   {
+    "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/esp32-pokemon-card-featured.jpg?g=fp:0.535:0.451&&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "esp32-pokemon-card-featured"
+   },
+   {
+    "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2025/12/diy-pokedex-featured.png?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "diy-pokedex-featured"
+   },
+   {
+    "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/07/esp32-stream-deck-1.jpg?q=49&fit=crop&w=100&h=67&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "ESP32 Macro Pad controller"
+   },
+   {
+    "url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-on-washer.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "An ESP32 microcontroller placed on top of a washing machine"
+   }
+  ],
+  "imageLookupAt": "2026-12-21T23:59:29.913Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.R2O8J_5Qtv9dAnnOSLtweg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.xda-developers.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20cool%20esp32%20project%20shows%20fave%20display%20over"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20cool%20esp32%20project%20shows%20fave%20display%20over"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20cool%20esp32%20project%20shows%20fave%20display%20over"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20cool%20esp32%20project%20shows%20fave%20display%20over",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-21T23:59:29.913Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-19T20:16:00.000Z",
@@ -1315,11 +1447,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T15:59:29.403Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T14:24:00.000Z",
@@ -1455,6 +1587,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/entertainment/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1473,8 +1606,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T20:42:37.346Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T09:25:00.000Z",
@@ -1763,7 +1895,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productSearchLinks": [
    {
@@ -1783,7 +1914,8 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T16:25:58.596Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T07:26:00.000Z",
@@ -1916,7 +2048,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://news.bitcoin.com/defi/coinbase-enters-2-3b-onchain-trading-card-market-pokemon-packs/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Lq8sxn5sQBy_CMj7v_0M7w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.bitcoin.com",
   "productSearchLinks": [
    {
@@ -1936,7 +2067,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T10:16:57.123Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Lq8sxn5sQBy_CMj7v_0M7w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T03:57:45.000Z",
@@ -2839,11 +2971,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://sports.yahoo.com/collectibles/articles/2026-pok-mon-fandom-sports-215816066.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.iC5A4Izg0oflJnM-xE-_Lw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.onmantel.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T23:45:11.532Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iC5A4Izg0oflJnM-xE-_Lw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T13:51:40.000Z",
@@ -3179,7 +3311,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/collectibles/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-auction/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.dnfeFMxvQL3UXUwGmzrg1g&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productSearchLinks": [
    {
@@ -3199,7 +3330,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T03:45:43.733Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.dnfeFMxvQL3UXUwGmzrg1g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T10:38:24.000Z",
@@ -5373,130 +5505,5 @@
   "productLookupAt": "2026-12-16T22:52:03.449Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.eH2aQ_D2tnMsWKXDOqiPlg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T09:46:00.000Z",
-  "cat": "Promo",
-  "title": "Coinbase Enters Digital Rips Arena With Emphasis on Pokémon Cards",
-  "summary": "Coinbase Collect is available on the iOS operating system (iPhone) and the company said Android and desktop versions are forthcoming. There is an element of digital currency involved as customers must ...",
-  "source": "Casino.org",
-  "publisherUrl": "https://www.casino.org",
-  "sourceUrl": "https://www.casino.org/news/coinbase-enters-digital-rips-arena-with-emphasis-on-pokemon-cards/",
-  "imageUrls": [
-   {
-    "url": "https://www.casino.org/news/wp-content/uploads/2025/12/COIN.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Coinbase"
-   },
-   {
-    "url": "https://www.casino.org/news/wp-content/uploads/2020/10/Miracle-Mile-R-J.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Another Shooting Near Las Vegas Strip Casino Injures Man"
-   },
-   {
-    "url": "https://www.casino.org/news/wp-content/uploads/2014/05/800px-Napa_Valley_grapes_Photo_D_Ramey_Logan_02.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Napa Valley casino"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T22:52:03.986Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.casino.org/news/coinbase-enters-digital-rips-arena-with-emphasis-on-pokemon-cards/",
-  "siteUrl": "https://www.casino.org",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20enters%20digital%20rips%20arena%20emphasis%20collect"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20enters%20digital%20rips%20arena%20emphasis%20collect"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20enters%20digital%20rips%20arena%20emphasis%20collect"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20enters%20digital%20rips%20arena%20emphasis%20collect",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T22:52:03.986Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rpqiaaTTfDNIKxnUivA-IQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T09:44:02.000Z",
-  "cat": "Restock",
-  "title": "10 Most Expensive Pokémon Cards Ever Sold (2026 List)",
-  "summary": "10 Most Expensive Pokémon Cards Ever Sold (2026 List) theoptimist.news",
-  "source": "theoptimist.news",
-  "publisherUrl": "https://theoptimist.news",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qTTlMai04NEZHbFRFSnVzMmlMcGQxZS1LTHpZRkhvUmdoaVFGZVNxRjZieFdtSlNzbkNkMVkyZ0VqTG15Nk1WUkxQbWdzV3ZZRFBWS0FSSXFFSmhhS1RWSjJZc3c?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-17T20:21:33.334Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qTTlMai04NEZHbFRFSnVzMmlMcGQxZS1LTHpZRkhvUmdoaVFGZVNxRjZieFdtSlNzbkNkMVkyZ0VqTG15Nk1WUkxQbWdzV3ZZRFBWS0FSSXFFSmhhS1RWSjJZc3c?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20expensive%20ever%20sold%20list%20theoptimist%20news"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20expensive%20ever%20sold%20list%20theoptimist%20news"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20expensive%20ever%20sold%20list%20theoptimist%20news"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20expensive%20ever%20sold%20list%20theoptimist%20news",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T20:21:33.334Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-16T09:34:45.000Z",
-  "cat": "Release",
-  "title": "\"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\"",
-  "summary": "\"Legend of the Silver Ocean\" All 132 Cards Revealed from \"Pocket!\" PokeBeach",
-  "source": "PokeBeach",
-  "publisherUrl": "https://www.pokebeach.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-19T05:34:21.596Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEkxYUVTMjVudW5DQkJDNHAydHJJX3cwbUpIWEwxZGhUUXZiT2w5a1JFbjNvU0lLWDhlUlJ3RW1wUExoQ0NhdEVQSTB6alg2WTA0cm5Hbk9sRnNxYWpCWXF4OVdfV1FpVzFOalBkWlJHRVpFWE1vX2NDYXExU3ZQNm0zaDQ5WE5WMWNGYW14a09KUnFxRHE3MTNmQQ?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-19T05:34:21.596Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
  }
 ]
