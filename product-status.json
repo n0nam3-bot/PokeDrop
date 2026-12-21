@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-20T22:52:54.080Z",
+  "lastScanAt": "2026-12-21T01:46:31.127Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
   "productsFound": 32,
   "productsChecked": 35,
-  "productsVerified": 29,
+  "productsVerified": 27,
   "alertsSent": 0,
   "sources": [
     {
@@ -61,7 +61,7 @@
       "productsFound": 12,
       "pagesChecked": 25,
       "method": "retailer-search",
-      "error": ""
+      "error": "Product detail page did not confirm a Pokémon TCG item"
     },
     {
       "retailer": "Costco",
@@ -101,6 +101,7 @@
     }
   ],
   "errors": [
+    "Amazon: Product detail page did not confirm a Pokémon TCG item",
     "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
