@@ -1,11 +1,11 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-21T07:57:17.046Z",
+  "lastScanAt": "2026-12-21T17:44:38.471Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 3,
+  "retailersWithProducts": 1,
   "productsFound": 32,
-  "productsChecked": 39,
+  "productsChecked": 35,
   "productsVerified": 27,
   "alertsSent": 0,
   "sources": [
@@ -13,10 +13,10 @@
       "retailer": "Pokémon Center",
       "ok": true,
       "responded": true,
-      "productsFound": 1,
-      "pagesChecked": 1,
-      "method": "duckduckgo-html",
-      "error": "HTTP 403"
+      "productsFound": 0,
+      "pagesChecked": 0,
+      "method": "none",
+      "error": "Retailer search: HTTP 403 | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: response contained no matching product-detail links"
     },
     {
       "retailer": "Target",
@@ -31,9 +31,9 @@
       "retailer": "Walmart",
       "ok": true,
       "responded": true,
-      "productsFound": 4,
-      "pagesChecked": 4,
-      "method": "duckduckgo-html",
+      "productsFound": 0,
+      "pagesChecked": 1,
+      "method": "none",
       "error": "Final destination is not a retailer product-detail page"
     },
     {
@@ -101,9 +101,8 @@
     }
   ],
   "errors": [
-    "Pokémon Center: HTTP 403",
-    "Walmart: Final destination is not a retailer product-detail page",
-    "Amazon: Product detail page did not confirm a Pokémon TCG item"
+    "Amazon: Product detail page did not confirm a Pokémon TCG item",
+    "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
     "requests": 37,
@@ -111,8 +110,8 @@
     "bingRssRequests": 9,
     "bingHtmlRequests": 9,
     "duckduckgoRequests": 9,
-    "successfulSearches": 3,
-    "resultLinks": 17,
+    "successfulSearches": 1,
+    "resultLinks": 12,
     "blockedResponses": 2,
     "errors": 4
   },
