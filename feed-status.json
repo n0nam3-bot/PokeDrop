@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 1,
+      "pagesChecked": 4,
       "itemsWithImages": 100,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 70,
-      "productSearchLinksAvailable": 70,
-      "productPagesMissing": 50,
+      "retailerSearchFallbacks": 69,
+      "productSearchLinksAvailable": 69,
+      "productPagesMissing": 51,
       "productDetailPagesChecked": 11,
       "imageErrors": 0,
       "search": {
-        "requests": 5,
-        "successfulQueries": 5,
-        "resultLinks": 46,
+        "requests": 16,
+        "successfulQueries": 16,
+        "resultLinks": 149,
         "errors": 0,
-        "bingRequests": 5,
+        "bingRequests": 16,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 119,
+    "searchResults": 174,
+    "uniqueLeads": 120,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -122,7 +122,7 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 10,
     "qualifiedLeads": 10,
-    "rejectedLeads": 109,
+    "rejectedLeads": 110,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 13,
-      "prizeDetailsFound": 2,
+      "prizeDetailsFound": 1,
       "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 109,
+      "rejectedFalsePositives": 110,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 9,
-        "successfulQueries": 9,
-        "resultLinks": 82,
+        "requests": 16,
+        "successfulQueries": 16,
+        "resultLinks": 149,
         "errors": 0,
-        "bingRequests": 9,
+        "bingRequests": 16,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-20T22:06:07.010Z",
+    "checkedAt": "2026-12-21T01:26:05.964Z",
     "sources": [
       "TCG Drop Radar"
     ],
