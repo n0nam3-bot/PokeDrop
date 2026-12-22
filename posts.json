@@ -1,5 +1,135 @@
 [
  {
+  "date": "2026-12-22T08:15:00.000Z",
+  "cat": "Deals",
+  "title": "Today's Top Deals: Pokémon TCG Charizard ex Collection, XTEINK X3 Pocket eReader, and Split Fiction",
+  "summary": "Now, admittedly, this isn't an incredible deal, but you can grab the Charizard ex Special Collection for around market value, shipped and sold by Amazon. With this collection, you'll receive an etched ...",
+  "source": "IGN",
+  "publisherUrl": "https://www.ign.com",
+  "sourceUrl": "https://www.ign.com/articles/best-deals-for-december-22-2026",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Today's Top Deals: Pokémon TCG Charizard ex Collection, XTEINK X3 Pocket eReader, and Split Fiction"
+   }
+  ],
+  "imageLookupAt": "2026-12-22T20:29:33.217Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.ign.com/articles/best-deals-for-december-22-2026",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20charizard%20xteink%20pocket%20ereader%20split%20fiction%20admittedly"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20charizard%20xteink%20pocket%20ereader%20split%20fiction%20admittedly"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20charizard%20xteink%20pocket%20ereader%20split%20fiction%20admittedly"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20charizard%20xteink%20pocket%20ereader%20split%20fiction%20admittedly",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-22T20:29:33.217Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-22T08:00:00.000Z",
+  "cat": "Restock",
+  "title": "Off the AppStore: Pokémon TCG 3... The sequel you didn't know you needed",
+  "summary": "Here's you're opportunity to return to pixelated world of Pokémon TCG with Pokémon TCG 3, a full-fledged sequel with newer graphics and classic TCG rules.",
+  "source": "Pocket Gamer",
+  "publisherUrl": "https://www.pocketgamer.com",
+  "sourceUrl": "https://www.pocketgamer.com/off-the-appstore/pokemon-tcg-3/",
+  "imageUrls": [
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108670-1797951832/ota-pokemon-tcg-3-feature-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Off the AppStore: Pokemon TCG 3… The sequel you didn't know you needed"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108670-1797951832/ota-pokemon-tcg-3-body-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokemon duel begins!"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108616-1797328029/ota-bakumatsu-ronin-retsuden-feature-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Off the AppStore: Ronin until you can no more in Bakumatsu Ronin Retsuden"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108552-1796728570/ota-kirby-soft-wet-feature-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Off the AppStore: I can finally write about Kirby Soft & Wet!"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108494-1796117763/ota-furtactic-battle-tcg-feature-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Off the AppStore: So, we're gonna talk about Furtactic Battle TCG…"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/ra-108421-1795516757/ota-dremor-feature-image_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Off the AppStore: Dream a little Dremor of fear…"
+   }
+  ],
+  "imageLookupAt": "2026-12-22T20:29:33.219Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.pocketgamer.com/off-the-appstore/pokemon-tcg-3/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9axWKtNOJfApvDIF5GWxqA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.pocketgamer.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20appstore%20sequel%20didn%20needed%20opportunity%20return%20pixelated"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20appstore%20sequel%20didn%20needed%20opportunity%20return%20pixelated"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20appstore%20sequel%20didn%20needed%20opportunity%20return%20pixelated"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20appstore%20sequel%20didn%20needed%20opportunity%20return%20pixelated",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-22T20:29:33.219Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-22T06:00:00.000Z",
   "cat": "Deals",
   "title": "25-year-old Pokémon cards discovered during estate clearance in Japan: One box fetches 9 million yen, what is the value of nine unopened boxes?",
@@ -31,7 +161,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://news.jkn.co.kr/editions/english/post/1186040",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-G66QwIu6FKXqY8aMn-rnA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.jkn.co.kr",
   "productSearchLinks": [
    {
@@ -51,7 +180,8 @@
   "productSearchRetailer": "Target",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T06:20:44.328Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-G66QwIu6FKXqY8aMn-rnA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T04:04:00.000Z",
@@ -79,7 +209,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://icv2.com/articles/news/view/64154/mega-charizard-x-y-gardevoir-showcased-new-pokemon-tcg-tins",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.6SC1wDNbzc5CDRLBX293mQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://icv2.com",
   "productUrl": "",
   "productRetailer": "",
@@ -107,6 +236,44 @@
   "productLookupAt": "2026-12-22T14:28:14.120Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.6SC1wDNbzc5CDRLBX293mQ&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-22T03:02:00.000Z",
+  "cat": "Promo",
+  "title": "Riply.us promo code ALSL gets new users 20 PERCENT back on their first Pokémon digital packs",
+  "summary": "Use the Riply.us promo code ALSL and receive 20 PERCENT back on your first Pokémon pack, up to $500. Claim the Riply.us invite code ALSL today.",
+  "source": "al.com",
+  "publisherUrl": "https://www.al.com",
+  "sourceUrl": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Riply.us promo code ALSL gets new users 20 PERCENT back on their first Pokémon digital packs"
+   }
+  ],
+  "imageLookupAt": "2026-12-22T20:29:33.220Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-22T20:29:33.220Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
   "productVerifiedAt": ""
  },
  {
@@ -130,13 +297,6 @@
   "imageLookupVersion": 7,
   "url": "https://en.softonic.com/articles/pokemon-tcg-mega-evolution-stacking-tins-listed-for-march-at-14-99",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -155,9 +315,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T14:28:14.121Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-22T00:45:07.000Z",
@@ -180,13 +338,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/sylveon-terastal-gathering-chinese-pok%C3%A9mon-tcg-box-unboxing/vi-AA2k70pg",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.ZBmlYnxOxtWdRZNRuQndLQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -205,9 +356,49 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T14:28:14.122Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-22T00:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon TCG Confirms New Mega Evolution Collection For March 2027",
+  "summary": "The Pokémon Trading Card Game has confirmed a new collection for Mega Evolution will arrive in March 2027, unveiling the products already.",
+  "source": "Yahoo",
+  "publisherUrl": "https://www.yahoo.com",
+  "sourceUrl": "https://www.yahoo.com/entertainment/music/articles/pok-mon-tcg-confirms-mega-080018756.html",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Tcg Confirms New Mega Evolution Collection For March 2027"
+   }
+  ],
+  "imageLookupAt": "2026-12-22T14:28:15.490Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.yahoo.com/entertainment/music/articles/pok-mon-tcg-confirms-mega-080018756.html",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-22T14:28:15.490Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T15:09:29.000Z",
@@ -230,21 +421,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-au/news/other/pokemon-8-legendary-trios-from-johto-beasts-to-forces-of-nature-ranked/ar-AA2k7FEN",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.sO2_HqHuEXfuu9UE1nFLvw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-22T14:28:14.122Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T11:48:47.000Z",
@@ -266,7 +445,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/gaming/general/the-best-pok%C3%A9mon-game-in-years-just-hit-its-lowest-price-ever/ar-AA2k61PQ",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.nV-4Hg76AAfXSClIO09GRg&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -281,7 +459,8 @@
   "productLookupAt": "2026-12-22T14:28:14.914Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.nV-4Hg76AAfXSClIO09GRg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T09:42:00.000Z",
@@ -466,7 +645,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/news/other/pok%C3%A9mon-graded-card-mystery-box-opens-with-a-promo-card/vi-AA2k3qYi",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -485,7 +663,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:40.673Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T03:02:00.000Z",
@@ -532,11 +711,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/a-popular-pok%C3%A9mon-game-is-officially-becoming-unplayable-in-2027/ar-AA2k52mD",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://opencritic.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T17:30:42.178Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T02:09:22.000Z",
@@ -551,7 +730,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pokemon-sapphire-version/ar-AA2k4kvd",
-  "thumbUrl": "",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -566,7 +744,8 @@
   "productLookupAt": "2026-12-22T14:28:15.216Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-21T01:39:00.000Z",
@@ -736,56 +915,6 @@
   "productLookupAt": "2026-12-21T07:38:41.175Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.7zzu5xJxX3zoU6YzmZenag&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-20T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Tcg Confirms New Mega Evolution Collection For March 2027",
-  "summary": "The Pokémon Trading Card Gamehas confirmed another release for 2027, and this one arrives in March, about a month after the first expansion of the year, Flowing Fists, releases.",
-  "source": "IMDb",
-  "publisherUrl": "https://www.imdb.com",
-  "sourceUrl": "https://www.imdb.com/news/ni66163944/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Tcg Confirms New Mega Evolution Collection For March 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-22T14:28:15.490Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.imdb.com/news/ni66163944/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-22T14:28:15.490Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-20T15:47:00.000Z",
@@ -1048,7 +1177,7 @@
   "summary": "Another day, another mightily expensive Pokémon TCG world record.",
   "source": "TheGamer on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/a-gengar-pokemon-card-just-sold-for-14-million-breaking-two-world-records/ar-AA2jZYWF",
+  "sourceUrl": "https://www.msn.com/en-ca/news/other/a-gengar-pokemon-card-just-sold-for-14-million-breaking-two-world-records/ar-AA2k04il",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.7l4UF5ZNJvVsHOZoLufS2A&pid=News&w=480&h=360&c=14",
@@ -1060,7 +1189,8 @@
   "imageLookupAt": "2026-12-21T01:26:00.195Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/a-gengar-pokemon-card-just-sold-for-14-million-breaking-two-world-records/ar-AA2jZYWF",
+  "url": "https://www.msn.com/en-ca/news/other/a-gengar-pokemon-card-just-sold-for-14-million-breaking-two-world-records/ar-AA2k04il",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7l4UF5ZNJvVsHOZoLufS2A&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1079,8 +1209,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T01:26:00.195Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.7l4UF5ZNJvVsHOZoLufS2A&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T04:13:00.000Z",
@@ -1815,20 +1944,9 @@
   "url": "https://www.imdb.com/news/ni66163900/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.timmDfzUt6jl3Ls4j8UGQw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-22T14:28:15.581Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T14:24:00.000Z",
@@ -2709,6 +2827,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2727,8 +2846,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T10:16:57.122Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T00:38:43.000Z",
@@ -4471,11 +4589,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/pokemon-custom-30th-celebration-t-shirts-how-it-works",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.HevjuVpw3v2G_k7R-Au4bw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T15:57:24.082Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.HevjuVpw3v2G_k7R-Au4bw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T03:53:00.000Z",
@@ -5346,141 +5464,5 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.dBve30gUinN2L6xH4BX1ow&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T16:00:00.000Z",
-  "cat": "Deals",
-  "title": "Trove of vintage Pokémon cards worth millions found inside Kansai 'stigmatized property'",
-  "summary": "Inside a storage case, Kamezawa and his crew discovered 15 boxes containing booster packs and related merchandise dating back roughly 25 years to the franchise's early era. Nine of the boxes were ...",
-  "source": "The Tokyo Reporter",
-  "publisherUrl": "https://www.tokyoreporter.com",
-  "sourceUrl": "https://www.tokyoreporter.com/japan-news/trove-of-vintage-pokemon-cards-worth-millions-found-inside-kansai-stigmatized-property/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.VLvYjN-kvkNd-P1NDVd8TQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Trove of vintage Pokémon cards worth millions found inside Kansai 'stigmatized property'"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T09:25:47.551Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.tokyoreporter.com/japan-news/trove-of-vintage-pokemon-cards-worth-millions-found-inside-kansai-stigmatized-property/",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20trove%20vintage%20worth%20millions%20found%20inside%20kansai"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20trove%20vintage%20worth%20millions%20found%20inside%20kansai"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20trove%20vintage%20worth%20millions%20found%20inside%20kansai"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20trove%20vintage%20worth%20millions%20found%20inside%20kansai",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T09:25:47.551Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.VLvYjN-kvkNd-P1NDVd8TQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon 30th Celebration figure collection offers Mew or Mewtwo",
-  "summary": "The Pokémon 30th Celebration figure collection comes in Mew or Mewtwo versions, each with a matching figure, two foil cards, and five anniversary packs.",
-  "source": "ZAlebs",
-  "publisherUrl": "https://zalebs.com",
-  "sourceUrl": "https://zalebs.com/games/pokemon-30th-celebration-listing-pairs-mew-or-mewtwo-with-a-figure-and-five-packs/",
-  "imageUrls": [
-   {
-    "url": "https://zalebs.com/wp-content/uploads/2026/12/pokemon-30th-celebration-listing-pairs-mew-or-mewtwo-with-a-figure-and-five-pack.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon 30th Celebration figure collection offers Mew or Mewtwo"
-   },
-   {
-    "url": "https://zalebs.com/wp-content/uploads/2026/12/sephiroth-fortnite-crossover-revealed-at-the-game-awards-2026-600x380.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Sephiroth Fortnite crossover revealed at The Game Awards 2026"
-   },
-   {
-    "url": "https://zalebs.com/wp-content/uploads/2026/12/babymetals-free-fortnite-concert-reportedly-opens-december-19-2026-600x380.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "BABYMETAL’s free Fortnite concert opens December 19, 2026"
-   },
-   {
-    "url": "https://zalebs.com/wp-content/uploads/2026/12/reanimal-fortnite-video-claims-to-show-the-girl-skin-600x380.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Reanimal Fortnite video claims to show The Girl skin"
-   },
-   {
-    "url": "https://zalebs.com/wp-content/uploads/2026/12/the-duskbloods-vinyl-is-exclusive-to-its-149-99-collectors-edition-600x380.webp",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Duskbloods vinyl is exclusive to its £149.99 collector’s edition"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T09:25:47.551Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://zalebs.com/games/pokemon-30th-celebration-listing-pairs-mew-or-mewtwo-with-a-figure-and-five-packs/",
-  "siteUrl": "https://zalebs.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-17T09:25:47.551Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.X0Ob2hUotf8d1U3vmC-8vQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T15:21:00.000Z",
-  "cat": "Restock",
-  "title": "15-year-old arrested after Pokémon card seller attacked, robbed in Southern California",
-  "summary": "A 15-year-old boy has been arrested after a man attempting to sell collectible Pokémon cards to a buyer he met online was attacked and robbed at a Southern California shopping center, authorities ...",
-  "source": "KTLA",
-  "publisherUrl": "https://ktla.com",
-  "sourceUrl": "https://ktla.com/news/california/15-year-old-arrested-after-pokemon-card-seller-attacked-robbed-in-southern-california/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.-0WrFh_81osqbTrxaUVYjA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "15-year-old arrested after Pokémon card seller attacked, robbed in Southern California"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T09:25:48.493Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://ktla.com/news/california/15-year-old-arrested-after-pokemon-card-seller-attacked-robbed-in-southern-california/",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-17T09:25:48.493Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-0WrFh_81osqbTrxaUVYjA&pid=News&w=480&h=360&c=14"
  }
 ]
