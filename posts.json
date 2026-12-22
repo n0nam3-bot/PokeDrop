@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-21T16:00:00.000Z",
+  "cat": "Deals",
+  "title": "25-year-old Pokémon cards discovered during estate clearance in Japan: One box fetches 9 million yen, what is the value of nine unopened boxes?",
+  "summary": "A specialty cleaning company in Japan discovered a large quantity of Pokémon cards released about 25 years ago while clearing out the estate of a ...",
+  "source": "JKN News",
+  "publisherUrl": "https://news.jkn.co.kr",
+  "sourceUrl": "https://news.jkn.co.kr/editions/english/post/1186040",
+  "imageUrls": [
+   {
+    "url": "https://images.jkn.co.kr/data/images/full/117/33/1173392.png?width=1672",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon cards from 25 years ago found while clearing out belongings in Japan"
+   },
+   {
+    "url": "https://images.jkn.co.kr/data/images/full/117/20/1172027.png?aspect_ratio=320:208&crop_gravity=northwest&width=320&v=1797868811",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "ledby=\"related-heading\"> Hot News Ford Motor Company Shares Rise Amid Shifting Automotive Trade Dynamics <span class=\"mt-1."
+   },
+   {
+    "url": "https://images.jkn.co.kr/data/images/full/117/19/1171999.png?aspect_ratio=320:208&crop_gravity=northwest&width=320&v=1797867246",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "-gray-500 sm:mt-2\">Shares of Anthropic, PBC fell 10.10% to $139.41 on Monday morning as trading volume reached over 67 million shares on Na "
+   }
+  ],
+  "imageLookupAt": "2026-12-22T06:20:44.328Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://news.jkn.co.kr/editions/english/post/1186040",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-G66QwIu6FKXqY8aMn-rnA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://news.jkn.co.kr",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20year%20discovered%20during%20estate%20clearance%20japan%20fetches"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20year%20discovered%20during%20estate%20clearance%20japan%20fetches"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20year%20discovered%20during%20estate%20clearance%20japan%20fetches"
+   }
+  ],
+  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20year%20discovered%20during%20estate%20clearance%20japan%20fetches",
+  "productSearchRetailer": "Target",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-22T06:20:44.328Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-21T09:42:00.000Z",
   "cat": "Restock",
   "title": "More than a childhood hobby: Inside the local Pokémon TCG community",
@@ -68,12 +130,6 @@
   "url": "https://www.affiversemedia.com/holorado-digital-collectibles-pokemon-card-ripping/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT._yKkO2jrTpHYXyVEpyJLYA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.affiversemedia.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -92,9 +148,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T23:59:29.911Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T07:09:00.000Z",
@@ -256,11 +310,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/a-popular-pok%C3%A9mon-game-is-officially-becoming-unplayable-in-2027/ar-AA2k52mD",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://opencritic.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T17:30:42.178Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T01:39:00.000Z",
@@ -345,12 +399,6 @@
   "url": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.jVT-XpxrRqFqnskTMdrksQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.polygon.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Pokémon Center",
@@ -369,9 +417,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T23:59:29.912Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T18:03:56.000Z",
@@ -695,7 +741,7 @@
  },
  {
   "date": "2026-12-20T04:52:27.000Z",
-  "cat": "Promo",
+  "cat": "Restock",
   "title": "A Gengar Pokémon Card Just Sold For $1.4 Million Breaking Two World Records",
   "summary": "Another day, another mightily expensive Pokémon TCG world record.",
   "source": "TheGamer on MSN",
@@ -828,12 +874,6 @@
   "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-shows-your-fave-pokmon-cards-on-an-e-ink-display/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.R2O8J_5Qtv9dAnnOSLtweg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.xda-developers.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -852,9 +892,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T23:59:29.913Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-19T20:16:00.000Z",
@@ -1447,11 +1485,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-collectible-deals-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-19T15:59:29.403Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qwnA9F_xBZmB1FYlJklc6w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T14:24:00.000Z",
@@ -2332,7 +2370,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2351,7 +2388,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T10:16:57.122Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T00:38:43.000Z",
@@ -2721,31 +2759,6 @@
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Winds and Waves: release date, starters and what we know",
-  "summary": "Pokémon Winds and Pokémon Waves, the first 10th-generation Pokémon games, release exclusively on Nintendo Switch 2 in a simultaneous worldwide launch in ...",
-  "source": "applescoop.org",
-  "publisherUrl": "https://applescoop.org",
-  "sourceUrl": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Winds and Waves: release date, starters and what we know"
-   }
-  ],
-  "imageLookupAt": "2026-12-18T10:16:57.123Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-18T10:16:57.123Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-17T16:00:00.000Z",
   "cat": "Rare Drop",
   "title": "Pokémon Shows Off Wild Gengar Redesign For New 30th Anniversary Crocs Collection",
   "summary": "Gengar has truly become a star in the Pokémon universe. The character appears across multiple eras of the franchise, even when many other characters aren't included in modern reg ...",
@@ -2769,6 +2782,31 @@
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-20T18:41:41.839Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-17T16:00:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Winds and Waves: release date, starters and what we know",
+  "summary": "Pokémon Winds and Pokémon Waves, the first 10th-generation Pokémon games, release exclusively on Nintendo Switch 2 in a simultaneous worldwide launch in ...",
+  "source": "applescoop.org",
+  "publisherUrl": "https://applescoop.org",
+  "sourceUrl": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Winds and Waves: release date, starters and what we know"
+   }
+  ],
+  "imageLookupAt": "2026-12-18T10:16:57.123Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-18T10:16:57.123Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -5259,6 +5297,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gonintendo.com/contents/68283-reminder-pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-now-available",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.0AC_sj-TZogeZm4oZSuXRA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gonintendo.com",
   "productSearchLinks": [
    {
@@ -5278,8 +5317,7 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-16T22:52:03.446Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.0AC_sj-TZogeZm4oZSuXRA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-16T11:09:00.000Z",
@@ -5439,71 +5477,5 @@
   "productLookupAt": "2026-12-17T02:58:06.756Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.v2y6MdGuRVitc_HCllQFuw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T09:54:00.000Z",
-  "cat": "Restock",
-  "title": "Pokémon TCG Pocket's latest booster pack, Legend of the Silver Ocean, is now live",
-  "summary": "Legend of the Silver Ocean is almost certain to be the final booster pack of the year, and focuses on both aquatic themes and fan-favourite legendary Pokémon Lugia. You'll be able to collect a variety ...",
-  "source": "Pocket Gamer",
-  "publisherUrl": "https://www.pocketgamer.com",
-  "sourceUrl": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-now-live/",
-  "imageUrls": [
-   {
-    "url": "https://media.pocketgamer.com/artwork/na-36111-1796231160/pokemon-tcg-pocket-legend-of-the-silver-ocean-keyart_jpg_820.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Pocket's latest booster pack, Legend of the Silver Ocean, is now live"
-   },
-   {
-    "url": "https://www.youtube.com/embed/mn8pYqJkGyo",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "yt"
-   },
-   {
-    "url": "https://media.pocketgamer.com/artwork/na-36111-1792509981/pokemon-tcg-pocket-dual-fusion-1-_jpg_820.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Pocket announces the debut of Dual-type cards in new Dual Fusion expansion"
-   },
-   {
-    "url": "https://media.pocketgamer.com/artwork/na-36111-1790264098/pokemon-tcg-pocket-deluxe-packmega-keyart_jpg_820.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Pocket to release massive new Deluxe Pack: Mega for a limited time"
-   },
-   {
-    "url": "https://media.pocketgamer.com/artwork/na-36111-1787239487/pokemon-tcg-pocket-team-rockets-ambition-keyart_jpg_820.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Pocket’s Team Rocket’s Ambition adds villainous cards and puzzle rewards"
-   }
-  ],
-  "imageLookupAt": "2026-12-16T22:52:03.449Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.pocketgamer.com/pokemon-trading-card-game-pocket/legend-of-the-silver-ocean-now-live/",
-  "siteUrl": "https://www.pocketgamer.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20legend%20silver%20ocean%20almost%20certain%20final"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20legend%20silver%20ocean%20almost%20certain%20final"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20legend%20silver%20ocean%20almost%20certain%20final"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20legend%20silver%20ocean%20almost%20certain%20final",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-16T22:52:03.449Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.eH2aQ_D2tnMsWKXDOqiPlg&pid=News&w=480&h=360&c=14"
  }
 ]
