@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-23T03:41:58.151Z",
+  "lastScanAt": "2026-12-23T10:57:49.009Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 1,
-  "productsFound": 32,
-  "productsChecked": 35,
-  "productsVerified": 28,
+  "retailersWithProducts": 2,
+  "productsFound": 33,
+  "productsChecked": 36,
+  "productsVerified": 29,
   "alertsSent": 0,
   "sources": [
     {
@@ -22,10 +22,10 @@
       "retailer": "Target",
       "ok": true,
       "responded": true,
-      "productsFound": 0,
-      "pagesChecked": 3,
-      "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "productsFound": 4,
+      "pagesChecked": 4,
+      "method": "duckduckgo-html",
+      "error": ""
     },
     {
       "retailer": "Walmart",
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Final destination is not a retailer product-detail page"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Best Buy",
@@ -101,8 +101,7 @@
     }
   ],
   "errors": [
-    "Amazon: Product detail page did not confirm a Pokémon TCG item",
-    "Walmart: Final destination is not a retailer product-detail page"
+    "Amazon: Product detail page did not confirm a Pokémon TCG item"
   ],
   "search": {
     "requests": 37,
@@ -110,8 +109,8 @@
     "bingRssRequests": 9,
     "bingHtmlRequests": 9,
     "duckduckgoRequests": 9,
-    "successfulSearches": 1,
-    "resultLinks": 12,
+    "successfulSearches": 2,
+    "resultLinks": 16,
     "blockedResponses": 2,
     "errors": 4
   },
