@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-23T10:57:49.009Z",
+  "lastScanAt": "2026-12-23T17:48:42.134Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 2,
+  "retailersWithProducts": 1,
   "productsFound": 33,
   "productsChecked": 36,
-  "productsVerified": 29,
+  "productsVerified": 26,
   "alertsSent": 0,
   "sources": [
     {
@@ -22,10 +22,10 @@
       "retailer": "Target",
       "ok": true,
       "responded": true,
-      "productsFound": 4,
+      "productsFound": 0,
       "pagesChecked": 4,
-      "method": "duckduckgo-html",
-      "error": ""
+      "method": "none",
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Walmart",
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "Final destination is not a retailer product-detail page"
     },
     {
       "retailer": "Best Buy",
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "HTTP 429"
     },
     {
       "retailer": "TCGplayer",
@@ -101,7 +101,9 @@
     }
   ],
   "errors": [
-    "Amazon: Product detail page did not confirm a Pokémon TCG item"
+    "Amazon: Product detail page did not confirm a Pokémon TCG item",
+    "Walmart: Final destination is not a retailer product-detail page",
+    "Costco: HTTP 429"
   ],
   "search": {
     "requests": 37,
@@ -109,8 +111,8 @@
     "bingRssRequests": 9,
     "bingHtmlRequests": 9,
     "duckduckgoRequests": 9,
-    "successfulSearches": 2,
-    "resultLinks": 16,
+    "successfulSearches": 1,
+    "resultLinks": 12,
     "blockedResponses": 2,
     "errors": 4
   },
