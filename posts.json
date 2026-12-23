@@ -1,5 +1,66 @@
 [
  {
+  "date": "2026-12-22T13:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon's battle in India: 'Gotta catch' more than just superfans",
+  "summary": "Japanese franchise faces toughest test in world's most populous market ...",
+  "source": "Nikkei Asia",
+  "publisherUrl": "https://asia.nikkei.com",
+  "sourceUrl": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans",
+  "imageUrls": [
+   {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F8%2F1%2F8%2F13638186-1-eng-GB%2Ff594c6ff8850-photo_SXM2024120700006781.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=auto&width=970",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "20261221 Pokemon"
+   },
+   {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F9%2F9%2F8%2F13488994-1-eng-GB%2F656bd6226351-cs_mcountdown_1.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=auto&width=178&height=100",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Japanese entertainment firm Asobisystem takes 'Harajuku culture' worldwide"
+   },
+   {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F1%2F5%2F7%2F48767517-1-eng-GB%2F20241212-AO7I7826Photo%20by%20Ken%20Kobayashi.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=auto&width=178&height=100",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Old-school Pokemon cards are a bigger deal now than ever"
+   },
+   {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F8%2F6%2F1%2F13451682-1-eng-GB%2Fb07a91436609-20261125-BA-China-EV-trucks-image.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=auto&width=178&height=100",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "China ramps up campaign to electrify the world's trucking fleet"
+   },
+   {
+    "url": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F2%2F6%2F8%2F13378625-1-eng-GB%2F3f7c91b00e6e-20261104-BA-Nidec-img.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=auto&width=178&height=100",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Nidec's rise and fall fuels calls for sweeping overhaul of Japanese company"
+   }
+  ],
+  "imageLookupAt": "2026-12-23T00:40:38.886Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans",
+  "thumbUrl": "",
+  "siteUrl": "https://asia.nikkei.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-23T00:40:38.886Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-22T08:15:00.000Z",
   "cat": "Deals",
   "title": "Today's Top Deals: Pokémon TCG Charizard ex Collection, XTEINK X3 Pocket eReader, and Split Fiction",
@@ -20,13 +81,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.ign.com/articles/best-deals-for-december-22-2026",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -45,9 +99,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T20:29:33.217Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-22T08:00:00.000Z",
@@ -101,12 +153,6 @@
   "url": "https://www.pocketgamer.com/off-the-appstore/pokemon-tcg-3/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.9axWKtNOJfApvDIF5GWxqA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pocketgamer.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -125,9 +171,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T20:29:33.219Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-22T06:00:00.000Z",
@@ -182,6 +226,86 @@
   "productLookupAt": "2026-12-22T06:20:44.328Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.-G66QwIu6FKXqY8aMn-rnA&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-22T05:04:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Leak Says Mega Evolution Is Being Shelved Again in 2027",
+  "summary": "A leak says Pokémon will shelve Mega Evolution again in 2027, with the TCG's last Mega-era set due in February and no Megas expected in Winds and Waves.",
+  "source": "HappyGamer",
+  "publisherUrl": "https://happygamer.com",
+  "sourceUrl": "https://happygamer.com/pokemon-mega-evolution-ending-2027-leak-199991/",
+  "imageUrls": [
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/12/pokemon-leak-says-mega-evolution-is-being-shelved-again-in-2027.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon Leak Says Mega Evolution Is Being Shelved Again in 2027"
+   },
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/12/fortnite-leak-dates-teen-titans-winterfest-content-for-december-24-150x150.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Fortnite Leak Dates Teen Titans Winterfest Content for December 24"
+   },
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/12/legendary-pokemon-reportedly-heading-to-pokemon-champions-recruit-ranch.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Legendary Pokémon Reportedly Heading to Pokémon Champions Recruit Ranch 4"
+   },
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/11/charlie-and-james-win-2027-pokemon-laic-vgc-senior-and-junior-titles.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Charlie and James Win 2027 Pokémon LAIC VGC Senior and Junior Titles 5"
+   },
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/11/pokemon-champions-screenshot.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon Champions Rock Slide Gets 95% Accuracy and a Weaker Flinch 6"
+   },
+   {
+    "url": "https://happygamer.com/wp-content/uploads/2026/11/pokemon-champions-key-art.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon Champions and Arknights: Endfield Nominated for Best Mobile Game at The Game Awards 7"
+   }
+  ],
+  "imageLookupAt": "2026-12-23T00:40:38.887Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://happygamer.com/pokemon-mega-evolution-ending-2027-leak-199991/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.wSa-4GWHiCgWHMJBzwhWwQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://happygamer.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20leak%20says%20mega%20evolution%20being%20shelved%20again"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20leak%20says%20mega%20evolution%20being%20shelved%20again"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20leak%20says%20mega%20evolution%20being%20shelved%20again"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20leak%20says%20mega%20evolution%20being%20shelved%20again",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-23T00:40:38.887Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-22T04:04:00.000Z",
@@ -260,21 +384,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-22T20:29:33.220Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-22T02:20:00.000Z",
@@ -319,7 +431,7 @@
  },
  {
   "date": "2026-12-22T00:45:07.000Z",
-  "cat": "Release",
+  "cat": "Deals",
   "title": "Sylveon terastal gathering Chinese Pokémon TCG box unboxing",
   "summary": "Unbox the Sylveon Terastal Gathering Chinese Pokémon TCG box and discover its collectible contents in this Pokémon card opening. PokémonTCG Sylveon TradingCardUnboxing ...",
   "source": "Elyxirine on MSN",
@@ -359,13 +471,13 @@
   "productLookupVersion": 7
  },
  {
-  "date": "2026-12-22T00:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon TCG Confirms New Mega Evolution Collection For March 2027",
+  "date": "2026-12-22T00:00:18.000Z",
+  "cat": "Deals",
+  "title": "Pokémon TCG confirms new Mega Evolution collection for March 2027",
   "summary": "The Pokémon Trading Card Game has confirmed a new collection for Mega Evolution will arrive in March 2027, unveiling the products already.",
-  "source": "Yahoo",
-  "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.yahoo.com/entertainment/music/articles/pok-mon-tcg-confirms-mega-080018756.html",
+  "source": "Screen Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-tcg-confirms-new-mega-evolution-collection-for-march-2027/ar-AA2k8Xq0",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
@@ -377,8 +489,8 @@
   "imageLookupAt": "2026-12-22T14:28:15.490Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.yahoo.com/entertainment/music/articles/pok-mon-tcg-confirms-mega-080018756.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
+  "url": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-tcg-confirms-new-mega-evolution-collection-for-march-2027/ar-AA2k8Xq0",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xVDkMFzBfL9HsbOt8OK8rg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productSearchLinks": [
    {
@@ -645,6 +757,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/news/other/pok%C3%A9mon-graded-card-mystery-box-opens-with-a-promo-card/vi-AA2k3qYi",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -663,8 +776,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:40.673Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T03:02:00.000Z",
@@ -1149,6 +1261,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/5-most-valuable-charizard-pok%C3%A9mon-cards-released-in-2026-ranked-by-price/ar-AA2jZB1U",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.0EfQj9uX4EiWGPOnE02S-g&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1167,8 +1280,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T22:06:01.776Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.0EfQj9uX4EiWGPOnE02S-g&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T04:52:27.000Z",
@@ -1345,7 +1457,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/articles/10-most-valuable-pok-mon-041511634.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1364,7 +1475,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-20T07:31:19.961Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.61Q1391_Gye6xNmVUZ0L-w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-19T19:48:00.000Z",
@@ -2827,7 +2939,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2846,7 +2957,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T10:16:57.122Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T00:38:43.000Z",
@@ -3583,7 +3695,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://gonintendo.com/contents/68351-get-exclusive-cosmetic-rewards-this-holiday-season-in-pokemon-tcg-live",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.GNPZh7LWr-LXo_83WUi4qA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pokemon.com",
   "productSearchLinks": [
    {
@@ -3603,7 +3714,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-17T20:21:33.130Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.GNPZh7LWr-LXo_83WUi4qA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T12:22:00.000Z",
@@ -3806,7 +3918,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/collectibles/news/4-uniquely-rare-psa-10-pokemon-cards-from-1997-combine-for-a-towering-126-6k-in-recent-auction/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.dnfeFMxvQL3UXUwGmzrg1g&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productSearchLinks": [
    {
@@ -3826,7 +3937,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T03:45:43.733Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.dnfeFMxvQL3UXUwGmzrg1g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T10:38:24.000Z",
@@ -5330,139 +5442,5 @@
   "productLookupAt": "2026-12-17T02:58:06.753Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.9FPV_uw5jOU7-dyBW0YhjA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T16:17:00.000Z",
-  "cat": "Release",
-  "title": "Coinbase Launches Pokémon Card Digital Collecting Service With Pack Opening, Shipping and Buyback",
-  "summary": "Coinbase announced the official launch of Coinbase Collect, its digital collecting service, debuting with Pokémon cards. Users can buy card packs with USDC and, after ...",
-  "source": "panews.io",
-  "publisherUrl": "https://panews.io",
-  "sourceUrl": "https://panews.io/articles/01a2815d-c129-75cb-8825-4e26e393d210",
-  "imageUrls": [
-   {
-    "url": "https://www.panews.io/PANews_colour.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "PANews Logo"
-   },
-   {
-    "url": "https://www.panews.io/panini01.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "PANews Mascot"
-   },
-   {
-    "url": "https://image.panewslab.com/upload/image/20210202/S12ce6bd0b5c8479a8e53551c85d68ad7.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "PA一线"
-   },
-   {
-    "url": "https://www.panews.io/panini02.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "PANews Mascot"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T02:58:06.755Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://panews.io/articles/01a2815d-c129-75cb-8825-4e26e393d210",
-  "siteUrl": "https://www.panews.io",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20launches%20digital%20collecting%20service%20opening%20shipping",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T02:58:06.755Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.9x69P0d4QW7RWA1fpoA4Mw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-16T16:00:00.000Z",
-  "cat": "Promo",
-  "title": "McDonald's x Pokémon Happy Meal Launches With Trading Cards, Mini Charms And More",
-  "summary": "McDonald's Singapore's Pokémon Happy Meal launches on 17 December 2026 with collectible mini box charms and trading cards in every meal.",
-  "source": "EatBook.sg",
-  "publisherUrl": "https://eatbook.sg",
-  "sourceUrl": "https://eatbook.sg/mcdonalds-pokemon-happy-meal/",
-  "imageUrls": [
-   {
-    "url": "https://eatbook.sg/wp-content/uploads/2026/12/SaveClip.App_876613925_18440534773199925_679660936040090893_n.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "mcdonald's-pokemon-happy-meal-merchandise"
-   },
-   {
-    "url": "https://eatbook.sg/wp-content/uploads/2026/12/McDonalds-x-Pokemon-Happy-Meal-4.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "McDonalds-x-Pokemon-Happy-Meal-charms"
-   },
-   {
-    "url": "https://eatbook.sg/wp-content/uploads/2026/12/McDonalds-x-Pokemon-Happy-Meal-2.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "McDonalds-x-Pokemon-Happy-Meal-charms"
-   },
-   {
-    "url": "https://eatbook.sg/wp-content/uploads/2026/12/McDonalds-x-Pokemon-Happy-Meal-5.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "McDonalds-x-Pokemon-Happy-Meal-trading-cards"
-   },
-   {
-    "url": "https://eatbook.sg/wp-content/uploads/2016/11/eatbook30.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mobile Logo"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T09:25:48.311Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://eatbook.sg/mcdonalds-pokemon-happy-meal/",
-  "siteUrl": "https://eatbook.sg",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mcdonald%20happy%20meal%20launches%20mini%20charms%20more"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mcdonald%20happy%20meal%20launches%20mini%20charms%20more"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mcdonald%20happy%20meal%20launches%20mini%20charms%20more"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mcdonald%20happy%20meal%20launches%20mini%20charms%20more",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T09:25:48.311Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.dBve30gUinN2L6xH4BX1ow&pid=News&w=480&h=360&c=14"
  }
 ]

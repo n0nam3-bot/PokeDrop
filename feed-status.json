@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
+      "pagesChecked": 2,
       "itemsWithImages": 105,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 69,
-      "productSearchLinksAvailable": 69,
-      "productPagesMissing": 51,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
       "productDetailPagesChecked": 7,
       "imageErrors": 0,
       "search": {
-        "requests": 12,
-        "successfulQueries": 12,
-        "resultLinks": 112,
+        "requests": 6,
+        "successfulQueries": 6,
+        "resultLinks": 51,
         "errors": 0,
-        "bingRequests": 12,
+        "bingRequests": 6,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 118,
+    "searchResults": 170,
+    "uniqueLeads": 115,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -82,12 +82,12 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 4
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -112,7 +112,7 @@
       {
         "name": "Target giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Walmart giveaways",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 11,
     "qualifiedLeads": 11,
-    "rejectedLeads": 107,
+    "rejectedLeads": 104,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 14,
@@ -165,21 +165,21 @@
       "startDatesFound": 1,
       "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 107,
+      "rejectedFalsePositives": 104,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 12,
-        "successfulQueries": 12,
-        "resultLinks": 112,
+        "requests": 6,
+        "successfulQueries": 6,
+        "resultLinks": 51,
         "errors": 0,
-        "bingRequests": 12,
+        "bingRequests": 6,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-22T20:29:41.374Z",
+    "checkedAt": "2026-12-23T00:40:44.264Z",
     "sources": [
       "TCG Drop Radar"
     ],
