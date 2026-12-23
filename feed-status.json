@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 56,
+    "searchResults": 57,
     "sources": [
       {
         "name": "Restock",
@@ -24,7 +24,7 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Promo",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
-      "itemsWithImages": 105,
+      "pagesChecked": 5,
+      "itemsWithImages": 107,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 53,
-      "productDetailPagesChecked": 7,
+      "retailerSearchFallbacks": 71,
+      "productSearchLinksAvailable": 71,
+      "productPagesMissing": 49,
+      "productDetailPagesChecked": 6,
       "imageErrors": 0,
       "search": {
-        "requests": 11,
-        "successfulQueries": 11,
-        "resultLinks": 90,
+        "requests": 20,
+        "successfulQueries": 20,
+        "resultLinks": 192,
         "errors": 0,
-        "bingRequests": 11,
+        "bingRequests": 20,
         "duckDuckGoRequests": 0
       }
     }
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 10,
-    "qualifiedLeads": 10,
-    "rejectedLeads": 106,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 108,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 13,
       "prizeDetailsFound": 1,
       "startDatesFound": 1,
       "endDatesFound": 1,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 106,
+      "prizeImagesFound": 3,
+      "rejectedFalsePositives": 108,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 11,
-        "successfulQueries": 11,
-        "resultLinks": 90,
+        "requests": 20,
+        "successfulQueries": 20,
+        "resultLinks": 192,
         "errors": 0,
-        "bingRequests": 11,
+        "bingRequests": 20,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-23T06:51:24.601Z",
+    "checkedAt": "2026-12-23T14:37:29.920Z",
     "sources": [
       "TCG Drop Radar"
     ],
