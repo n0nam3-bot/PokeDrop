@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 6,
-      "itemsWithImages": 108,
+      "pagesChecked": 8,
+      "itemsWithImages": 109,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 73,
-      "productSearchLinksAvailable": 73,
-      "productPagesMissing": 47,
+      "retailerSearchFallbacks": 71,
+      "productSearchLinksAvailable": 71,
+      "productPagesMissing": 49,
       "productDetailPagesChecked": 10,
       "imageErrors": 0,
       "search": {
-        "requests": 18,
-        "successfulQueries": 18,
-        "resultLinks": 172,
+        "requests": 33,
+        "successfulQueries": 33,
+        "resultLinks": 297,
         "errors": 0,
-        "bingRequests": 18,
+        "bingRequests": 33,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,19 +55,19 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 211,
-    "uniqueLeads": 159,
+    "searchResults": 171,
+    "uniqueLeads": 123,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 13,
+    "entryLookupsThisRun": 14,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
       {
         "name": "TCG giveaways",
         "ok": true,
-        "results": 49
+        "results": 12
       },
       {
         "name": "TCG raffles",
@@ -122,17 +122,17 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Pokémon Center lotteries",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 8,
-    "qualifiedLeads": 8,
-    "rejectedLeads": 151,
+    "entrySearchFallbacks": 9,
+    "qualifiedLeads": 9,
+    "rejectedLeads": 114,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 13,
-      "prizeDetailsFound": 0,
-      "startDatesFound": 0,
+      "publisherPagesChecked": 14,
+      "prizeDetailsFound": 1,
+      "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 2,
-      "rejectedFalsePositives": 151,
+      "prizeImagesFound": 4,
+      "rejectedFalsePositives": 114,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 26,
-        "successfulQueries": 26,
-        "resultLinks": 252,
+        "requests": 33,
+        "successfulQueries": 33,
+        "resultLinks": 297,
         "errors": 0,
-        "bingRequests": 26,
+        "bingRequests": 33,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-24T14:45:49.715Z",
+    "checkedAt": "2026-12-24T20:26:49.031Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 6,
     "withImage": 5,
-    "newsImagesAdded": 0
+    "newsImagesAdded": 1
   }
 }
