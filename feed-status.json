@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 58,
+    "searchResults": 57,
     "sources": [
       {
         "name": "Restock",
@@ -24,7 +24,7 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Promo",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 10,
-      "itemsWithImages": 105,
+      "pagesChecked": 3,
+      "itemsWithImages": 106,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 71,
-      "productSearchLinksAvailable": 71,
-      "productPagesMissing": 49,
+      "retailerSearchFallbacks": 73,
+      "productSearchLinksAvailable": 73,
+      "productPagesMissing": 47,
       "productDetailPagesChecked": 9,
       "imageErrors": 0,
       "search": {
-        "requests": 41,
-        "successfulQueries": 41,
-        "resultLinks": 373,
+        "requests": 7,
+        "successfulQueries": 7,
+        "resultLinks": 66,
         "errors": 0,
-        "bingRequests": 41,
+        "bingRequests": 7,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 170,
-    "uniqueLeads": 117,
+    "searchResults": 176,
+    "uniqueLeads": 120,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -82,12 +82,12 @@
       {
         "name": "Pokémon card raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 4
+        "results": 5
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -107,12 +107,12 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 10
+        "results": 12
       },
       {
         "name": "Target giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Walmart giveaways",
@@ -127,7 +127,7 @@
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Costco giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 7,
-    "qualifiedLeads": 7,
-    "rejectedLeads": 110,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 112,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
-      "prizeDetailsFound": 0,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 1,
       "startDatesFound": 0,
       "endDatesFound": 0,
-      "prizeImagesFound": 3,
-      "rejectedFalsePositives": 110,
+      "prizeImagesFound": 4,
+      "rejectedFalsePositives": 112,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 41,
-        "successfulQueries": 41,
-        "resultLinks": 373,
+        "requests": 7,
+        "successfulQueries": 7,
+        "resultLinks": 66,
         "errors": 0,
-        "bingRequests": 41,
+        "bingRequests": 7,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-23T20:25:16.920Z",
+    "checkedAt": "2026-12-24T00:37:50.557Z",
     "sources": [
       "TCG Drop Radar"
     ],

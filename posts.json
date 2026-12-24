@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-23T12:11:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon Cards Found in Closet While Clearing Estate Fetch $112,000",
+  "summary": "Two sealed Pokémon card boxes found in a closet while clearing a deceased homeowner's belongings in Japan sold for about $112,000 at a U.S. auction.",
+  "source": "en.sedaily",
+  "publisherUrl": "https://en.sedaily.com",
+  "sourceUrl": "https://en.sedaily.com/world/2026/12/23/pokemon-cards-found-in-closet-while-clearing-estate-fetch",
+  "imageUrls": [
+   {
+    "url": "https://wimg.sedaily.com/news/cms/2026/12/23/news-p.v1.20261223.925ff4daf26549a5beec572f0da01362_P1.jpg",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokemon Cards Found in Closet While Clearing Estate Fetch $112,000"
+   }
+  ],
+  "imageLookupAt": "2026-12-24T00:37:45.303Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://en.sedaily.com/world/2026/12/23/pokemon-cards-found-in-closet-while-clearing-estate-fetch",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.yUmZrLlUb3yiRexYit-xcA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://en.sedaily.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20found%20closet%20while%20clearing%20estate%20fetch%20sealed"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20found%20closet%20while%20clearing%20estate%20fetch%20sealed"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20found%20closet%20while%20clearing%20estate%20fetch%20sealed"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20found%20closet%20while%20clearing%20estate%20fetch%20sealed",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-24T00:37:45.303Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-23T10:24:00.000Z",
   "cat": "Release",
   "title": "CardTrack resale report reveals Pokémon Cards are reselling for up to 140 PERCENT above RRP",
@@ -13,13 +63,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.usatoday.com/press-release/story/63277/cardtrack-resale-report-reveals-pokemon-cards-are-reselling-for-up-to-140-above-rrp/",
   "thumbUrl": "",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -38,9 +81,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:05.998Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T08:18:00.000Z",
@@ -91,6 +132,74 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-12-23T07:25:00.000Z",
+  "cat": "Release",
+  "title": "Walk In a Winter Wonderland with the 5 Most Valuable Glaceon Pokémon Cards Ever",
+  "summary": "From Evolving Skies to Majestic Dawn, the 5 most valuable Glaceon Pokémon cards could put a serious dent in your shopping budget.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/walk-in-a-winter-wonderland-with-the-5-most-valuable-glaceon-pokemon-cards-ever/",
+  "imageUrls": [
+   {
+    "url": "https://sb.scorecardresearch.com/p?c1=2&c2=8568956&cj=1",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "var _comscore = _comscore || []; _comscore.push({ c1: '2', c2: \"8568956\", options: { enableFirstPartyCookie: true, bypassUserConsentRequirem"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Shocked-Pikachu-Pokemon.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "One of the Rarest Holy Grail Pokémon Cards Just Shattered Its Own Auction Record"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/05/Han-Solo-talking-to-Luke-on-Endor-in-Return-of-the-Jedi.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "An Incredible One-Of-A-Kind Return of the Jedi Painting Failed at Auction but You Could Buy It For Half Its Estimated Price"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Most-Valuable-Stantler-Cards-Header.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "7 Valuable Stantler Pokémon Cards Worth Hitching to Santa’s Sleigh"
+   }
+  ],
+  "imageLookupAt": "2026-12-24T00:37:45.304Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/walk-in-a-winter-wonderland-with-the-5-most-valuable-glaceon-pokemon-cards-ever/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.8axXtpX2TnOFhgOjAjicUA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20walk%20winter%20wonderland%20most%20valuable%20glaceon%20ever"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20walk%20winter%20wonderland%20most%20valuable%20glaceon%20ever"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20walk%20winter%20wonderland%20most%20valuable%20glaceon%20ever"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20walk%20winter%20wonderland%20most%20valuable%20glaceon%20ever",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-24T00:37:45.304Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-23T06:46:00.000Z",
   "cat": "Promo",
   "title": "HeroRips Promo Code: Free Pokémon Pack, Sell-Back Rules and State List",
@@ -124,29 +233,18 @@
   "url": "https://sportshandle.com/herorips-promo-code-free-pokemon-pack-sell-back-rules-and-state-list/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.-rkY7ROx-H0r4nV_H92ovQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://sportshandle.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-23T20:25:06.000Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T06:38:00.000Z",
   "cat": "Release",
   "title": "Pokémon cards selling for more than double retail price ahead of Christmas",
   "summary": "New research reveals Pokémon card sets are fetching huge premiums on resale sites, with some Christmas gifts selling for more than twice their recommended price.",
-  "source": "Edinburgh News",
-  "publisherUrl": "https://www.edinburghnews.scotsman.com",
-  "sourceUrl": "https://www.edinburghnews.scotsman.com/must-read/pokemon-cards-selling-for-more-than-double-retail-price-ahead-of-christmas-9524983",
+  "source": "Luton Today",
+  "publisherUrl": "https://www.lutontoday.co.uk",
+  "sourceUrl": "https://www.lutontoday.co.uk/must-read/pokemon-cards-selling-for-more-than-double-retail-price-ahead-of-christmas-9524983",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.NKhuqbquEU_yRQjy5Bo9wQ&pid=News&w=480&h=360&c=14",
@@ -158,15 +256,8 @@
   "imageLookupAt": "2026-12-23T20:25:06.000Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.edinburghnews.scotsman.com/must-read/pokemon-cards-selling-for-more-than-double-retail-price-ahead-of-christmas-9524983",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.NKhuqbquEU_yRQjy5Bo9wQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
+  "url": "https://www.lutontoday.co.uk/must-read/pokemon-cards-selling-for-more-than-double-retail-price-ahead-of-christmas-9524983",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.2SuqKvtVuEIFmQTFR2vEwQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -186,8 +277,7 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:06.000Z",
   "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": ""
+  "productPageChecks": 1
  },
  {
   "date": "2026-12-23T06:00:00.000Z",
@@ -340,13 +430,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.al.com/card-rips/2026/12/best-pokemon-cards-2026-30th-celebration-hits-and-mega-sir-chase-cards.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.236albrwe4JflRWqx08z3w&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -365,13 +448,11 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:06.001Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T04:10:00.000Z",
-  "cat": "Release",
+  "cat": "Promo",
   "title": "You Still Have Time to Get These Pokémon Gifts (Including the TCG) Delivered by Christmas",
   "summary": "If you still don't have a gift for the Pokémon person in your life, relax. As of this morning, Amazon still shows Christmas Eve delivery for a few Pikachu-adjancent products... and that even includes ...",
   "source": "VICE",
@@ -391,12 +472,6 @@
   "url": "https://www.vice.com/en/via/last-minute-pokemon-gifts-arrive-by-christmas/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.gCzbB5KK4f-gOE1169etIQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.vice.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -416,7 +491,86 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:06.585Z",
   "productLookupVersion": 7,
-  "productPageChecks": 2,
+  "productPageChecks": 2
+ },
+ {
+  "date": "2026-12-23T00:47:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon TCG Dragons Exalted Sealed Boxes Are Now Selling for $20,000",
+  "summary": "Sales of a classic Pokémon TCG set are climbing to over $20,000 for a sealed box in the latest price spike for the popular card game.",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/pokemon-tcg-dragons-exalted-sealed-boxes-selling-20000/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-tcg-dragons-exalted-price-spike.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-tcg-dragons-exalted-price-spike"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/armarouge-and-ceruledge-1.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Armarouge and Ceruledge from Pokemon"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-tcg-dragons-exalted-shiny-rayquaza.jpg?q=49&fit=contain&w=358&h=254&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-tcg-dragons-exalted-shiny-rayquaza"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-tcg-dragons-exalted-giratina-ex.jpg?q=49&fit=contain&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-tcg-dragons-exalted-giratina-ex"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-tcg-dragons-exalted-mew-ex.jpg?q=49&fit=contain&w=252&h=183&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "pokemon-tcg-dragons-exalted-mew-ex"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2025/08/best-pokemon-rom-hacks-that-have-all-pokemon.jpg?q=49&fit=crop&w=100&h=67&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "best-pokemon-rom-hacks-that-have-all-pokemon"
+   }
+  ],
+  "imageLookupAt": "2026-12-24T00:37:45.305Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/pokemon-tcg-dragons-exalted-sealed-boxes-selling-20000/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vMz5cIWIazrgheW72exLRg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dragons%20exalted%20sealed%20boxes%20selling%20classic%20climbing"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dragons%20exalted%20sealed%20boxes%20selling%20classic%20climbing"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20dragons%20exalted%20sealed%20boxes%20selling%20classic%20climbing"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20dragons%20exalted%20sealed%20boxes%20selling%20classic%20climbing",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-24T00:37:45.305Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
   "productVerifiedAt": ""
  },
  {
@@ -482,11 +636,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.polygon.com/pokemon-winds-waves-february-2027-nintendo-switch-2/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.7YeAT0zW39qIP7zjTD8q8Q&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.polygon.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-23T06:51:19.220Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7YeAT0zW39qIP7zjTD8q8Q&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T18:11:00.000Z",
@@ -551,7 +705,7 @@
   "summary": "Maybe you procrastinated and waited until the last minute to get gifts for your family or friends in the hobby, let this be your guide.",
   "source": "Sports Illustrated on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
@@ -563,7 +717,7 @@
   "imageLookupAt": "2026-12-23T06:51:19.220Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "url": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -606,13 +760,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.ign.com/videos/10000-or-10-the-untold-mystery-of-grading-pokemon-cards",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.EY3lldWpIGjtyqthdSVVGA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -631,9 +778,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:06.699Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-22T13:00:00.000Z",
@@ -878,7 +1023,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://next.io/news/features/digital-card-rips-us-gambling-2026-recap/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AoZtcG-WWgWkCYvw2PWPTA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://next.io",
   "productUrl": "",
   "productRetailer": "",
@@ -893,7 +1037,8 @@
   "productLookupAt": "2026-12-23T20:25:07.013Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AoZtcG-WWgWkCYvw2PWPTA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T05:04:00.000Z",
@@ -1181,7 +1326,7 @@
  },
  {
   "date": "2026-12-22T00:00:18.000Z",
-  "cat": "Deals",
+  "cat": "Restock",
   "title": "Pokémon TCG confirms new Mega Evolution collection for March 2027",
   "summary": "The Pokémon Trading Card Game has confirmed a new collection for Mega Evolution will arrive in March 2027, unveiling the products already.",
   "source": "Screen Rant on MSN",
@@ -1199,6 +1344,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-tcg-confirms-new-mega-evolution-collection-for-march-2027/ar-AA2k8Xq0",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xVDkMFzBfL9HsbOt8OK8rg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productSearchLinks": [
    {
@@ -1218,8 +1364,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T14:28:15.490Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xVDkMFzBfL9HsbOt8OK8rg&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-21T22:26:00.000Z",
@@ -1234,7 +1379,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://ktla.com/video/ktla-5-morning-news-top-stories-at-6-a-m-dec-21-2026/12482394/",
-  "thumbUrl": "",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -1249,7 +1393,8 @@
   "productLookupAt": "2026-12-23T20:25:07.065Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-21T16:03:00.000Z",
@@ -1271,7 +1416,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.rotowire.com/news/betr-rips-promo-code-rotorips-rip-20-get-20-december-21-152843",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.rotowire.com",
   "productUrl": "",
   "productRetailer": "",
@@ -1286,11 +1430,12 @@
   "productLookupAt": "2026-12-23T20:25:07.507Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T15:09:29.000Z",
-  "cat": "Promo",
+  "cat": "Rare Drop",
   "title": "Pokémon: 8 legendary trios, from Johto beasts to forces of nature, ranked",
   "summary": "See how eight Pokémon Legendary Trios rank, from Gen 1 to Gen 9 games, excluding the box legendaries.",
   "source": "Game Rant on MSN",
@@ -1533,7 +1678,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/news/other/pok%C3%A9mon-graded-card-mystery-box-opens-with-a-promo-card/vi-AA2k3qYi",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1552,7 +1696,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:40.673Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rq1PGPxSzJKHEWPKEYur_g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T03:02:00.000Z",
@@ -1782,6 +1927,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/art-academy-cards-dominate-another-5-million-week-in-pok%C3%A9mon-sales/ar-AA2k0chg",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7zzu5xJxX3zoU6YzmZenag&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.si.com",
   "productSearchLinks": [
    {
@@ -1801,8 +1947,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T07:38:41.175Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.7zzu5xJxX3zoU6YzmZenag&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T15:47:00.000Z",
@@ -1854,6 +1999,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://bleedingcool.com/games/pokemon-tcg-prize-pack-series-ten-arrives-on-new-years-day/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Spsq6FbzchS-wMGCV7xN9g&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://bleedingcool.com",
   "productSearchLinks": [
    {
@@ -1873,8 +2019,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T07:38:41.177Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Spsq6FbzchS-wMGCV7xN9g&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T14:00:00.000Z",
@@ -1995,6 +2140,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/collectibles/news/one-of-the-rarest-holy-grail-pokemon-cards-just-shattered-its-own-auction-record/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vkDOjUP5teSKr02cSkddOg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productSearchLinks": [
    {
@@ -2014,8 +2160,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T01:26:00.194Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.vkDOjUP5teSKr02cSkddOg&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T10:15:11.000Z",
@@ -2425,7 +2570,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://pokemongohub.net/post/tcg-pocket/tcg-pocket-legend-of-the-silver-ocean-trainer-card-analysis/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.sA4PWF7cc3sPRuBM9-LYyA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -2453,7 +2597,8 @@
   "productLookupAt": "2026-12-23T20:25:08.281Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.sA4PWF7cc3sPRuBM9-LYyA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-19T08:41:00.000Z",
@@ -3577,6 +3722,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/crate/crate-deals/news/pokemon-tcg-30th-celebration-elite-trainer-box-deal-walmart/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
   "productSearchLinks": [
    {
@@ -3596,8 +3742,7 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T16:25:58.944Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-18T02:56:57.000Z",
@@ -4086,6 +4231,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://opencritic.com/news/41697/pokemon-china-is-getting-one-of-the-best-exclusive-gen-2-tcg-cards-ever-made",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.0VpfhKx-O0D6j5VAXjqTVw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://opencritic.com",
   "productSearchLinks": [
    {
@@ -4105,8 +4251,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-18T16:26:00.654Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.0VpfhKx-O0D6j5VAXjqTVw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -4121,10 +4266,35 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66158080/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-vGh9jB8gqgRS1Tv8VDlfw&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-17T15:57:20.558Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-vGh9jB8gqgRS1Tv8VDlfw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-17T16:00:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Winds and Waves: release date, starters and what we know",
+  "summary": "Pokémon Winds and Pokémon Waves, the first 10th-generation Pokémon games, release exclusively on Nintendo Switch 2 in a simultaneous worldwide launch in ...",
+  "source": "applescoop.org",
+  "publisherUrl": "https://applescoop.org",
+  "sourceUrl": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Winds and Waves: release date, starters and what we know"
+   }
+  ],
+  "imageLookupAt": "2026-12-18T10:16:57.123Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-18T10:16:57.123Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -4177,31 +4347,6 @@
   "productLookupAt": "2026-12-19T11:25:54.446Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.hVHLbOY-YN-O_Kewzt7eNA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-17T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Winds and Waves: release date, starters and what we know",
-  "summary": "Pokémon Winds and Pokémon Waves, the first 10th-generation Pokémon games, release exclusively on Nintendo Switch 2 in a simultaneous worldwide launch in ...",
-  "source": "applescoop.org",
-  "publisherUrl": "https://applescoop.org",
-  "sourceUrl": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Winds and Waves: release date, starters and what we know"
-   }
-  ],
-  "imageLookupAt": "2026-12-18T10:16:57.123Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://applescoop.org/story/pokemon-winds-and-waves-release-date-starters-switch-2",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-18T10:16:57.123Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hMcZB2e8PeQyiJlS6cYR9w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-17T16:00:00.000Z",
@@ -5318,122 +5463,5 @@
   "productLookupAt": "2026-12-17T23:45:11.985Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.DvJhJoU-sd_tUPD1HGV3pA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-17T04:42:23.000Z",
-  "cat": "Restock",
-  "title": "The Pokémon TCG 30th Celebration Poster Collection is under market price on Amazon - get 40 PERCENT off",
-  "summary": "The Pokémon TCG 30th Celebration Poster Collection is under market price on Amazon - get 40 PERCENT off Mashable",
-  "source": "Mashable",
-  "publisherUrl": "https://mashable.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGQtWW1FaHBzLVdmcHdiZFhqZGlKUE9HYkRTcUpSYjBkTUV5YU5PUzVpUndnUXNHRVAtdzFIZFZkN1pSUjdNOUdicV96VjBJOGlCZ293X2J0YkJKOGFuWGw4SmduUkJGSElsa0lqN09jWmNHbDVUVFF1LWJ4NXpXbFlBS3Nfc3FoT1Ew?oc=5",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704145_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]"
-   }
-  ],
-  "imageLookupAt": "2026-12-17T15:57:22.145Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObGQtWW1FaHBzLVdmcHdiZFhqZGlKUE9HYkRTcUpSYjBkTUV5YU5PUzVpUndnUXNHRVAtdzFIZFZkN1pSUjdNOUdicV96VjBJOGlCZ293X2J0YkJKOGFuWGw4SmduUkJGSElsa0lqN09jWmNHbDVUVFF1LWJ4NXpXbFlBS3Nfc3FoT1Ew?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20market%20percent%20mashable"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20poster%20under%20market%20percent%20mashable"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%2030th%20celebration%20poster%20under%20market%20percent%20mashable"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20poster%20under%20market%20percent%20mashable",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-17T15:57:22.145Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-17T04:27:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Things to do in Stockton - Dec. 17-20: Holiday lights, a toy giveaway and Pokémon",
-  "summary": "The Bob Hope Theatre will host its first Downtown Season of Giving, a free holiday event aimed at supporting Stockton families. Organizers plan to distribute hundreds of toys and 600 pairs of Bearpaw ...",
-  "source": "Stocktonia",
-  "publisherUrl": "https://stocktonia.org",
-  "sourceUrl": "https://stocktonia.org/news/events/2026/12/17/things-to-do-stockton-dec-17-20/",
-  "imageUrls": [
-   {
-    "url": "https://i0.wp.com/stocktonia.org/wp-content/uploads/2022/12/STOCKTONCHRISTMASTREES-06-scaled.jpg?w=2560&ssl=1",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Christmas trees are lined up at a lot for sale"
-   },
-   {
-    "url": "https://i0.wp.com/stocktonia.org/wp-content/uploads/2026/12/San-Diego-Christmas-Lights-17.jpg?w=780&ssl=1",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "A house at night decorated with Christmas lights, a nativity display, a toy train, and a lit tree."
-   },
-   {
-    "url": "https://i0.wp.com/stocktonia.org/wp-content/uploads/2026/10/A68A4487-scaled.jpg?w=780&ssl=1",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Stockton Thunder players line up on the ice in black and yellow jerseys, holding their hockey sticks in front of them during pregame introductions as fans watch from the stands."
-   },
-   {
-    "url": "https://i0.wp.com/stocktonia.org/wp-content/uploads/2026/12/Toys-for-Joy-3-scaled-1.jpg?w=780&ssl=1",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "A child reaches toward boxed items as an adult’s hand reaches across the counter."
-   },
-   {
-    "url": "https://i0.wp.com/stocktonia.org/wp-content/uploads/2025/12/A68A2120-scaled-e1797451947822.jpg?w=780&ssl=1",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Decorated school bus covered in Christmas lights moves in the Lodi Parade of Lights."
-   }
-  ],
-  "imageLookupAt": "2026-12-17T20:21:32.369Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://stocktonia.org/news/events/2026/12/17/things-to-do-stockton-dec-17-20/",
-  "siteUrl": "https://stocktonia.org",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-17T20:21:32.369Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Dlue5Qqhi1zyWUKXPYg1Xg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-17T04:20:00.000Z",
-  "cat": "Promo",
-  "title": "Saudi Arabia builds a gaming empire around EA, Pokémon Go and Scopely",
-  "summary": "Saudi Arabia is bringing some of the world's biggest video game franchises under one corporate umbrella, creating a global entertainment platform that will combine Electronic Arts (EA), Scopely and ...",
-  "source": "Arabian Business",
-  "publisherUrl": "https://www.arabianbusiness.com",
-  "sourceUrl": "https://www.arabianbusiness.com/business-of-sport/saudi-arabia-builds-a-gaming-empire-around-ea-pokemon-go-and-scopely",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-17T20:21:32.379Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.arabianbusiness.com/business-of-sport/saudi-arabia-builds-a-gaming-empire-around-ea-pokemon-go-and-scopely",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-17T20:21:32.379Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
  }
 ]
