@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 58,
+    "searchResults": 59,
     "sources": [
       {
         "name": "Restock",
@@ -14,7 +14,7 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Rare Drop",
@@ -34,40 +34,40 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 5,
+      "pagesChecked": 6,
       "itemsWithImages": 108,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 74,
-      "productSearchLinksAvailable": 74,
-      "productPagesMissing": 46,
-      "productDetailPagesChecked": 9,
+      "retailerSearchFallbacks": 73,
+      "productSearchLinksAvailable": 73,
+      "productPagesMissing": 47,
+      "productDetailPagesChecked": 10,
       "imageErrors": 0,
       "search": {
-        "requests": 21,
-        "successfulQueries": 19,
-        "resultLinks": 186,
+        "requests": 18,
+        "successfulQueries": 18,
+        "resultLinks": 172,
         "errors": 0,
-        "bingRequests": 20,
-        "duckDuckGoRequests": 1
+        "bingRequests": 18,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 117,
+    "searchResults": 211,
+    "uniqueLeads": 159,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
       {
         "name": "TCG giveaways",
         "ok": true,
-        "results": 12
+        "results": 49
       },
       {
         "name": "TCG raffles",
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 4
+        "results": 5
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 9,
-    "qualifiedLeads": 9,
-    "rejectedLeads": 108,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 151,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
+      "publisherPagesChecked": 13,
       "prizeDetailsFound": 0,
       "startDatesFound": 0,
       "endDatesFound": 0,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 108,
+      "prizeImagesFound": 2,
+      "rejectedFalsePositives": 151,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 25,
-        "successfulQueries": 23,
-        "resultLinks": 226,
+        "requests": 26,
+        "successfulQueries": 26,
+        "resultLinks": 252,
         "errors": 0,
-        "bingRequests": 24,
-        "duckDuckGoRequests": 1
+        "bingRequests": 26,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-24T06:59:51.795Z",
+    "checkedAt": "2026-12-24T14:45:49.715Z",
     "sources": [
       "TCG Drop Radar"
     ],
