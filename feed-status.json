@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 58,
+    "searchResults": 59,
     "sources": [
       {
         "name": "Restock",
@@ -19,7 +19,7 @@
       {
         "name": "Rare Drop",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Release",
@@ -34,33 +34,33 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 6,
-      "itemsWithImages": 111,
+      "pagesChecked": 8,
+      "itemsWithImages": 112,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 70,
-      "productSearchLinksAvailable": 70,
-      "productPagesMissing": 50,
-      "productDetailPagesChecked": 10,
+      "retailerSearchFallbacks": 71,
+      "productSearchLinksAvailable": 71,
+      "productPagesMissing": 49,
+      "productDetailPagesChecked": 9,
       "imageErrors": 0,
       "search": {
-        "requests": 30,
-        "successfulQueries": 20,
-        "resultLinks": 191,
+        "requests": 28,
+        "successfulQueries": 28,
+        "resultLinks": 264,
         "errors": 0,
-        "bingRequests": 25,
-        "duckDuckGoRequests": 5
+        "bingRequests": 28,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 172,
-    "uniqueLeads": 120,
+    "searchResults": 173,
+    "uniqueLeads": 123,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -132,7 +132,7 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Pokémon Center lotteries",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 7,
-    "qualifiedLeads": 7,
+    "entrySearchFallbacks": 10,
+    "qualifiedLeads": 10,
     "rejectedLeads": 113,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
-      "prizeDetailsFound": 0,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 1,
       "startDatesFound": 0,
       "endDatesFound": 0,
-      "prizeImagesFound": 3,
+      "prizeImagesFound": 6,
       "rejectedFalsePositives": 113,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 30,
-        "successfulQueries": 20,
-        "resultLinks": 191,
+        "requests": 28,
+        "successfulQueries": 28,
+        "resultLinks": 264,
         "errors": 0,
-        "bingRequests": 25,
-        "duckDuckGoRequests": 5
+        "bingRequests": 28,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-25T00:33:29.731Z",
+    "checkedAt": "2026-12-25T07:21:07.314Z",
     "sources": [
       "TCG Drop Radar"
     ],
