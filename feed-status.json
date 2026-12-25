@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 8,
-      "itemsWithImages": 112,
+      "pagesChecked": 10,
+      "itemsWithImages": 113,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 70,
-      "productSearchLinksAvailable": 70,
-      "productPagesMissing": 50,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
       "productDetailPagesChecked": 9,
       "imageErrors": 0,
       "search": {
-        "requests": 31,
-        "successfulQueries": 31,
-        "resultLinks": 299,
+        "requests": 35,
+        "successfulQueries": 35,
+        "resultLinks": 313,
         "errors": 0,
-        "bingRequests": 31,
+        "bingRequests": 35,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 170,
-    "uniqueLeads": 121,
+    "searchResults": 171,
+    "uniqueLeads": 118,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 12,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "GameStop giveaways",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 112,
+    "rejectedLeads": 109,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
-      "prizeDetailsFound": 1,
-      "startDatesFound": 1,
+      "publisherPagesChecked": 12,
+      "prizeDetailsFound": 0,
+      "startDatesFound": 0,
       "endDatesFound": 0,
-      "prizeImagesFound": 4,
-      "rejectedFalsePositives": 112,
+      "prizeImagesFound": 5,
+      "rejectedFalsePositives": 109,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 31,
-        "successfulQueries": 31,
-        "resultLinks": 299,
+        "requests": 39,
+        "successfulQueries": 39,
+        "resultLinks": 353,
         "errors": 0,
-        "bingRequests": 31,
+        "bingRequests": 39,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-25T14:59:20.483Z",
+    "checkedAt": "2026-12-25T20:28:48.166Z",
     "sources": [
       "TCG Drop Radar"
     ],

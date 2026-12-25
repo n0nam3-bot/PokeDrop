@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-25T06:00:00.000Z",
+  "cat": "Release",
+  "title": "The Wrapp - Cosy cats, Pokémon and militant hamburgers",
+  "summary": "The Pocket Gamer team gather once again to discuss what they'll be playing over the weekend beginning 26th December 2026.",
+  "source": "Pocket Gamer",
+  "publisherUrl": "https://www.pocketgamer.com",
+  "sourceUrl": "https://www.pocketgamer.com/the-wrapp/114/",
+  "imageUrls": [
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1798119382/wrapp-114_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Cosy cats, Pokémon and militant hamburgers"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1797609599/the-wrapp-113_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Detective inspector Silver investigates cellular evolution in roguelikes"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1797002646/wrapp-112_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Truckin', Dispatchin', and Manifestin'"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1796395069/wrapp-111_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Ickle planets, pugilism and pocketing Pikachu"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1795789097/the-wrapp-110_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Vampiric therapists, crabs, and cardboard Digimon"
+   },
+   {
+    "url": "https://media.pocketgamer.com/artwork/na-36724-1795181206/the-wrapp-109_jpg_820.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Wrapp - Cross spirits, patrolling borders, and the colour brown"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T20:28:38.830Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.pocketgamer.com/the-wrapp/114/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ozPgGZEMgXzf6V3mBLsZpQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.pocketgamer.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T20:28:38.830Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-25T05:47:00.000Z",
   "cat": "Rare Drop",
   "title": "Pokémon Card Thefts Hit Collectors and Shops in Three States",
@@ -20,21 +87,9 @@
   "imageLookupVersion": 7,
   "url": "https://hoodline.com/2026/12/pokemon-card-thefts-hit-collectors-and-shops-in-three-states/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.835-6s9_4Fc5NPbotKf6QA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T14:59:13.777Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-25T05:00:00.000Z",
@@ -56,11 +111,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909577",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.d70hXh_QeARAZyWv78xfGA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.sbs.co.kr",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T07:21:01.309Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.d70hXh_QeARAZyWv78xfGA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T04:00:00.000Z",
@@ -114,230 +169,12 @@
   "url": "https://www.thesun.co.uk/money/41320964/nostalgic-christmas-toys-worth-fortune-lego-pokemon-bratz/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.3knTB-vx2DjJIlV-tgV2fg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.thesun.co.uk",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T14:59:13.779Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-25T02:06:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Two in Their 20s Get Suspended Sentences for Stealing 840 Pokémon Cards Worth KRW 40 Million",
-  "summary": "Two part-time workers in their 20s received suspended prison sentences for stealing Pokémon cards worth KRW 40 million that were to be transported to ...",
-  "source": "KMIB",
-  "publisherUrl": "https://www.kmib.co.kr",
-  "sourceUrl": "https://www.kmib.co.kr/en/article/20261225500062",
-  "imageUrls": [
-   {
-    "url": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/22/.cache/512/20261222502070.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "\"AI Used to Monitor Workers\": Call Center Staff File First Case With Labor Commission"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T07:21:01.294Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.kmib.co.kr/en/article/20261225500062",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZLmhq0QuihVD5fiiAe8krw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://www.kmib.co.kr",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T07:21:01.294Z",
   "productLookupVersion": 7
  },
  {
-  "date": "2026-12-25T01:07:31.000Z",
-  "cat": "Restock",
-  "title": "US Costco turns into a battleground as crowds scramble for limited-edition Pokémon cards this Christmas (watch)",
-  "summary": "Footage from an American retail store shows holiday crowds turning aggressive over limited-edition collectibles. See how online viewers reacted to the chaotic scene inside the aisles.",
-  "source": "Asianet Newsable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-in/news/other/us-costco-turns-into-a-battleground-as-crowds-scramble-for-limited-edition-pokemon-cards-this-christmas-watch/ar-AA2kjenG",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "US Costco turns into a battleground as crowds scramble for limited-edition Pokémon cards this Christmas (watch)"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T14:59:13.780Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-in/news/other/us-costco-turns-into-a-battleground-as-crowds-scramble-for-limited-edition-pokemon-cards-this-christmas-watch/ar-AA2kjenG",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Costco",
-    "url": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
-   }
-  ],
-  "productSearchUrl": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch",
-  "productSearchRetailer": "Costco",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T14:59:13.780Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-25T00:56:00.000Z",
-  "cat": "Deals",
-  "title": "South Korean men sentenced over theft of 840 Pokémon cards",
-  "summary": "According to The Straits Times, the Busan District Court sentenced each defendant to six months in prison, suspended for two years, and ordered them ...",
-  "source": "News.az",
-  "publisherUrl": "https://news.az",
-  "sourceUrl": "https://news.az/news/south-korean-men-sentenced-over-theft-of-840-pokmon-cards",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-25T14:59:13.780Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.az/news/south-korean-men-sentenced-over-theft-of-840-pokmon-cards",
-  "thumbUrl": "",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T14:59:13.780Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-24T23:14:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon Card Trading on Kream Jumps 217-Fold in Second Half",
-  "summary": "Pokémon trading card sales on Kream surged 217-fold in the second half of 2026, while a rare One Piece card sold for 31.95 million won.",
-  "source": "en.sedaily",
-  "publisherUrl": "https://en.sedaily.com",
-  "sourceUrl": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
-  "imageUrls": [
-   {
-    "url": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20261225.28d8b6d5ee73451f9dc60aaffc32f2ec_P1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon cards. Captured from Bunjang - Seoul Economic Daily Business News from South Korea"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T14:59:14.350Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.1ezCD2Jmu2q2GFzLbnHNpw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://en.sedaily.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T14:59:14.350Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-24T21:40:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon GO Chingling Hatch Day: Schedule, bonuses, and more",
-  "summary": "Pokémon GO Chingling Hatch Day will see the Bell Pokémon pop up more often from 2 km Eggs. There will be several bonuses to go along with it, for players who are interested in more than just hatching ...",
-  "source": "Sportskeeda",
-  "publisherUrl": "https://www.sportskeeda.com",
-  "sourceUrl": "https://www.sportskeeda.com/pokemon/pokemon-go-chingling-hatch-day-schedule-bonuses",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.RMydcGXofPYewge63p42aQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon GO Chingling Hatch Day: Schedule, bonuses, and more"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T07:21:00.533Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.sportskeeda.com/pokemon/pokemon-go-chingling-hatch-day-schedule-bonuses",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.RMydcGXofPYewge63p42aQ&pid=News&w=480&h=360&c=14",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T07:21:00.533Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-24T17:09:00.000Z",
-  "cat": "Release",
-  "title": "Two in 20s Given Suspended Sentences for Stealing 40 Million Won Worth of Pokémon Cards",
-  "summary": "Two part-time workers in their 20s who stole 40 million won worth of Pokémon cards that were scheduled to be transported to a pop-up store have received prison sentences with suspended execution.",
-  "source": "SBS News",
-  "publisherUrl": "https://news.sbs.co.kr",
-  "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008909788",
-  "imageUrls": [
-   {
-    "url": "https://img.sbs.co.kr/newimg/news/20261225/202253419_300.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "몸싸움 (사진=연합뉴스)"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T07:21:00.535Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909788",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.aD_ITnzoayzygIPO0gvuog&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://news.sbs.co.kr",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T07:21:00.535Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-24T16:33:00.000Z",
+  "date": "2026-12-25T03:14:00.000Z",
   "cat": "Deals",
   "title": "Costco Christmas Eve Chaos as Pokémon Card Brawl Goes Viral",
   "summary": "Costco Pokémon card brawl footage goes viral on Christmas Eve, sparking outrage online as earlier shopper clashes in Mexico and London draw attention.",
@@ -409,6 +246,283 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-12-25T02:06:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Two in Their 20s Get Suspended Sentences for Stealing 840 Pokémon Cards Worth KRW 40 Million",
+  "summary": "Two part-time workers in their 20s received suspended prison sentences for stealing Pokémon cards worth KRW 40 million that were to be transported to ...",
+  "source": "KMIB",
+  "publisherUrl": "https://www.kmib.co.kr",
+  "sourceUrl": "https://www.kmib.co.kr/en/article/20261225500062",
+  "imageUrls": [
+   {
+    "url": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/22/.cache/512/20261222502070.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "\"AI Used to Monitor Workers\": Call Center Staff File First Case With Labor Commission"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T07:21:01.294Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.kmib.co.kr/en/article/20261225500062",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZLmhq0QuihVD5fiiAe8krw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.kmib.co.kr",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T07:21:01.294Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-25T01:09:00.000Z",
+  "cat": "Release",
+  "title": "Shoppers push, clash over limited Pokémon cards at Costco in NYC",
+  "summary": "Viral video footage showed holiday shoppers pushing and scuffling around displays for Pokémon cards at a Costco store in New York City, reports said. The clip featured customers with red carts in ...",
+  "source": "Inshorts",
+  "publisherUrl": "https://inshorts.com",
+  "sourceUrl": "https://inshorts.com/en/news/shoppers-push--clash-over-limited-pokemon-cards-at-costco-in-nyc-1798189775029",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.DmOQ2Z8VeSe_znuZEd3q5g&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Shoppers push, clash over limited Pokémon cards at Costco in NYC"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T20:28:38.831Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://inshorts.com/en/news/shoppers-push--clash-over-limited-pokemon-cards-at-costco-in-nyc-1798189775029",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.DmOQ2Z8VeSe_znuZEd3q5g&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://inshorts.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Costco",
+    "url": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20shoppers%20push%20clash%20over%20viral%20video%20footage"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20shoppers%20push%20clash%20over%20viral%20video%20footage"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20shoppers%20push%20clash%20over%20viral%20video%20footage"
+   }
+  ],
+  "productSearchUrl": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20shoppers%20push%20clash%20over%20viral%20video%20footage",
+  "productSearchRetailer": "Costco",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-25T20:28:38.831Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-25T01:07:31.000Z",
+  "cat": "Restock",
+  "title": "US Costco turns into a battleground as crowds scramble for limited-edition Pokémon cards this Christmas (watch)",
+  "summary": "Footage from an American retail store shows holiday crowds turning aggressive over limited-edition collectibles. See how online viewers reacted to the chaotic scene inside the aisles.",
+  "source": "Asianet Newsable on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-in/news/other/us-costco-turns-into-a-battleground-as-crowds-scramble-for-limited-edition-pokemon-cards-this-christmas-watch/ar-AA2kjenG",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "US Costco turns into a battleground as crowds scramble for limited-edition Pokémon cards this Christmas (watch)"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T14:59:13.780Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-in/news/other/us-costco-turns-into-a-battleground-as-crowds-scramble-for-limited-edition-pokemon-cards-this-christmas-watch/ar-AA2kjenG",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14",
+  "productSearchLinks": [
+   {
+    "retailer": "Costco",
+    "url": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch"
+   }
+  ],
+  "productSearchUrl": "https://www.costco.com/CatalogSearch?keyword=Pokemon%20TCG%20turns%20battleground%20crowds%20scramble%20edition%20christmas%20watch",
+  "productSearchRetailer": "Costco",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-25T14:59:13.780Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-25T00:56:00.000Z",
+  "cat": "Deals",
+  "title": "South Korean men sentenced over theft of 840 Pokémon cards",
+  "summary": "According to The Straits Times, the Busan District Court sentenced each defendant to six months in prison, suspended for two years, and ordered them ...",
+  "source": "News.az",
+  "publisherUrl": "https://news.az",
+  "sourceUrl": "https://news.az/news/south-korean-men-sentenced-over-theft-of-840-pokmon-cards",
+  "imageUrls": [],
+  "imageLookupAt": "2026-12-25T14:59:13.780Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://news.az/news/south-korean-men-sentenced-over-theft-of-840-pokmon-cards",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T14:59:13.780Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": ""
+ },
+ {
+  "date": "2026-12-25T00:16:46.000Z",
+  "cat": "Release",
+  "title": "Pokémon Winds and Waves Leak Reveals New Travel Mechanic",
+  "summary": "It's a big day for leaks, with the latest for Pokémon Winds and Waves revealing how traversal will work in the new game.",
+  "source": "Game Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/rpg/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Winds and Waves Leak Reveals New Travel Mechanic"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T20:28:38.832Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/rpg/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T20:28:38.832Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-24T23:14:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon Card Trading on Kream Jumps 217-Fold in Second Half",
+  "summary": "Pokémon trading card sales on Kream surged 217-fold in the second half of 2026, while a rare One Piece card sold for 31.95 million won.",
+  "source": "en.sedaily",
+  "publisherUrl": "https://en.sedaily.com",
+  "sourceUrl": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
+  "imageUrls": [
+   {
+    "url": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20261225.28d8b6d5ee73451f9dc60aaffc32f2ec_P1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon cards. Captured from Bunjang - Seoul Economic Daily Business News from South Korea"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T14:59:14.350Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.1ezCD2Jmu2q2GFzLbnHNpw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://en.sedaily.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-25T14:59:14.350Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-24T21:40:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon GO Chingling Hatch Day: Schedule, bonuses, and more",
+  "summary": "Pokémon GO Chingling Hatch Day will see the Bell Pokémon pop up more often from 2 km Eggs. There will be several bonuses to go along with it, for players who are interested in more than just hatching ...",
+  "source": "Sportskeeda",
+  "publisherUrl": "https://www.sportskeeda.com",
+  "sourceUrl": "https://www.sportskeeda.com/pokemon/pokemon-go-chingling-hatch-day-schedule-bonuses",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.RMydcGXofPYewge63p42aQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon GO Chingling Hatch Day: Schedule, bonuses, and more"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T07:21:00.533Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.sportskeeda.com/pokemon/pokemon-go-chingling-hatch-day-schedule-bonuses",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T07:21:00.533Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RMydcGXofPYewge63p42aQ&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-24T17:09:00.000Z",
+  "cat": "Release",
+  "title": "Two in 20s Given Suspended Sentences for Stealing 40 Million Won Worth of Pokémon Cards",
+  "summary": "Two part-time workers in their 20s who stole 40 million won worth of Pokémon cards that were scheduled to be transported to a pop-up store have received prison sentences with suspended execution.",
+  "source": "SBS News",
+  "publisherUrl": "https://news.sbs.co.kr",
+  "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008909788",
+  "imageUrls": [
+   {
+    "url": "https://img.sbs.co.kr/newimg/news/20261225/202253419_300.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "몸싸움 (사진=연합뉴스)"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T07:21:00.535Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909788",
+  "siteUrl": "https://news.sbs.co.kr",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T07:21:00.535Z",
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.aD_ITnzoayzygIPO0gvuog&pid=News&w=480&h=360&c=14"
+ },
+ {
   "date": "2026-12-24T16:03:00.000Z",
   "cat": "Promo",
   "title": "Betr Rips Promo Code ROTORIPS: Rip $20, Get $20 (December 24)",
@@ -444,6 +558,43 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-24T16:00:00.000Z",
+  "cat": "Promo",
+  "title": "Pokémon Winds And Waves: 7 New Gen 10 Monsters Leaked",
+  "summary": "The announcement of Pokémon Winds and Waves as the first games of the tenth generation was a genuinely important moment, even amongst all the other excitement of the 30th anniver ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66167441/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.4d6ZrVMSR6iHCGvxjd7iRw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Winds And Waves: 7 New Gen 10 Monsters Leaked"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T20:28:38.832Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66167441/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4d6ZrVMSR6iHCGvxjd7iRw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T20:28:38.832Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-24T13:02:00.000Z",
@@ -1020,7 +1171,7 @@
  },
  {
   "date": "2026-12-23T23:55:00.000Z",
-  "cat": "Deals",
+  "cat": "Restock",
   "title": "Pokémon Pokopia Releases Update 3.0.1",
   "summary": "Just before the end of 2026, Pokémon Pokopia gets a new update, bringing the game to version 3.0.1 and fixing issues players have encountered.",
   "source": "Game Rant",
@@ -1140,7 +1291,7 @@
   "summary": "Retailers are warning people to be vigilant around Christmas as the cards become ever more popular.",
   "source": "BBC on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14",
@@ -1152,7 +1303,7 @@
   "imageLookupAt": "2026-12-24T06:59:47.189Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1298,7 +1449,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pokemon-tcg-dragons-exalted-sealed-boxes-are-now-selling-for-20000/ar-AA2kfsEW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4Uifu-f0lkkGwPdUZEQsLA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productSearchLinks": [
    {
@@ -1318,7 +1468,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-24T00:37:45.305Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4Uifu-f0lkkGwPdUZEQsLA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-23T12:11:00.000Z",
@@ -2108,7 +2259,7 @@
   "summary": "Maybe you procrastinated and waited until the last minute to get gifts for your family or friends in the hobby, let this be your guide.",
   "source": "Sports Illustrated on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
@@ -2120,7 +2271,7 @@
   "imageLookupAt": "2026-12-23T06:51:19.220Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "url": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -2599,10 +2750,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-22T20:29:33.220Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T02:20:00.000Z",
@@ -3441,10 +3592,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-meets-sailor-moon-in-new-free-magical-girl-game-launching-this-december/ar-AA2jZBFc",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ogADRciCh8XTNpHjiLULDg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T01:26:00.194Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ogADRciCh8XTNpHjiLULDg&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-20T11:40:00.000Z",
@@ -3698,11 +3849,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-sunday-pokemon-deals-2026-clone",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.pRUTizCJC--X4AUrZ5O0gA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://mashable.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-20T14:01:35.362Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.pRUTizCJC--X4AUrZ5O0gA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-20T01:09:00.000Z",
@@ -4441,25 +4592,25 @@
     "alt": "Pokémon 30th Celebration Mewtwo Figure Collection packaging with promo cards, a Mewtwo figure and booster packs"
    },
    {
-    "url": "https://swikblog.com/wp-content/uploads/2026/12/steam-winter-sale-2026-valve-feature-e945ea42.jpg",
+    "url": "https://swikblog.com/wp-content/uploads/2026/12/download-2026-12-25T120313.615.webp",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "Steam Winter Sale 2026 promotional artwork"
+    "alt": "FTC Fortnite Refunds 2026 – $48 Million in New Payments, Check Yours"
    },
    {
-    "url": "https://swikblog.com/wp-content/uploads/2026/12/shop-today-buzzworthy-beauty-box.jpg",
+    "url": "https://swikblog.com/wp-content/uploads/2026/12/download-88-1.webp",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "Summer Fridays, Glossier and other hair and makeup products from the Buzzworthy Beauty Box"
+    "alt": "Xbox Down Today as US and UK Gamers Report GTA 6 and Login Issues"
    },
    {
-    "url": "https://swikblog.com/wp-content/uploads/2026/12/download-2026-12-03T150508.389.webp",
+    "url": "https://swikblog.com/wp-content/uploads/2026/12/download-81.webp",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "When Is Fortnite Winterfest 2026 Coming Out? Release Date and Free Christmas Gifts"
+    "alt": "Fortnite Winterfest 2026 Free Snaffle Skin Is Here – How to Claim It"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:58.597Z",
+  "imageLookupAt": "2026-12-25T20:28:39.341Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://swikblog.com/pokemon-30th-celebration-etb-deal/",
@@ -4481,10 +4632,17 @@
   "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20drops%20lists%20nine%20nidorina%20mewtwo",
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:58.597Z",
+  "productLookupAt": "2026-12-25T20:28:39.341Z",
   "productLookupVersion": 7,
   "productPageChecks": 2,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.lapNSZ4c3K2LIb7_THZ6qw&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.lapNSZ4c3K2LIb7_THZ6qw&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T11:29:33.000Z",
@@ -4665,13 +4823,13 @@
     "alt": "Mashable Potato"
    },
    {
-    "url": "https://helios-i.mashable.com/imagery/articles/008RWBrGoCCTDdCImrYHecT/hero-image.fill.size_220x133.v1790329147.jpg",
+    "url": "https://helios-i.mashable.com/imagery/articles/02TJpxqtIpkZTl3AMH4ppef/hero-image.fill.size_220x133.v1797432519.png",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "The Pokémon TCG: Mega Evolution — Pitch Black Elite Trainer Box on a green, red, and orange background"
+    "alt": "Pokémon TCG 30th Celebration Elite Trainer Box on orange and red abstract background"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:58.594Z",
+  "imageLookupAt": "2026-12-25T20:28:39.557Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/dec-18-pokemon-tcg-pitch-black-display-box-deal",
@@ -4693,9 +4851,17 @@
   "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20pitch%20black%20display%20gets%20surprise%20holiday",
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:58.594Z",
+  "productLookupAt": "2026-12-25T20:28:39.557Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xm7rXOIjcoJlx1zk5uzIWQ&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xm7rXOIjcoJlx1zk5uzIWQ&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T08:00:00.000Z",
@@ -4774,44 +4940,14 @@
   "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
   "imageUrls": [
    {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_1600x900.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/039Fow8q3mArw1F9vZ1jlok/hero-image.fill.size_1248x702.v1797606211.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box and the Wobbuffet on a green and blue background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/039Fow8q3mArw1F9vZ1jlok/images-1.fill.size_256x244.v1797605506.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pok&eacute;mon TCG's Destined Rivals Elite Trainer Box on a white background"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/defaults/fallback-thumbnail.fill.size_100x100.1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Image"
-   },
-   {
-    "url": "https://mashable.com/images/seamless-keep-scrolling.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Mashable Potato"
-   },
-   {
-    "url": "https://helios-i.mashable.com/imagery/articles/061xJsyAeqfT73KYV0MG2MH/hero-image.fill.size_220x133.v1795946393.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The Pokémon TCG's Destined Rivals Elite Trainer Box and the Wobbuffet on a navy blue background with purple and blue dots"
+    "url": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "The Pokémon TCG Destined Rivals Elite Trainer Box is significantly under market price at Walmart - save almost $15"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:58.596Z",
-  "imageLookupStatus": "found",
+  "imageLookupAt": "2026-12-25T20:28:39.686Z",
+  "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
   "siteUrl": "https://mashable.com",
@@ -4832,9 +4968,17 @@
   "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%20destined%20rivals%20significantly%20under%20market%20save%20almost",
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:58.596Z",
+  "productLookupAt": "2026-12-25T20:28:39.686Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T07:26:00.000Z",
@@ -4852,7 +4996,7 @@
     "alt": "Pokémon TCG Pocket: Best Mega Delphox ex deck guide"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:58.596Z",
+  "imageLookupAt": "2026-12-25T20:28:40.110Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.sportskeeda.com/pokemon/pokemon-tcg-pocket-best-mega-delphox-ex-deck-guide",
@@ -4880,7 +5024,7 @@
   "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20mega%20delphox%20deck%20legend%20silver%20ocean",
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:58.596Z",
+  "productLookupAt": "2026-12-25T20:28:40.110Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": "",
@@ -4956,6 +5100,12 @@
   "imageLookupVersion": 7,
   "url": "https://news.bitcoin.com/defi/coinbase-enters-2-3b-onchain-trading-card-market-pokemon-packs/",
   "siteUrl": "https://news.bitcoin.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -4975,15 +5125,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T14:59:14.521Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Lq8sxn5sQBy_CMj7v_0M7w&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Lq8sxn5sQBy_CMj7v_0M7w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T03:57:45.000Z",
@@ -5055,7 +5199,7 @@
     "alt": "Save Big on Pokémon Crocs and Accessories During Crocs’ Major Sale"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:58.944Z",
+  "imageLookupAt": "2026-12-25T20:28:40.493Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/crate/crate-deals/news/pokemon-tcg-30th-celebration-elite-trainer-box-deal-walmart/",
@@ -5077,9 +5221,17 @@
   "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20right%20down%20listed%20about%20percent",
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:58.944Z",
+  "productLookupAt": "2026-12-25T20:28:40.493Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T02:56:57.000Z",
@@ -5169,15 +5321,26 @@
     "alt": "27 Last-Minute Pokémon Gifts to Give Every Type of Trainer in 2026"
    }
   ],
-  "imageLookupAt": "2026-12-18T16:25:59.297Z",
+  "imageLookupAt": "2026-12-25T20:28:40.809Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.sheknows.com/uncategorized/articles/1235092002/where-to-find-last-minute-pokemon-gifts-2026/",
   "siteUrl": "https://www.sheknows.com",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-18T16:25:59.297Z",
+  "productLookupAt": "2026-12-25T20:28:40.809Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5QGf4Q6waNfAQQ9LJJCRcQ&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.5QGf4Q6waNfAQQ9LJJCRcQ&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T01:15:00.000Z",
@@ -5206,6 +5369,12 @@
   "imageLookupVersion": 7,
   "url": "https://www.analyticsinsight.net/news/pok%C3%A9mon-flowing-fists-card-gets-a-punchy-makeover-from-fist-of-the-north-star-legend-tetsuo-hara",
   "siteUrl": "https://www.analyticsinsight.net",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -5225,15 +5394,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T14:59:14.551Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.JcZ-nwUWdmvbXLESEywtmQ&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.JcZ-nwUWdmvbXLESEywtmQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T00:43:00.000Z",
@@ -5255,6 +5418,13 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -5274,176 +5444,8 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T14:59:14.708Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-18T00:38:43.000Z",
-  "cat": "Release",
-  "title": "Opening the 30th anniversary Sylveon Pokémon TCG set",
-  "summary": "Explore the 30th Anniversary Sylveon Pokémon TCG set with an unboxing that reveals its collectible contents and special anniversary-themed items. PokémonTCG Sylveon PokémonUnboxing ...",
-  "source": "Elyxirine on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/opening-the-30th-anniversary-sylveon-pok%C3%A9mon-tcg-set/vi-AA2jPSjD",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT._KELBhBLyhVVAOKxluRgUw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Opening the 30th anniversary Sylveon Pokémon TCG set"
-   }
-  ],
-  "imageLookupAt": "2026-12-18T16:25:59.587Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/opening-the-30th-anniversary-sylveon-pok%C3%A9mon-tcg-set/vi-AA2jPSjD",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20opening%2030th%20anniversary%20sylveon%20explore%20unboxing%20collectible"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20opening%2030th%20anniversary%20sylveon%20explore%20unboxing%20collectible"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20opening%2030th%20anniversary%20sylveon%20explore%20unboxing%20collectible"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20opening%2030th%20anniversary%20sylveon%20explore%20unboxing%20collectible",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:59.587Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT._KELBhBLyhVVAOKxluRgUw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T00:38:41.000Z",
-  "cat": "Rare Drop",
-  "title": "DIY Pokémon TCG CD display",
-  "summary": "Create your own Pokémon TCG CD display with this fun DIY project, perfect for showcasing your favorite Pokémon cards in a personalized way. PokémonTCG DIYProject PokémonDisplay ...",
-  "source": "Elyxirine on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/diy-pok%C3%A9mon-tcg-cd-display/vi-AA2jQGlX",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.EGlJ1enU8UI0lbl7jDXz0w&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "DIY Pokémon TCG CD display"
-   }
-  ],
-  "imageLookupAt": "2026-12-19T05:34:19.638Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/diy-pok%C3%A9mon-tcg-cd-display/vi-AA2jQGlX",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20display%20create%20project%20perfect%20showcasing%20favorite%20personalized"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20display%20create%20project%20perfect%20showcasing%20favorite%20personalized"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20display%20create%20project%20perfect%20showcasing%20favorite%20personalized"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20display%20create%20project%20perfect%20showcasing%20favorite%20personalized",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-19T05:34:19.638Z",
-  "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.EGlJ1enU8UI0lbl7jDXz0w&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-17T20:15:11.000Z",
-  "cat": "Release",
-  "title": "10 most valuable Pokémon cards from the Sword & Shield era, ranked by price",
-  "summary": "Pokémon Trading Card Game's Sword & Shield era has a few stand-out sets with a valuable pool of chase cards to show for it.",
-  "source": "Comic Book Resources on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/10-most-valuable-pok%C3%A9mon-cards-from-the-sword-shield-era-ranked-by-price/ar-AA2jPOzG",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.EzvtQgrGXdQ1J9J5mNTAww&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "10 most valuable Pokémon cards from the Sword & Shield era, ranked by price"
-   }
-  ],
-  "imageLookupAt": "2026-12-18T16:25:59.793Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/10-most-valuable-pok%C3%A9mon-cards-from-the-sword-shield-era-ranked-by-price/ar-AA2jPOzG",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20sword%20shield%20ranked%20game%20stand"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20valuable%20sword%20shield%20ranked%20game%20stand"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20valuable%20sword%20shield%20ranked%20game%20stand"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20sword%20shield%20ranked%20game%20stand",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T16:25:59.793Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.EzvtQgrGXdQ1J9J5mNTAww&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-17T19:23:04.000Z",
-  "cat": "Release",
-  "title": "\"Prize Pack Series Ten\" to Release in January, Full Set List Revealed!",
-  "summary": "\"Prize Pack Series Ten\" to Release in January, Full Set List Revealed! PokeBeach",
-  "source": "PokeBeach",
-  "publisherUrl": "https://www.pokebeach.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUNyeVlsT3FnNVJfNkV1MjNhTVhidmtTRG4xQXlhajkxQktObmhXVkt3TTNHcGhXRnQxMWxJVnpncWI0YldHSXRweHBjWWxNTHFlWDlzTHh5emsyZkt2Rk9QRTNyMVJDZFp2X2FZaDVXUGlSbGpBMlc0NU11dVJyWU9xNlZWbFp0ZTh1MnlBZEVuWFAtdGdFanMtYXlwZ2tEQ3c?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-19T05:34:19.639Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUNyeVlsT3FnNVJfNkV1MjNhTVhidmtTRG4xQXlhajkxQktObmhXVkt3TTNHcGhXRnQxMWxJVnpncWI0YldHSXRweHBjWWxNTHFlWDlzTHh5emsyZkt2Rk9QRTNyMVJDZFp2X2FZaDVXUGlSbGpBMlc0NU11dVJyWU9xNlZWbFp0ZTh1MnlBZEVuWFAtdGdFanMtYXlwZ2tEQ3c?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-19T05:34:19.639Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14"
  }
 ]
