@@ -9,22 +9,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-23T10:57:58.342Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-prismatic-evolutions-elite-trainer-box/-/a-1011206804",
-    "name": "Pokémon Trading Card Game: Scarlet & Violet—Prismatic Evolutions Elite Trainer Box",
-    "retailer": "Target",
-    "productUrl": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-prismatic-evolutions-elite-trainer-box/-/A-1011206804",
-    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_ee0584e7-cf46-445d-9906-cb99094b848a",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -39,51 +24,25 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
   },
   {
-    "id": "https://www.walmart.com/ip/pokemon-tcg-30th-celebration-elite-trainer-box/20640569221",
-    "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-    "retailer": "Walmart",
-    "productUrl": "https://www.walmart.com/ip/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box/20640569221?conditionGroupCode=4",
-    "imageUrl": "https://i5.walmartimages.com/seo/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_116d57ed-c918-44ba-86c2-c816d3ba1995.9221e464c3d285577bf214b48bab4b7f.jpeg",
+    "id": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-prismatic-evolutions-elite-trainer-box/-/a-1011206804",
+    "name": "Pokémon Trading Card Game: Scarlet & Violet—Prismatic Evolutions Elite Trainer Box",
+    "retailer": "Target",
+    "productUrl": "https://www.target.com/p/pok-233-mon-trading-card-game-scarlet-38-violet-8212-prismatic-evolutions-elite-trainer-box/-/A-1011206804",
+    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_ee0584e7-cf46-445d-9906-cb99094b848a",
     "price": "",
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
-    "lastCheckStatus": "ERROR",
-    "lastError": "Final destination is not a retailer product-detail page",
-    "history": [
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-11-26T00:00:33.327Z"
-      },
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-12T18:37:03.776Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-17T02:44:42.822Z"
-      },
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-20T00:09:24.432Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-23T10:57:58.342Z"
-      }
-    ]
+    "firstSeenAt": "2026-11-21T23:28:33.174Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
   },
   {
     "id": "https://www.amazon.com/pok%c3%a9mon-official-pokemon-holofoil-trainer/dp/b0hg27qldl",
@@ -95,7 +54,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-24T21:41:32.841Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -110,7 +69,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -146,7 +105,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-10T04:23:32.254Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -161,22 +120,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-19T18:47:36.924Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/random-pokemon-japanese-booster-pack/dp/b0d81jczhy",
-    "name": "Amazon.com: Random Pokemon Japanese Booster Pack Lot of 4 : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Random-Pokemon-Japanese-Booster-Pack/dp/B0D81JCZHY",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -191,7 +135,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -206,7 +150,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/random-pokemon-japanese-booster-pack/dp/b0d81jczhy",
+    "name": "Amazon.com: Random Pokemon Japanese Booster Pack Lot of 4 : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Random-Pokemon-Japanese-Booster-Pack/dp/B0D81JCZHY",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-15T08:04:21.374Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -221,7 +180,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -236,7 +195,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -251,7 +210,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -277,7 +236,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-08T04:09:59.262Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -292,7 +251,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-17T08:56:24.548Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -307,7 +266,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -322,7 +281,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -337,7 +296,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -373,7 +332,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -388,22 +347,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-ascended-heroes-booster/dp/b0g3cv6z9d",
-    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Ascended Heroes Booster Bundle : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Ascended-Heroes-Booster/dp/B0G3CV6Z9D",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -418,7 +362,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-ascended-heroes-booster/dp/b0g3cv6z9d",
+    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Ascended Heroes Booster Bundle : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Ascended-Heroes-Booster/dp/B0G3CV6Z9D",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-02T16:27:53.362Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -433,7 +392,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-14T10:49:45.514Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -474,10 +433,56 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
+  },
+  {
+    "id": "https://www.walmart.com/ip/pokemon-tcg-30th-celebration-elite-trainer-box/20640569221",
+    "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
+    "retailer": "Walmart",
+    "productUrl": "https://www.walmart.com/ip/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box/20640569221?conditionGroupCode=4",
+    "imageUrl": "https://i5.walmartimages.com/seo/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_116d57ed-c918-44ba-86c2-c816d3ba1995.9221e464c3d285577bf214b48bab4b7f.jpeg",
+    "price": "$79.99",
+    "stockState": "OUT_OF_STOCK",
+    "availabilitySource": "structured-data",
+    "firstSeenAt": "2026-11-22T23:52:54.890Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": [
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-11-26T00:00:33.327Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-12T18:37:03.776Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-17T02:44:42.822Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-20T00:09:24.432Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-23T10:57:58.342Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-25T21:09:54.811Z"
+      }
+    ]
   },
   {
     "id": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
@@ -489,7 +494,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -504,9 +509,9 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
+    "lastCheckStatus": "BLOCKED",
+    "lastError": "HTTP 429",
     "history": []
   },
   {
@@ -519,7 +524,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -550,7 +555,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -591,7 +596,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -606,7 +611,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -621,7 +626,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -636,7 +641,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -651,7 +656,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-25T15:55:58.004Z",
+    "lastCheckedAt": "2026-12-25T21:09:54.811Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [

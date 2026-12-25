@@ -1,6 +1,6 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-25T15:55:48.502Z",
+  "lastScanAt": "2026-12-25T21:09:45.314Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 0,
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Final destination is not a retailer product-detail page"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Best Buy",
@@ -70,7 +70,7 @@
       "productsFound": 0,
       "pagesChecked": 2,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "HTTP 429"
     },
     {
       "retailer": "TCGplayer",
@@ -101,7 +101,7 @@
     }
   ],
   "errors": [
-    "Walmart: Final destination is not a retailer product-detail page"
+    "Costco: HTTP 429"
   ],
   "search": {
     "requests": 40,
