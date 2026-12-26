@@ -37,17 +37,17 @@
       "pagesChecked": 5,
       "itemsWithImages": 113,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 53,
-      "productDetailPagesChecked": 9,
+      "retailerSearchFallbacks": 65,
+      "productSearchLinksAvailable": 65,
+      "productPagesMissing": 55,
+      "productDetailPagesChecked": 7,
       "imageErrors": 0,
       "search": {
-        "requests": 18,
-        "successfulQueries": 18,
-        "resultLinks": 151,
+        "requests": 13,
+        "successfulQueries": 13,
+        "resultLinks": 124,
         "errors": 0,
-        "bingRequests": 18,
+        "bingRequests": 13,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 120,
+    "searchResults": 171,
+    "uniqueLeads": 119,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 6
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -107,7 +107,7 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 12
+        "results": 10
       },
       {
         "name": "Target giveaways",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "GameStop giveaways",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 111,
+    "rejectedLeads": 110,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 12,
@@ -165,21 +165,21 @@
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 111,
+      "rejectedFalsePositives": 110,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 18,
-        "successfulQueries": 18,
-        "resultLinks": 151,
+        "requests": 13,
+        "successfulQueries": 13,
+        "resultLinks": 124,
         "errors": 0,
-        "bingRequests": 18,
+        "bingRequests": 13,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-26T00:27:05.919Z",
+    "checkedAt": "2026-12-26T06:28:07.983Z",
     "sources": [
       "TCG Drop Radar"
     ],

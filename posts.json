@@ -1,5 +1,116 @@
 [
  {
+  "date": "2026-12-25T14:30:00.000Z",
+  "cat": "Deals",
+  "title": "One-Of-A-Kind Mew Pokémon Card Pulls in $90,000 at Auction",
+  "summary": "A rare fan-illustrated Mew Pokémon card from the 2015 Pokémon Art Academy competition, with only 100 copies awarded, sold for $90,000.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/one-of-a-kind-mew-pokemon-card-pulls-in-90000-at-auction/",
+  "imageUrls": [
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Glaceon-Pokemon-TCG-Pocket-Art.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Walk In a Winter Wonderland with the 5 Most Valuable Glaceon Pokémon Cards Ever"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Shocked-Pikachu-Pokemon.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "One of the Rarest Holy Grail Pokémon Cards Just Shattered Its Own Auction Record"
+   }
+  ],
+  "imageLookupAt": "2026-12-26T06:28:02.110Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/one-of-a-kind-mew-pokemon-card-pulls-in-90000-at-auction/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vWsRfxVUkGRFqgDR3usSRw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kind%20pulls%20auction%20illustrated%20academy%20competition%20only"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20kind%20pulls%20auction%20illustrated%20academy%20competition%20only"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20kind%20pulls%20auction%20illustrated%20academy%20competition%20only"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kind%20pulls%20auction%20illustrated%20academy%20competition%20only",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-26T06:28:02.110Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-25T13:26:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon launches MRT stamp rally to mark 30th anniversary",
+  "summary": "Pokémon has teamed up with the MRT operator Bangkok Expressway and Metro (BEM) to launch a stamp-collecting rally across 10 stations, giving fans and commuters the chance to win exclusive ...",
+  "source": "Bangkok Post",
+  "publisherUrl": "https://www.bangkokpost.com",
+  "sourceUrl": "https://www.bangkokpost.com/life/social-and-lifestyle/3378811/pok%C3%A9mon-launches-mrt-stamp-rally-to-mark-30th-anniversary",
+  "imageUrls": [
+   {
+    "url": "https://static.bangkokpost.com/media/content/20261226/6357117.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "(Photo: BEM)"
+   },
+   {
+    "url": "https://static.bangkokpost.com/media/content/20261226/6357114.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "(Photo: BEM)"
+   },
+   {
+    "url": "https://static.bangkokpost.com/media/content/20261226/6357120.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "(Photo: BEM)"
+   },
+   {
+    "url": "https://static.bangkokpost.com/v3/assets/images/close.svg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Close"
+   }
+  ],
+  "imageLookupAt": "2026-12-26T06:28:02.112Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3378811/pok%C3%A9mon-launches-mrt-stamp-rally-to-mark-30th-anniversary",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qyun3ujS9kZALua_XqHriw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.bangkokpost.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T06:28:02.112Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-25T13:15:00.000Z",
   "cat": "Deals",
   "title": "Pokémon Card Trading on Kream Jumps 217-Fold in Second Half",
@@ -69,12 +180,6 @@
   "url": "https://news.jkn.co.kr/editions/english/post/1196984",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.9su1zDTNnb9DhcAp5jBt5A&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://news.jkn.co.kr",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -93,9 +198,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T00:26:58.243Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-25T06:00:00.000Z",
@@ -410,12 +513,12 @@
  },
  {
   "date": "2026-12-25T01:08:43.000Z",
-  "cat": "Deals",
-  "title": "Popular Catch Feature is Returning in Pokémon Winds and Waves",
+  "cat": "Release",
+  "title": "Popular catch feature is returning in Pokémon Winds and Waves",
   "summary": "A popular approach to catching seen in the Legends series making the jump to Pokémon Winds and Waves.",
   "source": "Game Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/technology/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkxFA",
+  "sourceUrl": "https://www.msn.com/en-in/gaming/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkNk0",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.VtdSP9SaO3zxDuoJNMhyug&pid=News&w=480&h=360&c=14",
@@ -427,23 +530,11 @@
   "imageLookupAt": "2026-12-26T00:26:58.245Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/technology/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkxFA",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.VtdSP9SaO3zxDuoJNMhyug&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
+  "url": "https://www.msn.com/en-in/gaming/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkNk0",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.pRzL8IePD8wZarRwbStfBQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-26T00:26:58.245Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-25T01:07:31.000Z",
@@ -536,10 +627,77 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-24T23:31:00.000Z",
+  "cat": "Restock",
+  "title": "World of Warcraft: Forever's Latest Hotfix Indirectly Buffs 14 Specs",
+  "summary": "Forever has updated Arcanum of Rapidity to provide spell haste, giving casters and healers another option when optimizing their head and leg enchantments. World of Warcraft: Forever offers players ...",
+  "source": "Game Rant",
+  "publisherUrl": "https://gamerant.com",
+  "sourceUrl": "https://gamerant.com/world-of-warcraft-wow-forever-arcanum-rapidity-libram-casters-buff/",
+  "imageUrls": [
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/class-highlights-part-2_-hunter-mage-paladin-_-world-of-warcraft_-forever-3-49-screenshot-1.jpg?&fit=crop&w=1600&h=900",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A Fire Mage casting a spell in World of Warcraft: Forever against a bear"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/wow-forever-undead-paladin-1.jpg?q=49&fit=crop&w=220&h=124&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A greyed out image of an Undead Paladin in WoW: Forever casting Consecration"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/wow-forever-raid-dps-classes.jpg?q=49&fit=crop&w=480&h=400&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "wow-forever-raid-dps-classes"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/1309457-drakk-stonehand-1.jpg?q=49&fit=crop&w=300&h=273&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Drakk Stonehand in WoW: Forever"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/wow-forever-players-dropping-blacksmithing-profession.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "wow-forever-players-dropping-blacksmithing-profession"
+   },
+   {
+    "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/t57oywx3bmqm1789247713703-1.jpg?q=49&fit=crop&w=146&h=120&dpr=2",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "WoW: Forever's Skyborne elves in three different classes"
+   }
+  ],
+  "imageLookupAt": "2026-12-26T06:28:02.112Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://gamerant.com/world-of-warcraft-wow-forever-arcanum-rapidity-libram-casters-buff/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.SdR7L5nrvyBWqHLpDdqYAA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://gamerant.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T06:28:02.112Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-24T21:40:00.000Z",
@@ -612,22 +770,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.rotowire.com/news/betr-rips-promo-code-rotorips-rip-20-get-20-december-24-153452",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.rotowire.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T00:33:10.747Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-24T16:00:00.000Z",
@@ -1011,12 +1158,12 @@
  },
  {
   "date": "2026-12-24T04:00:18.000Z",
-  "cat": "Promo",
+  "cat": "Release",
   "title": "Mega Lucario Z returns for new Pokémon TCG collection in March 2027",
   "summary": "Even though Mega Lucario Z is already the face of the Flowing Fists set, the beloved Pokémon is making a comeback in a new collection in March 2027.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
+  "sourceUrl": "https://www.msn.com/en-ca/gaming/the-pokemon-company/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
@@ -1028,8 +1175,8 @@
   "imageLookupAt": "2026-12-25T00:33:11.534Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
+  "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iEXPAsb1mzDhRSlZQ792KA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1155,11 +1302,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://brobible.com/culture/article/kentucky-is-stuck-with-a-record-16-6-million-barrels-of-bourbon-the-boom-is-officially-over/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ubvUCqjiNHrHO1yheUZKGw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://brobible.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-24T20:26:42.728Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ubvUCqjiNHrHO1yheUZKGw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-24T01:55:00.000Z",
@@ -1350,7 +1497,7 @@
   "summary": "Retailers are warning people to be vigilant around Christmas as the cards become ever more popular.",
   "source": "BBC on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14",
@@ -1362,7 +1509,7 @@
   "imageLookupAt": "2026-12-24T06:59:47.189Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
+  "url": "https://www.msn.com/en-us/news/other/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1420,6 +1567,43 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.lnHv9B8-AEP40l2wBGwkVg&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-23T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Heart Gold & SoulSilver Return In February 2027 Merch Line",
+  "summary": "Released back in 2009 as remakes of 1999's Pokémon Gold and Silver, Pokémon Heart Gold & SoulSilver were one of the first examples of the remakes that would become a standard pa ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66167556/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.k2gCL9Q4uj-ONENeNS8N2w&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Heart Gold & SoulSilver Return In February 2027 Merch Line"
+   }
+  ],
+  "imageLookupAt": "2026-12-26T06:28:02.113Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66167556/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.k2gCL9Q4uj-ONENeNS8N2w&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T06:28:02.113Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-23T15:26:00.000Z",
@@ -1508,6 +1692,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pokemon-tcg-dragons-exalted-sealed-boxes-are-now-selling-for-20000/ar-AA2kfsEW",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.4Uifu-f0lkkGwPdUZEQsLA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productSearchLinks": [
    {
@@ -1527,8 +1712,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-24T00:37:45.305Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4Uifu-f0lkkGwPdUZEQsLA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T12:11:00.000Z",
@@ -2318,7 +2502,7 @@
   "summary": "Maybe you procrastinated and waited until the last minute to get gifts for your family or friends in the hobby, let this be your guide.",
   "source": "Sports Illustrated on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "sourceUrl": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
@@ -2330,7 +2514,7 @@
   "imageLookupAt": "2026-12-23T06:51:19.220Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
+  "url": "https://www.msn.com/en-us/lifestyle/other/last-minute-sports-card-pok%C3%A9mon-and-tcg-holiday-gift-guide/ar-AA2k9XOn",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.fAUHZgAU7cn-J-VHJsml4w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -2422,7 +2606,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ign.com/articles/best-deals-for-december-22-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -2441,7 +2624,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T20:29:33.217Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T08:00:00.000Z",
@@ -2834,7 +3018,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://en.softonic.com/articles/pokemon-tcg-mega-evolution-stacking-tins-listed-for-march-at-14-99",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2853,7 +3036,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T14:28:14.121Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T00:45:07.000Z",
@@ -3075,7 +3259,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.abs-cbn.com/lifestyle/2026/12/21/more-than-a-childhood-hobby-inside-the-local-pokemon-tcg-community-1715",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3094,7 +3277,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-21T17:30:41.643Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Oonuerzcn-fovx34MFChpg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-21T09:28:00.000Z",
@@ -4592,36 +4776,51 @@
   "sourceUrl": "https://comicbook.com/collectibles/list/7-valuable-stantler-pokemon-cards-worth-hitching-to-santas-sleigh/",
   "imageUrls": [
    {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/138153_200w.jpg",
-    "label": "PRODUCT IMAGE",
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/03/Shocked-Pikachu-Pokemon.jpg",
+    "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "Skyridge Booster Pack"
+    "alt": "One of the Rarest Holy Grail Pokémon Cards Just Shattered Its Own Auction Record"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Masters-of-the-Universe-1983-Ad.jpeg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "These Bizarre Masters of the Universe Knock-Off Figures Are Worth More To Collectors Than the Real Thing"
    }
   ],
-  "imageLookupAt": "2026-12-19T05:34:19.637Z",
-  "imageLookupStatus": "not-found",
+  "imageLookupAt": "2026-12-26T06:28:02.557Z",
+  "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/collectibles/list/7-valuable-stantler-pokemon-cards-worth-hitching-to-santas-sleigh/",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20comicbook"
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20discover"
    },
    {
     "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20comicbook"
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20discover"
    },
    {
     "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20comicbook"
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20discover"
    }
   ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20comicbook",
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20valuable%20stantler%20worth%20hitching%20santa%20sleigh%20discover",
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-19T05:34:19.637Z",
+  "productLookupAt": "2026-12-26T06:28:02.557Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.iLhawwNIo8R5j214pQSNSg&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iLhawwNIo8R5j214pQSNSg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T12:11:00.000Z",
@@ -4723,6 +4922,13 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/entertainment/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -4742,16 +4948,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T00:26:58.245Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T09:25:00.000Z",
@@ -4792,10 +4991,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/georgina-rodr-guez-embraces-her-172408063.html",
   "siteUrl": "https://www.hola.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-26T00:26:58.246Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.XQrLs3ck0lSmYNhwIOFDgQ&pid=News&w=480&h=360&c=14",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -4805,8 +5000,12 @@
   "productSearchLinks": [],
   "productSearchUrl": "",
   "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T00:26:58.246Z",
+  "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.XQrLs3ck0lSmYNhwIOFDgQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T08:14:00.000Z",
@@ -4859,6 +5058,12 @@
   "imageLookupVersion": 7,
   "url": "https://cryptonews.net/news/market/33920919/",
   "siteUrl": "https://cryptonews.net",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "GameStop",
@@ -4878,15 +5083,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T00:26:59.005Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T08:08:00.000Z",
@@ -5233,218 +5432,5 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Lq8sxn5sQBy_CMj7v_0M7w&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T03:57:45.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th celebration elite trainer box is close to market price with Walmart's holiday deal",
-  "summary": "Get it just in time for Christmas.",
-  "source": "Mashable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "The Pokémon TCG 30th celebration elite trainer box is close to market price with Walmart's holiday deal"
-   }
-  ],
-  "imageLookupAt": "2026-12-19T05:34:19.637Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-elite-trainer-box-is-close-to-market-price-with-walmarts-holiday-deal/ar-AA2jTIuo",
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20market%20holiday%20just%20time%20christmas"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20market%20holiday%20just%20time%20christmas"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20market%20holiday%20just%20time%20christmas"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20market%20holiday%20just%20time%20christmas",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-19T05:34:19.637Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.povvOyuNXaXHzGtaL30nnQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T03:10:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon TCG 30th Celebration Elite Trainer Box Deal: $60 Off Right Now!",
-  "summary": "Right now Walmart has the 30th Celebration Elite Trainer Box for $119, down from a listed $178.88. That's about $60 off, or 33 PERCENT, on the hardest-to-find Pokémon product of the year.",
-  "source": "ComicBook.com",
-  "publisherUrl": "https://comicbook.com",
-  "sourceUrl": "https://comicbook.com/crate/crate-deals/news/pokemon-tcg-30th-celebration-elite-trainer-box-deal-walmart/",
-  "imageUrls": [
-   {
-    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Black-Friday-Pokemon-Card-Deals-Header.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Grab These Black Friday Pokémon Card Deals Before They Sell Out"
-   },
-   {
-    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Walmart-Black-Friday-LEGO-deals.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Best Black Friday LEGO Deals: Save Big on Star Wars & More at Walmart"
-   },
-   {
-    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Pokemon-Crocs.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Save Big on Pokémon Crocs and Accessories During Crocs’ Major Sale"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T20:28:40.493Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://comicbook.com/crate/crate-deals/news/pokemon-tcg-30th-celebration-elite-trainer-box-deal-walmart/",
-  "siteUrl": "https://comicbook.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20right%20down%20listed%20about%20percent"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20right%20down%20listed%20about%20percent"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20right%20down%20listed%20about%20percent"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20right%20down%20listed%20about%20percent",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T20:28:40.493Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T02:56:57.000Z",
-  "cat": "Deals",
-  "title": "The Pokémon TCG 30th celebration booster bundle is close to market price with a record-low Walmart deal",
-  "summary": "Buy now for under $65.",
-  "source": "Mashable on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-booster-bundle-is-close-to-market-price-with-a-record-low-walmart-deal/ar-AA2jTAIO",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.5ntORF8J98uUgsqMN9FJCw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "The Pokémon TCG 30th celebration booster bundle is close to market price with a record-low Walmart deal"
-   }
-  ],
-  "imageLookupAt": "2026-12-19T11:25:54.445Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-30th-celebration-booster-bundle-is-close-to-market-price-with-a-record-low-walmart-deal/ar-AA2jTAIO",
-  "productSearchLinks": [
-   {
-    "retailer": "Walmart",
-    "url": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20record%20under"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20record%20under"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20record%20under"
-   }
-  ],
-  "productSearchUrl": "https://www.walmart.com/search?q=Pokemon%20TCG%2030th%20celebration%20bundle%20market%20record%20under",
-  "productSearchRetailer": "Walmart",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-19T11:25:54.445Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5ntORF8J98uUgsqMN9FJCw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T02:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "27 Last-Minute Pokémon Gifts to Give Every Type of Trainer This Year",
-  "summary": "Chances are you know a Pokémon trainer in your life, especially with Pokémon celebrating its 30th anniversary this year. The fandom now spans multiple generations and is sparking a resurgence in many ...",
-  "source": "SheKnows",
-  "publisherUrl": "https://www.sheknows.com",
-  "sourceUrl": "https://www.sheknows.com/uncategorized/articles/1235092002/where-to-find-last-minute-pokemon-gifts-2026/",
-  "imageUrls": [
-   {
-    "url": "https://www.sheknows.com/wp-content/uploads/2026/11/61lt337fqFL._AC_SX450_.jpg?w=150&h=150&crop=1",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Official Pokemon TCG Sleeves - Phantasmal Flames ETB Exclusive! (Charizard Design)"
-   },
-   {
-    "url": "https://trc.taboola.com/1394147/log/3/unip?en=page_view",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "!-- pmc-tags-head Taboola Base Pixel --> <link rel='stylesheet' id='fallback-all-css-0' href='https://www.sheknows.com/wp-content/plugins/pm"
-   },
-   {
-    "url": "https://www.sheknows.com/wp-content/uploads/2025/09/SK_Banner_How_to_Rasie_Adults.gif",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "1.763.74 5.78-5.836 5.78-3.534 0-6.812-1.567-7.125-3.037-.355-1.665 1.54-2.449.893-5.486-.5-2.351-2.431-4.506-5.67-4.506-3.24 0-4.758 2.547-"
-   },
-   {
-    "url": "https://www.sheknows.com/wp-content/uploads/2018/08/x4yn7h7yrastdfgxkejk.jpeg?w=600",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Devon Sherer"
-   },
-   {
-    "url": "https://www.sheknows.com/wp-content/uploads/2026/11/where-to-find-last-minute-pokemon-gifts-2026-FI.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "pokemon, pokemon gifts 2026, best last minute poke mon gifts of 2026"
-   },
-   {
-    "url": "https://www.sheknows.com/wp-content/uploads/2026/11/Pokemon-Center-Gengar-Adventure-Partners-Plush-Key-Chain-shop-1.jpg?w=1000",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "27 Last-Minute Pokémon Gifts to Give Every Type of Trainer in 2026"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T20:28:40.809Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.sheknows.com/uncategorized/articles/1235092002/where-to-find-last-minute-pokemon-gifts-2026/",
-  "siteUrl": "https://www.sheknows.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T20:28:40.809Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5QGf4Q6waNfAQQ9LJJCRcQ&pid=News&w=480&h=360&c=14"
  }
 ]
