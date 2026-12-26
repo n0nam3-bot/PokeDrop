@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-26T14:17:06.156Z",
+  "lastScanAt": "2026-12-26T18:57:17.879Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 0,
+  "retailersWithProducts": 1,
   "productsFound": 34,
-  "productsChecked": 34,
-  "productsVerified": 29,
+  "productsChecked": 37,
+  "productsVerified": 32,
   "alertsSent": 0,
   "sources": [
     {
@@ -58,10 +58,10 @@
       "retailer": "Amazon",
       "ok": true,
       "responded": true,
-      "productsFound": 0,
-      "pagesChecked": 23,
-      "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "productsFound": 12,
+      "pagesChecked": 26,
+      "method": "retailer-search",
+      "error": ""
     },
     {
       "retailer": "Costco",
@@ -102,13 +102,13 @@
   ],
   "errors": [],
   "search": {
-    "requests": 40,
+    "requests": 37,
     "retailerSearchPages": 10,
-    "bingRssRequests": 10,
-    "bingHtmlRequests": 10,
-    "duckduckgoRequests": 10,
-    "successfulSearches": 0,
-    "resultLinks": 0,
+    "bingRssRequests": 9,
+    "bingHtmlRequests": 9,
+    "duckduckgoRequests": 9,
+    "successfulSearches": 1,
+    "resultLinks": 12,
     "blockedResponses": 2,
     "errors": 4
   },
