@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-26T01:10:39.647Z",
+  "lastScanAt": "2026-12-26T07:16:53.674Z",
   "retailersChecked": 10,
   "retailersReached": 10,
-  "retailersWithProducts": 1,
+  "retailersWithProducts": 0,
   "productsFound": 34,
-  "productsChecked": 37,
-  "productsVerified": 31,
+  "productsChecked": 34,
+  "productsVerified": 29,
   "alertsSent": 0,
   "sources": [
     {
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Final destination is not a retailer product-detail page"
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Best Buy",
@@ -58,10 +58,10 @@
       "retailer": "Amazon",
       "ok": true,
       "responded": true,
-      "productsFound": 12,
-      "pagesChecked": 26,
-      "method": "retailer-search",
-      "error": ""
+      "productsFound": 0,
+      "pagesChecked": 23,
+      "method": "none",
+      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
     },
     {
       "retailer": "Costco",
@@ -100,17 +100,15 @@
       "error": "Retailer search: HTTP 403 | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: response contained no matching product-detail links"
     }
   ],
-  "errors": [
-    "Walmart: Final destination is not a retailer product-detail page"
-  ],
+  "errors": [],
   "search": {
-    "requests": 37,
+    "requests": 40,
     "retailerSearchPages": 10,
-    "bingRssRequests": 9,
-    "bingHtmlRequests": 9,
-    "duckduckgoRequests": 9,
-    "successfulSearches": 1,
-    "resultLinks": 12,
+    "bingRssRequests": 10,
+    "bingHtmlRequests": 10,
+    "duckduckgoRequests": 10,
+    "successfulSearches": 0,
+    "resultLinks": 0,
     "blockedResponses": 2,
     "errors": 4
   },
