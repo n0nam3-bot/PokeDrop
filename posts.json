@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-25T13:15:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon Card Trading on Kream Jumps 217-Fold in Second Half",
+  "summary": "Pokémon trading card sales on Kream surged 217-fold in the second half of 2026, while a rare One Piece card sold for 31.95 million won.",
+  "source": "en.sedaily",
+  "publisherUrl": "https://en.sedaily.com",
+  "sourceUrl": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
+  "imageUrls": [
+   {
+    "url": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20261225.28d8b6d5ee73451f9dc60aaffc32f2ec_P1.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon cards. Captured from Bunjang - Seoul Economic Daily Business News from South Korea"
+   }
+  ],
+  "imageLookupAt": "2026-12-25T14:59:14.350Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.1ezCD2Jmu2q2GFzLbnHNpw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://en.sedaily.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-25T14:59:14.350Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-25T12:50:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon card transaction volume surges 217-fold in the second half of the year; high-priced trading spreads",
+  "summary": "Transaction volume for the Pokémon Trading Card Game (TCG) increased 217 times in the second half of 2026 compared to the first half.",
+  "source": "JKN News",
+  "publisherUrl": "https://news.jkn.co.kr",
+  "sourceUrl": "https://news.jkn.co.kr/editions/english/post/1196984",
+  "imageUrls": [
+   {
+    "url": "https://images.jkn.co.kr/data/images/full/118/15/1181506.jpg?v=1798219341&width=1920",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon card transaction volume surges 217-fold in the second half... high-priced trades spread"
+   },
+   {
+    "url": "https://images.jkn.co.kr/data/images/full/118/02/1180202.jpg?aspect_ratio=320:208&crop_gravity=northwest&width=320&v=1798160928",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "-gray-500 sm:mt-2\">Online shopping transaction volume in October reached an all-time high for the month. Increased purchases of groceries a "
+   }
+  ],
+  "imageLookupAt": "2026-12-26T00:26:58.243Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://news.jkn.co.kr/editions/english/post/1196984",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.9su1zDTNnb9DhcAp5jBt5A&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://news.jkn.co.kr",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20transaction%20volume%20surges%20fold%20second%20half%20year"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20transaction%20volume%20surges%20fold%20second%20half%20year"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20transaction%20volume%20surges%20fold%20second%20half%20year"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20transaction%20volume%20surges%20fold%20second%20half%20year",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-26T00:26:58.243Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-25T06:00:00.000Z",
   "cat": "Release",
   "title": "The Wrapp - Cosy cats, Pokémon and militant hamburgers",
@@ -51,20 +149,9 @@
   "url": "https://www.pocketgamer.com/the-wrapp/114/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.ozPgGZEMgXzf6V3mBLsZpQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pocketgamer.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.830Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-25T05:47:00.000Z",
@@ -167,11 +254,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.thesun.co.uk/money/41320964/nostalgic-christmas-toys-worth-fortune-lego-pokemon-bratz/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.3knTB-vx2DjJIlV-tgV2fg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.thesun.co.uk",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T14:59:13.779Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.3knTB-vx2DjJIlV-tgV2fg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T03:14:00.000Z",
@@ -265,11 +352,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.kmib.co.kr/en/article/20261225500062",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZLmhq0QuihVD5fiiAe8krw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.kmib.co.kr",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T07:21:01.294Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZLmhq0QuihVD5fiiAe8krw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T01:09:00.000Z",
@@ -291,7 +378,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://inshorts.com/en/news/shoppers-push--clash-over-limited-pokemon-cards-at-costco-in-nyc-1798189775029",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.DmOQ2Z8VeSe_znuZEd3q5g&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://inshorts.com",
   "productUrl": "",
   "productRetailer": "",
@@ -317,6 +403,44 @@
   "productSearchRetailer": "Costco",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T20:28:38.831Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.DmOQ2Z8VeSe_znuZEd3q5g&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-25T01:08:43.000Z",
+  "cat": "Deals",
+  "title": "Popular Catch Feature is Returning in Pokémon Winds and Waves",
+  "summary": "A popular approach to catching seen in the Legends series making the jump to Pokémon Winds and Waves.",
+  "source": "Game Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/technology/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkxFA",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.VtdSP9SaO3zxDuoJNMhyug&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Popular Catch Feature is Returning in Pokémon Winds and Waves"
+   }
+  ],
+  "imageLookupAt": "2026-12-26T00:26:58.245Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/technology/general/popular-catch-feature-is-returning-in-pokemon-winds-and-waves/ar-AA2kkxFA",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.VtdSP9SaO3zxDuoJNMhyug&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T00:26:58.245Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -399,7 +523,7 @@
   "summary": "It's a big day for leaks, with the latest for Pokémon Winds and Waves revealing how traversal will work in the new game.",
   "source": "Game Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/rpg/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
@@ -411,64 +535,10 @@
   "imageLookupAt": "2026-12-25T20:28:38.832Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/rpg/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pokemon-winds-and-waves-leak-reveals-new-travel-mechanic/ar-AA2kl7u3",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-24T23:14:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon Card Trading on Kream Jumps 217-Fold in Second Half",
-  "summary": "Pokémon trading card sales on Kream surged 217-fold in the second half of 2026, while a rare One Piece card sold for 31.95 million won.",
-  "source": "en.sedaily",
-  "publisherUrl": "https://en.sedaily.com",
-  "sourceUrl": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
-  "imageUrls": [
-   {
-    "url": "https://wimg.sedaily.com/news/cms/2026/12/25/news-p.v1.20261225.28d8b6d5ee73451f9dc60aaffc32f2ec_P1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon cards. Captured from Bunjang - Seoul Economic Daily Business News from South Korea"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T14:59:14.350Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://en.sedaily.com/business/2026/12/25/pokemon-card-trading-on-kream-jumps-217-fold-in-second-half",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.1ezCD2Jmu2q2GFzLbnHNpw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://en.sedaily.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20kream%20jumps%20fold%20second%20half%20surged%20while",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T14:59:14.350Z",
   "productLookupVersion": 7
  },
  {
@@ -581,20 +651,9 @@
   "url": "https://www.imdb.com/news/ni66167441/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.4d6ZrVMSR6iHCGvxjd7iRw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-24T13:02:00.000Z",
@@ -952,12 +1011,12 @@
  },
  {
   "date": "2026-12-24T04:00:18.000Z",
-  "cat": "Release",
+  "cat": "Promo",
   "title": "Mega Lucario Z returns for new Pokémon TCG collection in March 2027",
   "summary": "Even though Mega Lucario Z is already the face of the Flowing Fists set, the beloved Pokémon is making a comeback in a new collection in March 2027.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
@@ -969,7 +1028,7 @@
   "imageLookupAt": "2026-12-25T00:33:11.534Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
+  "url": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -3592,10 +3651,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-meets-sailor-moon-in-new-free-magical-girl-game-launching-this-december/ar-AA2jZBFc",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ogADRciCh8XTNpHjiLULDg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-21T01:26:00.194Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ogADRciCh8XTNpHjiLULDg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-20T11:40:00.000Z",
@@ -4615,6 +4674,12 @@
   "imageLookupVersion": 7,
   "url": "https://swikblog.com/pokemon-30th-celebration-etb-deal/",
   "siteUrl": "https://swikblog.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -4635,14 +4700,8 @@
   "productLookupAt": "2026-12-25T20:28:39.341Z",
   "productLookupVersion": 7,
   "productPageChecks": 2,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.lapNSZ4c3K2LIb7_THZ6qw&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.lapNSZ4c3K2LIb7_THZ6qw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T11:29:33.000Z",
@@ -4660,7 +4719,7 @@
     "alt": "Game on: 'Pokémon TCG Pocket' gets new expansion"
    }
   ],
-  "imageLookupAt": "2026-12-18T20:42:37.346Z",
+  "imageLookupAt": "2026-12-26T00:26:58.245Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/entertainment/general/game-on-pok%C3%A9mon-tcg-pocket-gets-new-expansion/vi-AA2jT7LW",
@@ -4681,9 +4740,18 @@
   "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20game%20pocket%20gets%20expansion%20mobile%20collect%20play",
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T20:42:37.346Z",
+  "productLookupAt": "2026-12-26T00:26:58.245Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Q3FkKamCve3jPMDwO9M-Dw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T09:25:00.000Z",
@@ -4692,24 +4760,53 @@
   "summary": "Georgina Rodriguez channels Pokémon nostalgia in $485 Pikachu heels, a Poke Ball sweater, and a denim miniskirt from GCDS. See the details of her latest fashion look ...",
   "source": "Yahoo",
   "publisherUrl": "https://www.yahoo.com",
-  "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/georgina-rodr-guez-embraces-her-172408063.html",
+  "sourceUrl": "https://www.hola.com/us/fashion/20261218941916/georgina-rodriguez-embraces-pokemon-pikachu-heels/",
   "imageUrls": [
    {
-    "url": "https://www.hola.com/us/fashion/20261218941916/georgina-rodriguez-embraces-pokemon-pikachu-heels/type=downsize",
+    "url": "https://s.yimg.com/lo/mysterio/api/1f01e2a854b1cf62965e8bddcf723af1041452b9c06b4641c436af914f6252a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F5d0acbb37724d254a660d87020e14381.jpg",
     "label": "ITEM IMAGE",
     "kind": "product",
-    "alt": "Georgina RodrÃ­guez at Amazon MGM Studios' \"The Man with the Bag\" World Premiere held at Alice Tully Hall on December 01, 2026 in New York, New York. (Photo by Siegfried Anthony/Va"
+    "alt": "Georgina RodrÃ­guez at Amazon MGM Studios'"
+   },
+   {
+    "url": "https://s.yimg.com/lo/mysterio/api/a071c9d553c24fd35faeab84981a98bff98eb1537aeeb5625e4eb31e2be55feb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F2217fc2067e2d5db6d05d02499825fce.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "From her oversized Poké Ball sweater to her electric-yellow Pikachu sandals, Rodríguez committed to the theme without sacrificing her signature glamorous aesthetic."
+   },
+   {
+    "url": "https://s.yimg.com/lo/mysterio/api/57f13e00d8ec74ff7b2ded4f8aeb1c7ab8d22803f207e8398085307ebea6a44d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Ffa845a5fa4afe2ea952cfc5cf95b9fa3.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The Pokémon Morso Sandals retail for $485 on the Italian fashion label's American website."
+   },
+   {
+    "url": "https://s.yimg.com/lo/mysterio/api/9b69d1e33d878622f6cef02e6c991b5eaa6631bd8cb77cde198372b76b648870/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F21f0613b2f4eb88b2a1a20af0e280149.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Georgina Rodríguez channels Pokémon nostalgia in $485 Pikachu heels, a Poké Ball sweater and a denim miniskirt from GCDS. See the details of her latest fashion look."
    }
   ],
-  "imageLookupAt": "2026-12-18T20:42:37.348Z",
+  "imageLookupAt": "2026-12-26T00:26:58.246Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/georgina-rodr-guez-embraces-her-172408063.html",
   "siteUrl": "https://www.hola.com",
   "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-18T20:42:37.348Z",
+  "productLookupAt": "2026-12-26T00:26:58.246Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.XQrLs3ck0lSmYNhwIOFDgQ&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.XQrLs3ck0lSmYNhwIOFDgQ&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T08:14:00.000Z",
@@ -4757,7 +4854,7 @@
     "alt": "star"
    }
   ],
-  "imageLookupAt": "2026-12-18T20:42:37.348Z",
+  "imageLookupAt": "2026-12-26T00:26:59.005Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://cryptonews.net/news/market/33920919/",
@@ -4779,9 +4876,17 @@
   "productSearchUrl": "https://www.gamestop.com/search/?q=Pokemon%20TCG%20coinbase%20launches%20service%20opening%20storing%20selling%20authenticated",
   "productSearchRetailer": "GameStop",
   "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-18T20:42:37.348Z",
+  "productLookupAt": "2026-12-26T00:26:59.005Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xj_3vglv4GXSHuit6WVHGw&pid=News&w=480&h=360&c=14",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-18T08:08:00.000Z",
@@ -4834,6 +4939,12 @@
   "imageLookupVersion": 7,
   "url": "https://mashable.com/life/dec-18-pokemon-tcg-pitch-black-display-box-deal",
   "siteUrl": "https://mashable.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -4853,15 +4964,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T20:28:39.557Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xm7rXOIjcoJlx1zk5uzIWQ&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xm7rXOIjcoJlx1zk5uzIWQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T08:00:00.000Z",
@@ -4951,6 +5056,12 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/the-pok%C3%A9mon-tcg-destined-rivals-elite-trainer-box-is-significantly-under-market-price-at-walmart-save-almost-15/ar-AA2jUuYQ",
   "siteUrl": "https://mashable.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -4970,15 +5081,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T20:28:39.686Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MekFrnwvC6P9fGtlVY8nCg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T07:26:00.000Z",
@@ -5204,6 +5309,12 @@
   "imageLookupVersion": 7,
   "url": "https://comicbook.com/crate/crate-deals/news/pokemon-tcg-30th-celebration-elite-trainer-box-deal-walmart/",
   "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -5223,15 +5334,9 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T20:28:40.493Z",
   "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ky5eLeh6f_11MQXm6nlw0Q&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-18T02:56:57.000Z",
@@ -5326,10 +5431,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.sheknows.com/uncategorized/articles/1235092002/where-to-find-last-minute-pokemon-gifts-2026/",
   "siteUrl": "https://www.sheknows.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T20:28:40.809Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5QGf4Q6waNfAQQ9LJJCRcQ&pid=News&w=480&h=360&c=14",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
@@ -5339,113 +5440,11 @@
   "productSearchLinks": [],
   "productSearchUrl": "",
   "productSearchRetailer": "",
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-18T01:15:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Flowing Fists Card Gets a Punchy Makeover from Fist of the North Star Legend Tetsuo Hara",
-  "summary": "A new Pokémon Trading Card Game card has been shown ahead of the Flowing Fists expansion. It is called Crasher Wake's Fervor. The art comes from Tetsuo Hara, wh ...",
-  "source": "Analytics Insight",
-  "publisherUrl": "https://www.analyticsinsight.net",
-  "sourceUrl": "https://www.analyticsinsight.net/news/pok%C3%A9mon-flowing-fists-card-gets-a-punchy-makeover-from-fist-of-the-north-star-legend-tetsuo-hara",
-  "imageUrls": [
-   {
-    "url": "https://media.assettype.com/analyticsinsight%2F2026-12-18%2F1wjgaunh%2FNew-Pokemon-TCG-Flowing-Fists-Card-Revealed-1.jpg?w=1200&auto=format%2Ccompress&fit=max",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "New Pokemon TCG Flowing Fists Card Revealed "
-   },
-   {
-    "url": "https://images.assettype.com/analyticsinsight/2024-05/392798dc-70b1-47bb-a49c-5cb6e3c0df9c/Untitled_1.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Analytics Insight "
-   }
-  ],
-  "imageLookupAt": "2026-12-25T14:59:14.551Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.analyticsinsight.net/news/pok%C3%A9mon-flowing-fists-card-gets-a-punchy-makeover-from-fist-of-the-north-star-legend-tetsuo-hara",
-  "siteUrl": "https://www.analyticsinsight.net",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20flowing%20fists%20gets%20punchy%20makeover%20fist%20north"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20flowing%20fists%20gets%20punchy%20makeover%20fist%20north"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20flowing%20fists%20gets%20punchy%20makeover%20fist%20north"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20flowing%20fists%20gets%20punchy%20makeover%20fist%20north",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T14:59:14.551Z",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-25T20:28:40.809Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.JcZ-nwUWdmvbXLESEywtmQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-18T00:43:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Coinbase Fell 79 PERCENT in 17 Months. Then It Put Pokémon Packs in Its App.",
-  "summary": "Coinbase launched Coinbase Collect on Dec. 16, 2026, selling USDC-paid digital packs of graded Pokémon cards via third-party Collector Crypt.",
-  "source": "ainvest",
-  "publisherUrl": "https://www.ainvest.com",
-  "sourceUrl": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Coinbase Fell 79 PERCENT in 17 Months. Then It Put Pokémon Packs in Its App."
-   }
-  ],
-  "imageLookupAt": "2026-12-25T14:59:14.708Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.ainvest.com/news/coinbase-fell-79-percent-in-17-months-then-it-put-pok%C3%A9mon-packs-in-its-app-2612/",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20fell%20percent%20months%20then%20launched%20collect"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20coinbase%20fell%20percent%20months%20then%20launched%20collect"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20coinbase%20fell%20percent%20months%20then%20launched%20collect"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20coinbase%20fell%20percent%20months%20then%20launched%20collect",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T14:59:14.708Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.AwKkzLge4TK8hJs79efLhA&pid=News&w=480&h=360&c=14"
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.5QGf4Q6waNfAQQ9LJJCRcQ&pid=News&w=480&h=360&c=14"
  }
 ]

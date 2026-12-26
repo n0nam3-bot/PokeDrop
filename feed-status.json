@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 59,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Deals",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 10,
+      "pagesChecked": 5,
       "itemsWithImages": 113,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 68,
-      "productSearchLinksAvailable": 68,
-      "productPagesMissing": 52,
+      "retailerSearchFallbacks": 67,
+      "productSearchLinksAvailable": 67,
+      "productPagesMissing": 53,
       "productDetailPagesChecked": 9,
       "imageErrors": 0,
       "search": {
-        "requests": 35,
-        "successfulQueries": 35,
-        "resultLinks": 313,
+        "requests": 18,
+        "successfulQueries": 18,
+        "resultLinks": 151,
         "errors": 0,
-        "bingRequests": 35,
+        "bingRequests": 18,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 171,
-    "uniqueLeads": 118,
+    "searchResults": 173,
+    "uniqueLeads": 120,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -107,7 +107,7 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 10
+        "results": 12
       },
       {
         "name": "Target giveaways",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 109,
+    "rejectedLeads": 111,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 12,
@@ -165,21 +165,21 @@
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 109,
+      "rejectedFalsePositives": 111,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 39,
-        "successfulQueries": 39,
-        "resultLinks": 353,
+        "requests": 18,
+        "successfulQueries": 18,
+        "resultLinks": 151,
         "errors": 0,
-        "bingRequests": 39,
+        "bingRequests": 18,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-25T20:28:48.166Z",
+    "checkedAt": "2026-12-26T00:27:05.919Z",
     "sources": [
       "TCG Drop Radar"
     ],
