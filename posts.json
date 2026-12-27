@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-26T14:03:00.000Z",
+  "cat": "Promo",
+  "title": "Jackpot Arena Promo Code ROTORIPS: Deposit $5, Get $5 for 12/26",
+  "summary": "Packs start at $1, and the Jackpot Arena promo code ROTORIPS bonus turns a $5 deposit into $10 to spend. On every tier, the minimum card value sits below the pack price, so a rip can return less than ...",
+  "source": "RotoWire",
+  "publisherUrl": "https://www.rotowire.com",
+  "sourceUrl": "https://www.rotowire.com/news/jackpot-arena-promo-code-rotorips-deposit-5-get-5-for-12-26-153922",
+  "imageUrls": [
+   {
+    "url": "https://res.cloudinary.com/rotowire/image/upload/ar_16:7,c_fill,dpr_auto,f_auto,g_auto:custom_no_override,q_auto,w_auto/m8zqzt7nd6xhsqst4qnx.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Jackpot Arena Promo Code ROTORIPS: Deposit $5, Get $5 for 12/26"
+   },
+   {
+    "url": "https://assets.rotowire.com/images/photos/blake-weishaar.png",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Author Image"
+   },
+   {
+    "url": "https://assets.rotowire.com/images/rebrand-assets/helpline-ma.svg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The MA Problem Gambling Helpline"
+   },
+   {
+    "url": "https://assets.rotowire.com/images/rebrand-assets/gamesense.svg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Gamesense"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T02:12:34.803Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.rotowire.com/news/jackpot-arena-promo-code-rotorips-deposit-5-get-5-for-12-26-153922",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.EUofBB_Nco0lTheGZ6Iw4w&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.rotowire.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-27T02:12:34.803Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-26T12:40:00.000Z",
   "cat": "Release",
   "title": "Pokémon's 30th Anniversary Celebrations Get a Musical Finale With Special New Year's Eve Performance",
@@ -51,17 +106,82 @@
   "url": "https://essential-japan.com/news/pokemons-30th-anniversary-celebrations-get-a-musical-finale-with-special-new-years-eve-performance/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.JKzhHk3o4NT-UJ436OlbWA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://essential-japan.com",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-26T22:36:31.591Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-26T11:48:00.000Z",
+  "cat": "Deals",
+  "title": "From playground to portfolio: Inside Korea's Pokémon card frenzy",
+  "summary": "At a trading card shop near Gangnam Station in southern Seoul, a rectangle of cardboard featuring Pikachu dressed as Super Mario carries a price tag of 48 milli ...",
+  "source": "The Korea Herald",
+  "publisherUrl": "https://www.koreaherald.com",
+  "sourceUrl": "https://www.koreaherald.com/article/10980775",
+  "imageUrls": [
+   {
+    "url": "https://wimg.heraldcorp.com/svc/user/a9b6b28b-c375-4fda-a707-5d5f9f88a2a8.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Jung Min-kyung"
+   },
+   {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261221.1367f58cfbe542779d835d0e6aa36d9e_P1.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A customer looks at Pokemon trading cards on display at Card Nova TCG in southern Seoul on Sunday. (Jung Min-kyung/The Korea Herald)"
+   },
+   {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261221.4d3a52749b214f7cbf8720d858071c59_P1.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Some of the most expensive Pokemon trading cards that are on display at Card Nova TCG in southern Seoul on Sunday (Jung Min-kyung/The Korea Herald)"
+   },
+   {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261221.30c02a94c31949ac953a92dae4898f1d_P1.jpeg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Momo of Twice shows off her Suicune ex Pokemon card, released in Japan in 2003, in an Instagram post on July 24. (Momo's Instagram)"
+   },
+   {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261221.b728212e5e594ae8aeeada25ad2941ba_P1.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "TCG24, a newly opened unstaffed 24-hour self-service trading card shop, in Seoul's Itaewon neighborhood on Sunday (Jung Min-kyung/The Korea Herald)"
+   },
+   {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261221.b728212e5e594ae8aeeada25ad2941ba_R.jpg?type=h&h=240",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "From playground to portfolio: Inside Korea's Pokemon card frenzy"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T02:12:34.804Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.koreaherald.com/article/10980775",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qeh47JHPcqoXcNe5pCIqgg&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.koreaherald.com",
   "productUrl": "",
   "productRetailer": "",
   "productName": "",
   "productPrice": "",
   "productAvailability": "",
   "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-26T22:36:31.591Z",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20playground%20portfolio%20inside%20korea%20frenzy%20near%20gangnam"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20playground%20portfolio%20inside%20korea%20frenzy%20near%20gangnam"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20playground%20portfolio%20inside%20korea%20frenzy%20near%20gangnam",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-27T02:12:34.804Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -139,6 +259,210 @@
   "productLookupVersion": 7
  },
  {
+  "date": "2026-12-26T10:20:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon TCG Collectors Are Paying Over $20,000 for One Classic Set, and Prices Are Still Climbing",
+  "summary": "If you have any cards from the Dragons Exalted set from the Pokémon TCG from 2012, you might be a very happy (and rich) collector right about now!",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/pokemon-tcg-collectors-are-paying-over-20000-for-one-classic-set-and-prices-are-still-climbing/",
+  "imageUrls": [
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/pokemon-tcg-dragons-exalted-cards.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG item"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/pokemon-tcg-dragons-exalted-rayquaza-mew-ex.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG item"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Aurora-Monster-Scenes.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "This Morbid Model Kit Became a Controversial Collector’s Item For a Truly Shocking Reason"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/p043h3jf.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "This Watchmen Hardcover Was Never Meant to Be Sold, Making It a Holy Grail for Collectors"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Star-Wars-Droids-The-Adventures-of-R2-D2-and-C-3PO.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Star Wars Collectors Have Spent Years Hunting Down These Forgotten Kenner Figures, and Now They’re All in One Lot"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Glaceon-Pokemon-TCG-Pocket-Art.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Walk In a Winter Wonderland with the 5 Most Valuable Glaceon Pokémon Cards Ever"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T02:12:34.805Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/pokemon-tcg-collectors-are-paying-over-20000-for-one-classic-set-and-prices-are-still-climbing/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.x5P_zr8fhw7Ehtz6fkwzhw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20collectors%20paying%20over%20classic%20prices%20still%20climbing"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20collectors%20paying%20over%20classic%20prices%20still%20climbing"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20collectors%20paying%20over%20classic%20prices%20still%20climbing"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20collectors%20paying%20over%20classic%20prices%20still%20climbing",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-27T02:12:34.805Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-26T09:58:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+  "summary": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic ...",
+  "source": "Kotaku",
+  "publisherUrl": "https://kotaku.com",
+  "sourceUrl": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+  "imageUrls": [
+   {
+    "url": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemonsmile"
+   },
+   {
+    "url": "https://kotaku.com/app/uploads/2026/11/pokemonchristmas.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemonchristmas"
+   },
+   {
+    "url": "https://kotaku.com/app/uploads/2026/12/pokemonsmile-160x160.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemonsmile"
+   },
+   {
+    "url": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-160x160.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch W"
+   },
+   {
+    "url": "https://kotaku.com/app/uploads/2026/11/05-Apple-AirPods-Max-2-Wireless-Over-Ear-Headphones.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "05 Apple AirPods Max 2 Wireless Over Ear Headphones"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T02:12:34.805Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.8g4UuHhcqOv7uz6Yj8POZw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://kotaku.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20allows%20patients%20trade%20root%20canals%20david"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20allows%20patients%20trade%20root%20canals%20david"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20dentist%20allows%20patients%20trade%20root%20canals%20david"
+   }
+  ],
+  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20allows%20patients%20trade%20root%20canals%20david",
+  "productSearchRetailer": "Amazon",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-27T02:12:34.805Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-26T09:47:02.000Z",
+  "cat": "Release",
+  "title": "'I'm collecting them like Pokémon cards': Woman buys Ford. Then she gets a troubling notice. Then another one",
+  "summary": "A Ford Bronco Sport owner says repeated recalls and unresolved problems, including a failed turbocharger and remote-start issues, have left her frustrated and worried about a recall involving ...",
+  "source": "Buzznews on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/i-m-collecting-them-like-pok%C3%A9mon-cards-woman-buys-ford-then-she-gets-a-troubling-notice-then-another-one/ar-AA2knDzq",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.zGhNwqk1_C6QcgHSe6M9lA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "'I'm collecting them like Pokémon cards': Woman buys Ford. Then she gets a troubling notice. Then another one"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T02:12:35.364Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/i-m-collecting-them-like-pok%C3%A9mon-cards-woman-buys-ford-then-she-gets-a-troubling-notice-then-another-one/ar-AA2knDzq",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.zGhNwqk1_C6QcgHSe6M9lA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20collecting%20them%20like%20woman%20buys%20ford%20then"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20collecting%20them%20like%20woman%20buys%20ford%20then"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20collecting%20them%20like%20woman%20buys%20ford%20then"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20collecting%20them%20like%20woman%20buys%20ford%20then",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-27T02:12:35.364Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-26T07:00:00.000Z",
   "cat": "Promo",
   "title": "How to Get All Three Light-Up Relay Promo Cards in Pokémon TCG Pocket by January 27, 2027",
@@ -200,7 +524,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/health/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-tooth-extractions-fillings-as-collector-s-market-booms/ar-AA2kmTwW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -219,7 +542,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T18:37:04.490Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-26T05:22:41.000Z",
@@ -527,7 +851,7 @@
   "summary": "The Pokémon Trading Card Game has had some heavy hitters this year, with some fantastic chase cards becoming the most valuable finds of 2026.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
@@ -539,7 +863,7 @@
   "imageLookupAt": "2026-12-26T13:37:14.860Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "url": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -803,11 +1127,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-winds-and-waves-7-new-gen-10-monsters-leaked/ar-AA2klitj",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.gQ2VkNsIMU_CNdDVBHdQbQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.gQ2VkNsIMU_CNdDVBHdQbQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T06:00:00.000Z",
@@ -1165,6 +1489,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/news/other/us-costco-turns-into-a-battleground-as-crowds-scramble-for-limited-edition-pokemon-cards-this-christmas-watch/ar-AA2kjenG",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "Costco",
@@ -1183,8 +1508,7 @@
   "productSearchRetailer": "Costco",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T14:59:13.780Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.d6hxky8cgeUzPg_tFR7AaA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-25T00:56:00.000Z",
@@ -1910,12 +2234,12 @@
  },
  {
   "date": "2026-12-24T04:00:18.000Z",
-  "cat": "Release",
+  "cat": "Promo",
   "title": "Mega Lucario Z returns for new Pokémon TCG collection in March 2027",
   "summary": "Even though Mega Lucario Z is already the face of the Flowing Fists set, the beloved Pokémon is making a comeback in a new collection in March 2027.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-ca/gaming/the-pokemon-company/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
+  "sourceUrl": "https://www.msn.com/en-ca/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
@@ -1927,7 +2251,8 @@
   "imageLookupAt": "2026-12-25T00:33:11.534Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
+  "url": "https://www.msn.com/en-ca/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2kidEV",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iEXPAsb1mzDhRSlZQ792KA&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1946,8 +2271,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T00:33:11.534Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.iEXPAsb1mzDhRSlZQ792KA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-24T04:00:00.000Z",
@@ -2852,11 +3176,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://sportshandle.com/herorips-promo-code-free-pokemon-pack-sell-back-rules-and-state-list/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.-rkY7ROx-H0r4nV_H92ovQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://sportshandle.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-23T20:25:06.000Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.-rkY7ROx-H0r4nV_H92ovQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-23T06:38:00.000Z",
@@ -3213,7 +3537,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.al.com/card-rips/2026/12/best-pokemon-cards-2026-30th-celebration-hits-and-mega-sir-chase-cards.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.236albrwe4JflRWqx08z3w&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3232,7 +3555,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:06.001Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.236albrwe4JflRWqx08z3w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-23T04:10:00.000Z",
@@ -3591,7 +3915,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.ign.com/articles/best-deals-for-december-22-2026",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -3610,7 +3933,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-22T20:29:33.217Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.uCZ5TNCljBlXcmyVP552lQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-22T08:00:00.000Z",
@@ -4777,216 +5101,5 @@
   "productLookupAt": "2026-12-21T17:30:42.178Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.2kFiJlRDzN0nlvQ6Pe6fuA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-21T02:09:22.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon: Sapphire version",
-  "summary": "Nintendo's gaggle of critters return in this wonderful GBA follow-up to the immense Game Boy blockbuster.",
-  "source": "IGN on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/pokemon-sapphire-version/ar-AA2k4kvd",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-22T14:28:15.216Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/pokemon-sapphire-version/ar-AA2k4kvd",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-22T14:28:15.216Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": ""
- },
- {
-  "date": "2026-12-21T01:39:46.000Z",
-  "cat": "Release",
-  "title": "New Pokémon TCG Flowing Fists Card Revealed",
-  "summary": "New Pokémon TCG Flowing Fists Card Revealed KeenGamer",
-  "source": "KeenGamer",
-  "publisherUrl": "https://www.keengamer.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWVZVnBsME5OWWpXNk01Y3NTSlBHTUIwaVlMelRabHlSdTR4NzJ4cWhoUkUxZ0tMenFRR213anRUaTlsd052TzVBWi1acHUyaGFVbE51aXBIcFc5YU9oNWozb0lmNUhtUWNOdjNJN1hIUXMzYk5RVVZmYzlZaHVsZUJpVEUwSmY5SFJqRw?oc=5",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/735049_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "Flowing Fists Pokémon Center Elite Trainer Box (Exclusive)"
-   }
-  ],
-  "imageLookupAt": "2026-12-26T22:36:38.947Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWVZVnBsME5OWWpXNk01Y3NTSlBHTUIwaVlMelRabHlSdTR4NzJ4cWhoUkUxZ0tMenFRR213anRUaTlsd052TzVBWi1acHUyaGFVbE51aXBIcFc5YU9oNWozb0lmNUhtUWNOdjNJN1hIUXMzYk5RVVZmYzlZaHVsZUJpVEUwSmY5SFJqRw?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20flowing%20fists%20keengamer"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20flowing%20fists%20keengamer"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20flowing%20fists%20keengamer"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20flowing%20fists%20keengamer",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-26T22:36:38.947Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-21T01:39:00.000Z",
-  "cat": "Deals",
-  "title": "Why Is a 50 Pokémon Christmas Present Selling for 82 on eBay?",
-  "summary": "When the shelf is empty, buyers go to the marketplace, and the marketplace prices things at whatever the last buyer was willing to pay.",
-  "source": "Techloy",
-  "publisherUrl": "https://www.techloy.com",
-  "sourceUrl": "https://www.techloy.com/why-is-a-50-pokemon-christmas-present-selling-for-82-on-ebay/",
-  "imageUrls": [
-   {
-    "url": "https://images.unsplash.com/photo-1729860648269-0959ae8a7b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGViYXl8ZW58MHx8fHwxNzk3ODQzNjUxfDA&ixlib=rb-4.1.0&q=80&w=2800",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Why Is a £50 Pokémon Christmas Present Selling for £82 on eBay? Post image"
-   },
-   {
-    "url": "https://storage.ghost.io/c/c1/a6/c1a6d111-d951-41ad-a392-c1e841210b93/content/images/size/w1600/2026/12/Best-Job-Platforms-of-2026.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "6 Online Platforms Techloy Team Recommend for Career Growth in 2027, From LinkedIn to Reddit Post feature image"
-   }
-  ],
-  "imageLookupAt": "2026-12-21T17:30:41.432Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.techloy.com/why-is-a-50-pokemon-christmas-present-selling-for-82-on-ebay/",
-  "siteUrl": "https://www.techloy.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-21T17:30:41.432Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qIy8WRId61aVyQgnu6921Q&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-20T23:50:18.000Z",
-  "cat": "Promo",
-  "title": "Pokémon Day 2027 Collection: Stamped Pikachu Promo, 3 Packs and a January 29 Release",
-  "summary": "Pokémon Day 2027 Collection: Stamped Pikachu Promo, 3 Packs and a January 29 Release stupidDOPE",
-  "source": "stupidDOPE",
-  "publisherUrl": "https://stupiddope.com",
-  "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2lWcTluUmM0UXlMQk5WOHlRck16TnNBMzE1LTFyMkxqQWhGVmFqemFJMlBmeE9rQXd4dFlNbThZek9sdWRnbDBsZXdta0MxSFgzVzM4N0w4QnBQdlNvenRtNVY4S1lxaDRsUTVURjNPVXUyZDBSV0lVbThsQ0Jpa3hPT0JZRm10QVpKbjh3a3cwejFXeVhhMTdVek1WNDJmSkxPX21FUVRBSFYzVUtnY0R4SVY?oc=5",
-  "imageUrls": [],
-  "imageLookupAt": "2026-12-26T22:36:40.441Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2lWcTluUmM0UXlMQk5WOHlRck16TnNBMzE1LTFyMkxqQWhGVmFqemFJMlBmeE9rQXd4dFlNbThZek9sdWRnbDBsZXdta0MxSFgzVzM4N0w4QnBQdlNvenRtNVY4S1lxaDRsUTVURjNPVXUyZDBSV0lVbThsQ0Jpa3hPT0JZRm10QVpKbjh3a3cwejFXeVhhMTdVek1WNDJmSkxPX21FUVRBSFYzVUtnY0R4SVY?oc=5",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-26T22:36:40.441Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-20T23:40:00.000Z",
-  "cat": "Deals",
-  "title": "Record-breaking Charizard Pokémon card sells for a staggering $96,000",
-  "summary": "A holographic Charizard from 2000's Base Set 2 sold for a record-setting $96,000 as part of Fanatics Collect's most recent weekly auction on Dec. 21. The card, which received a Gem Mint 10 grade from ...",
-  "source": "Polygon",
-  "publisherUrl": "https://www.polygon.com",
-  "sourceUrl": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/",
-  "imageUrls": [
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/charizard-pokemon-anime.avif?&fit=crop&w=1600&h=900",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Charizard Pokemon Anime Screenshot"
-   },
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/charizard-base-set-2-pok-mon-tcg-card.jpg?q=49&fit=crop&w=825&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Charizard Base Set 2 Pokémon TCG Card"
-   },
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/paul.JPG?q=49&fit=crop&w=120&h=80&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Logan Paul holds a perfectly graded CoroCoro magazine during a Pokemon livestream."
-   },
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13481761/anna_and_the_apocalypse_AATA_6_Ella_Hunt_Anna_hasnt_spotted_the_zombie_apocalypse_happening_behind_her_yet_in_Turning_My_Life_Around_rgb.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "a dark-haired woman standing in a suit with a gray overcoat on a street in Anna and the Apocalypse"
-   }
-  ],
-  "imageLookupAt": "2026-12-21T23:59:29.912Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.polygon.com/pokemon-tcg-base-set-2-charizard-record-auction-sale/",
-  "siteUrl": "https://www.polygon.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Pokémon Center",
-    "url": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base"
-   }
-  ],
-  "productSearchUrl": "https://www.pokemoncenter.com/search?q=Pokemon%20TCG%20record%20breaking%20charizard%20sells%20staggering%20holographic%20base",
-  "productSearchRetailer": "Pokémon Center",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-21T23:59:29.912Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.jVT-XpxrRqFqnskTMdrksQ&pid=News&w=480&h=360&c=14"
  }
 ]

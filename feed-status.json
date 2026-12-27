@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 59,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Deals",
@@ -34,29 +34,29 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 8,
-      "itemsWithImages": 96,
+      "pagesChecked": 5,
+      "itemsWithImages": 101,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 59,
-      "productSearchLinksAvailable": 59,
-      "productPagesMissing": 61,
+      "retailerSearchFallbacks": 61,
+      "productSearchLinksAvailable": 61,
+      "productPagesMissing": 59,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 37,
-        "successfulQueries": 35,
-        "resultLinks": 298,
+        "requests": 15,
+        "successfulQueries": 15,
+        "resultLinks": 140,
         "errors": 0,
-        "bingRequests": 36,
-        "duckDuckGoRequests": 1
+        "bingRequests": 15,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 123,
+    "searchResults": 172,
+    "uniqueLeads": 122,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 6
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -107,7 +107,7 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 12
+        "results": 10
       },
       {
         "name": "Target giveaways",
@@ -117,12 +117,12 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
@@ -157,7 +157,7 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 114,
+    "rejectedLeads": 113,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 12,
@@ -165,21 +165,21 @@
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 114,
+      "rejectedFalsePositives": 113,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 37,
-        "successfulQueries": 35,
-        "resultLinks": 298,
+        "requests": 15,
+        "successfulQueries": 15,
+        "resultLinks": 140,
         "errors": 0,
-        "bingRequests": 36,
-        "duckDuckGoRequests": 1
+        "bingRequests": 15,
+        "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-26T22:36:51.547Z",
+    "checkedAt": "2026-12-27T02:12:40.381Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 6,
     "withImage": 5,
-    "newsImagesAdded": 3
+    "newsImagesAdded": 0
   }
 }
