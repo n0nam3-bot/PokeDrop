@@ -73,7 +73,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pokemon-winds-and-waves-gameplay-footage-and-screenshots-leaked/ar-AA2kqyy7",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.RWiQCnQaCMVAKo8pe5VpoA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -86,6 +85,94 @@
   "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-27T16:27:16.487Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RWiQCnQaCMVAKo8pe5VpoA&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-27T07:31:27.000Z",
+  "cat": "Release",
+  "title": "Pokémon nostalgia with Mashed's drunk debate",
+  "summary": "The Mashed team looks back at Pokémon trading cards, battle music, Pokémon Snap and the early games. They also joke about odd Pokémon names and how many species the series has accumulated.",
+  "source": "mashed on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-nostalgia-with-mashed-s-drunk-debate/vi-AA2kqDmo",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.JxQlED-agWkxKv6mbHwTCA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon nostalgia with Mashed's drunk debate"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T20:52:50.291Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-nostalgia-with-mashed-s-drunk-debate/vi-AA2kqDmo",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.JxQlED-agWkxKv6mbHwTCA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20nostalgia%20mashed%20drunk%20debate%20team%20looks%20battle"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20nostalgia%20mashed%20drunk%20debate%20team%20looks%20battle"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20nostalgia%20mashed%20drunk%20debate%20team%20looks%20battle"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20nostalgia%20mashed%20drunk%20debate%20team%20looks%20battle",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-27T20:52:50.291Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-27T06:35:11.000Z",
+  "cat": "Restock",
+  "title": "Pokémon brings back 3 fan favorites with new plush releases coming January 9",
+  "summary": "Three fan favorite Pokémon are returning in January 2027 as part of a series of new releases that will be available at Pokémon Centers.",
+  "source": "Comic Book Resources on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-brings-back-3-fan-favorites-with-new-plush-releases-coming-january-9/ar-AA2kqBkk",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.R_KCBRM2Odl2gG2hveouTQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon brings back 3 fan favorites with new plush releases coming January 9"
+   }
+  ],
+  "imageLookupAt": "2026-12-27T20:52:50.292Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-brings-back-3-fan-favorites-with-new-plush-releases-coming-january-9/ar-AA2kqBkk",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.R_KCBRM2Odl2gG2hveouTQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-27T20:52:50.292Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
@@ -111,13 +198,6 @@
   "imageLookupVersion": 7,
   "url": "https://finance.yahoo.com/small-business/articles/sold-pok-mon-cards-kid-143005039.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.dQWpqIo8NtWpD4ZMpGFYfw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -136,9 +216,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:16.488Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T06:16:00.000Z",
@@ -168,12 +246,6 @@
   "url": "https://www.mirror.co.uk/lifestyle/pokemon-fan-finds-card-20-38001859",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.UpN4-NUtuJH_a4zY9woeVQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.mirror.co.uk",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -192,9 +264,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:16.489Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T05:37:12.000Z",
@@ -217,13 +287,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/late-night-yard-sale-pok%C3%A9mon-cards/vi-AA2kpTk9",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.vZ7uckGz77pwtlWXVM6LSQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -242,9 +305,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:16.490Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T05:30:00.000Z",
@@ -268,12 +329,6 @@
   "url": "https://geeksandgamers.com/dentist-lets-patients-use-pokemon-tcg-cards-to-pay-for-dental-care/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.qqTXlLFHXr2s06EYecXAnQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://geeksandgamers.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -292,9 +347,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:17.163Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T05:28:00.000Z",
@@ -348,12 +401,6 @@
   "url": "https://gamerant.com/pokemon-tcg-cards-dental-payment/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.OZvVaAEkXVyW1ClULXvIkA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -372,9 +419,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:17.336Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T05:26:26.000Z",
@@ -396,7 +441,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/news/other/watch-how-an-ebay-pok%C3%A9mon-mystery-box-opens/vi-AA2kpGZg",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.sRjtBJJxxOa_o3vTK_Y1TA&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -411,7 +455,8 @@
   "productLookupAt": "2026-12-27T16:27:17.389Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.sRjtBJJxxOa_o3vTK_Y1TA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-27T02:43:00.000Z",
@@ -441,12 +486,6 @@
   "url": "https://www.indiatoday.in/trending-news/story/mexican-dentist-lets-patients-pay-for-dental-treatment-with-pokemon-cards-3069476-2026-12-27",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.BBnZv_Rk3WxhyY6Rj8bmiQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.indiatoday.in",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -465,9 +504,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:17.547Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T02:15:00.000Z",
@@ -521,12 +558,6 @@
   "url": "https://warwick.nub.news/news/local-news/kids-must-know-value-for-money-the-teenage-businessman-running-warwicks-new-pokemon-shop-319512",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.Zr3fy6gTRWpKr-eHt7PlMA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://warwick.nub.news",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -541,9 +572,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:18.113Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T01:53:00.000Z",
@@ -597,12 +626,6 @@
   "url": "https://www.moneycontrol.com/news/trends/you-need-to-ensure-there-s-a-profit-margin-dentist-accepts-pok-mon-cards-as-payment-for-dental-treatments-14111903.html",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.uf3oFJDxGV7rXPqvCw6NMQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.moneycontrol.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -621,9 +644,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:18.150Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T01:48:00.000Z",
@@ -1019,12 +1040,6 @@
   "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.8g4UuHhcqOv7uz6Yj8POZw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://kotaku.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -1043,9 +1058,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:18.350Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-26T12:05:00.000Z",
@@ -1369,7 +1382,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/health/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-tooth-extractions-fillings-as-collector-s-market-booms/ar-AA2kmTwW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1388,7 +1400,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T18:37:04.490Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-26T05:22:41.000Z",
@@ -1685,7 +1698,7 @@
   "summary": "The Pokémon Trading Card Game has had some heavy hitters this year, with some fantastic chase cards becoming the most valuable finds of 2026.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "sourceUrl": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
@@ -1697,7 +1710,7 @@
   "imageLookupAt": "2026-12-26T13:37:14.860Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "url": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -3497,10 +3510,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/news/other/pok%C3%A9mon-gen-4-starter-redesigns-shown-off-in-latest-merch-collection/ar-AA2kgVzm",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.lnHv9B8-AEP40l2wBGwkVg&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T07:21:01.420Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.lnHv9B8-AEP40l2wBGwkVg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-23T17:58:31.000Z",
@@ -5295,88 +5308,5 @@
   "productLookupAt": "2026-12-22T14:28:14.121Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-22T00:45:07.000Z",
-  "cat": "Release",
-  "title": "Sylveon terastal gathering Chinese Pokémon TCG box unboxing",
-  "summary": "Unbox the Sylveon Terastal Gathering Chinese Pokémon TCG box and discover its collectible contents in this Pokémon card opening. PokémonTCG Sylveon TradingCardUnboxing ...",
-  "source": "Elyxirine on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/sylveon-terastal-gathering-chinese-pok%C3%A9mon-tcg-box-unboxing/vi-AA2k70pg",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.ZBmlYnxOxtWdRZNRuQndLQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Sylveon terastal gathering Chinese Pokémon TCG box unboxing"
-   }
-  ],
-  "imageLookupAt": "2026-12-22T14:28:14.122Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/sylveon-terastal-gathering-chinese-pok%C3%A9mon-tcg-box-unboxing/vi-AA2k70pg",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sylveon%20terastal%20gathering%20chinese%20unboxing%20unbox%20discover"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20sylveon%20terastal%20gathering%20chinese%20unboxing%20unbox%20discover"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20sylveon%20terastal%20gathering%20chinese%20unboxing%20unbox%20discover"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20sylveon%20terastal%20gathering%20chinese%20unboxing%20unbox%20discover",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-22T14:28:14.122Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZBmlYnxOxtWdRZNRuQndLQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-22T00:00:18.000Z",
-  "cat": "Restock",
-  "title": "Pokémon TCG confirms new Mega Evolution collection for March 2027",
-  "summary": "The Pokémon Trading Card Game has confirmed a new collection for Mega Evolution will arrive in March 2027, unveiling the products already.",
-  "source": "Screen Rant on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-tcg-confirms-new-mega-evolution-collection-for-march-2027/ar-AA2k8Xq0",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.JbnmcxD_j9XEPlFYd31lAw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Tcg Confirms New Mega Evolution Collection For March 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-22T14:28:15.490Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-tcg-confirms-new-mega-evolution-collection-for-march-2027/ar-AA2k8Xq0",
-  "siteUrl": "https://www.imdb.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20confirms%20mega%20evolution%20gamehas%20confirmed%20another%20arrives",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-22T14:28:15.490Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xVDkMFzBfL9HsbOt8OK8rg&pid=News&w=480&h=360&c=14"
  }
 ]

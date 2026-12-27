@@ -37,7 +37,7 @@
   "status": "Closed",
   "statusNote": "Closed Mon, Dec 21, 6:00 PM ET.",
   "statusDate": "2026-12-21T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
+  "lastVerifiedAt": "2026-12-27T20:52:59.902Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Dec 16, 10:00 PM ET.",
   "statusDate": "2026-12-17T03:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
+  "lastVerifiedAt": "2026-12-27T20:52:59.902Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +110,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
+  "lastVerifiedAt": "2026-12-27T20:52:59.902Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
+  "lastVerifiedAt": "2026-12-27T20:52:59.902Z"
  },
  {
   "origin": "drop-feed",
@@ -190,46 +190,6 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
- },
- {
-  "origin": "drop-feed",
-  "id": "drop-walmart-pokemon-drawing-today-5-6pm-et-30th",
-  "title": "Walmart Pokémon drawing today 5-6pm ET - 30th Celebration UPCs and more",
-  "date": "2026-11-12T17:00:00.000Z",
-  "url": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-today-5-6pm-et-30th/",
-  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-today-5-6pm-et-30th/",
-  "source": "TCG Drop Radar",
-  "siteName": "TCG Drop Radar",
-  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-today-5-6pm-et-30th/",
-  "store": "Walmart",
-  "retailer": "Walmart",
-  "summary": "Free to enter for one hour. Figure, Poster, and Knock Out collections too. Watch Target Friday morning.",
-  "prize": "30th Celebration Ultra-Premium Collection [Day]",
-  "startDate": "2026-11-12T22:00:00.000Z",
-  "endDate": "2026-11-12T23:00:00.000Z",
-  "hint": "",
-  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
-  "entryLinkLabel": "Open the Walmart drawing page",
-  "entryLookupStatus": "alert-feed",
-  "entrySearchUrl": "",
-  "productUrl": "",
-  "productRetailer": "Walmart",
-  "productName": "30th Celebration Ultra-Premium Collection [Day]",
-  "productSearchUrl": "https://www.walmart.com/search?q=30th%20Celebration%20Ultra-Premium%20Collection%20%5BDay%5D",
-  "productSearchRetailer": "Walmart",
-  "imageUrls": [
-   {
-    "url": "https://tcgplayer-cdn.tcgplayer.com/product/704190_200w.jpg",
-    "label": "PRODUCT IMAGE",
-    "kind": "product",
-    "alt": "30th Celebration Ultra-Premium Collection [Day]"
-   }
-  ],
-  "imageType": "prize",
-  "status": "Closed",
-  "statusNote": "Closed Thu, Nov 12, 6:00 PM ET.",
-  "statusDate": "2026-11-12T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-27T16:27:23.838Z"
+  "lastVerifiedAt": "2026-12-27T20:52:59.902Z"
  }
 ]
