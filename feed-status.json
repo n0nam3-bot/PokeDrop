@@ -4,12 +4,12 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 59,
+    "searchResults": 60,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Deals",
@@ -35,19 +35,19 @@
     "itemImageDiscovery": {
       "version": 7,
       "pagesChecked": 5,
-      "itemsWithImages": 101,
+      "itemsWithImages": 102,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 61,
-      "productSearchLinksAvailable": 61,
-      "productPagesMissing": 59,
+      "retailerSearchFallbacks": 62,
+      "productSearchLinksAvailable": 62,
+      "productPagesMissing": 58,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 15,
-        "successfulQueries": 15,
-        "resultLinks": 140,
+        "requests": 22,
+        "successfulQueries": 22,
+        "resultLinks": 201,
         "errors": 0,
-        "bingRequests": 15,
+        "bingRequests": 22,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 172,
-    "uniqueLeads": 122,
+    "searchResults": 189,
+    "uniqueLeads": 132,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 20,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 6
+        "results": 0
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -112,12 +112,12 @@
       {
         "name": "Target giveaways",
         "ok": true,
-        "results": 11
+        "results": 19
       },
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 9
+        "results": 20
       },
       {
         "name": "GameStop giveaways",
@@ -132,12 +132,12 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 11
+        "results": 4
       },
       {
         "name": "Pokémon Center lotteries",
         "ok": true,
-        "results": 11
+        "results": 22
       },
       {
         "name": "Local card shop contests",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 9,
-    "qualifiedLeads": 9,
+    "entrySearchFallbacks": 19,
+    "qualifiedLeads": 19,
     "rejectedLeads": 113,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
-      "prizeDetailsFound": 0,
+      "publisherPagesChecked": 20,
+      "prizeDetailsFound": 2,
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
       "rejectedFalsePositives": 113,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 15,
-        "successfulQueries": 15,
-        "resultLinks": 140,
+        "requests": 70,
+        "successfulQueries": 70,
+        "resultLinks": 677,
         "errors": 0,
-        "bingRequests": 15,
+        "bingRequests": 70,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-27T02:12:40.381Z",
+    "checkedAt": "2026-12-27T09:10:16.011Z",
     "sources": [
       "TCG Drop Radar"
     ],
