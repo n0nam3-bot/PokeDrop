@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 60,
+    "searchResults": 55,
     "sources": [
       {
         "name": "Restock",
@@ -14,7 +14,7 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Rare Drop",
@@ -24,12 +24,12 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 12
+        "results": 10
       },
       {
         "name": "Promo",
         "ok": true,
-        "results": 12
+        "results": 10
       }
     ],
     "itemImageDiscovery": {
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 10,
-        "successfulQueries": 10,
-        "resultLinks": 88,
+        "requests": 8,
+        "successfulQueries": 8,
+        "resultLinks": 68,
         "errors": 0,
-        "bingRequests": 10,
+        "bingRequests": 8,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 169,
-    "uniqueLeads": 122,
+    "searchResults": 168,
+    "uniqueLeads": 125,
     "savedLeads": 5,
     "directEntryLinksFound": 5,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 11,
+    "entryLookupsThisRun": 12,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Pokémon card raffles",
@@ -122,7 +122,7 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 8
+        "results": 9
       },
       {
         "name": "Best Buy giveaways",
@@ -132,7 +132,7 @@
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Pokémon Center lotteries",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 9,
     "qualifiedLeads": 9,
-    "rejectedLeads": 113,
+    "rejectedLeads": 116,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 11,
+      "publisherPagesChecked": 12,
       "prizeDetailsFound": 0,
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 113,
+      "rejectedFalsePositives": 116,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 10,
-        "successfulQueries": 10,
-        "resultLinks": 88,
+        "requests": 8,
+        "successfulQueries": 8,
+        "resultLinks": 68,
         "errors": 0,
-        "bingRequests": 10,
+        "bingRequests": 8,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-27T20:52:59.902Z",
+    "checkedAt": "2026-12-28T00:32:06.925Z",
     "sources": [
       "TCG Drop Radar"
     ],

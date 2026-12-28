@@ -1,5 +1,92 @@
 [
  {
+  "date": "2026-12-27T15:53:00.000Z",
+  "cat": "Rare Drop",
+  "title": "N.E.W. Card Show brings collectors, traders, and vendors for everything from Pokémon to football",
+  "summary": "Organizer Jesse Schaetz says this was the best turnout he's seen so far and hopes the event keeps growing in the future.",
+  "source": "WBAY",
+  "publisherUrl": "https://www.wbay.com",
+  "sourceUrl": "https://www.wbay.com/2026/12/27/new-card-show-brings-collectors-traders-vendors-everything-pokmon-football/",
+  "imageUrls": [
+   {
+    "url": "https://gray-wbay-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-27-2026%2Ft_454ec095a9e64c8d994977ddeb174e17_name_file_1280x720_2000_v3_1_.jpg?auth=773087388dbef81335a76aa997896458bbdbbde0bfc3eab57db9c016f959f3cf&width=800&height=450&smart=true",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "N.E.W. Card Show brings collectors, traders, and vendors for everything from Pokémon to football"
+   }
+  ],
+  "imageLookupAt": "2026-12-28T00:32:01.839Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.wbay.com/2026/12/27/new-card-show-brings-collectors-traders-vendors-everything-pokmon-football/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.R_wJUticDUOOgzi1WMnmCw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.wbay.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-28T00:32:01.839Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-27T14:57:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon TCG Cards Are Now Paying for Real Dental Treatments",
+  "summary": "A dentist in Mexico is accepting Pokémon TCG cards as payment for tooth extractions and fillings, allowing collectors to put their cards toward dental care.",
+  "source": "KeenGamer",
+  "publisherUrl": "https://www.keengamer.com",
+  "sourceUrl": "https://www.keengamer.com/articles/news/pokemon-tcg-cards-are-now-paying-for-real-dental-treatments/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.A_yxKM8kgSaehHzFD-WdNw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon TCG Cards Are Now Paying for Real Dental Treatments"
+   }
+  ],
+  "imageLookupAt": "2026-12-28T00:32:01.840Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.keengamer.com/articles/news/pokemon-tcg-cards-are-now-paying-for-real-dental-treatments/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.A_yxKM8kgSaehHzFD-WdNw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20paying%20real%20dental%20treatments%20dentist%20mexico%20accepting"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20paying%20real%20dental%20treatments%20dentist%20mexico%20accepting"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20paying%20real%20dental%20treatments%20dentist%20mexico%20accepting"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20paying%20real%20dental%20treatments%20dentist%20mexico%20accepting",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-28T00:32:01.840Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-27T08:11:00.000Z",
   "cat": "Restock",
   "title": "From playground to portfolio: Inside South Korea's Pokémon card frenzy",
@@ -111,13 +198,6 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/entertainment/general/pok%C3%A9mon-nostalgia-with-mashed-s-drunk-debate/vi-AA2kqDmo",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.JxQlED-agWkxKv6mbHwTCA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -136,9 +216,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T20:52:50.291Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T06:35:11.000Z",
@@ -161,21 +239,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-brings-back-3-fan-favorites-with-new-plush-releases-coming-january-9/ar-AA2kqBkk",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.R_KCBRM2Odl2gG2hveouTQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-27T20:52:50.292Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T06:30:00.000Z",
@@ -244,7 +310,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.mirror.co.uk/lifestyle/pokemon-fan-finds-card-20-38001859",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.UpN4-NUtuJH_a4zY9woeVQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.mirror.co.uk",
   "productSearchLinks": [
    {
@@ -264,7 +329,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:16.489Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.UpN4-NUtuJH_a4zY9woeVQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-27T05:37:12.000Z",
@@ -286,7 +352,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/late-night-yard-sale-pok%C3%A9mon-cards/vi-AA2kpTk9",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.vZ7uckGz77pwtlWXVM6LSQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -305,7 +370,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:16.490Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.vZ7uckGz77pwtlWXVM6LSQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-27T05:30:00.000Z",
@@ -484,7 +550,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.indiatoday.in/trending-news/story/mexican-dentist-lets-patients-pay-for-dental-treatment-with-pokemon-cards-3069476-2026-12-27",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.BBnZv_Rk3WxhyY6Rj8bmiQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.indiatoday.in",
   "productSearchLinks": [
    {
@@ -504,7 +569,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T16:27:17.547Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.BBnZv_Rk3WxhyY6Rj8bmiQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-27T02:15:00.000Z",
@@ -696,7 +762,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.koreaherald.com/article/10980775",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.qeh47JHPcqoXcNe5pCIqgg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.koreaherald.com",
   "productSearchLinks": [
    {
@@ -712,7 +777,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-27T02:12:34.804Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.qeh47JHPcqoXcNe5pCIqgg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-26T23:52:20.000Z",
@@ -1382,6 +1448,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/health/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-tooth-extractions-fillings-as-collector-s-market-booms/ar-AA2kmTwW",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -1400,8 +1467,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-26T18:37:04.490Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.F6BP-vwDQ9zaMUk0S_5Z6A&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-26T05:22:41.000Z",
@@ -1698,7 +1764,7 @@
   "summary": "The Pokémon Trading Card Game has had some heavy hitters this year, with some fantastic chase cards becoming the most valuable finds of 2026.",
   "source": "Screen Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
@@ -1710,7 +1776,7 @@
   "imageLookupAt": "2026-12-26T13:37:14.860Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/sports/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
+  "url": "https://www.msn.com/en-us/gaming/general/10-most-expensive-pok%C3%A9mon-cards-of-2026/ar-AA2knfgA",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.iaxgYcCCtS-9TcQs3gSbug&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1974,11 +2040,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/the-pokemon-company/pok%C3%A9mon-winds-and-waves-7-new-gen-10-monsters-leaked/ar-AA2klitj",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.gQ2VkNsIMU_CNdDVBHdQbQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.gQ2VkNsIMU_CNdDVBHdQbQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T06:00:00.000Z",
@@ -2967,10 +3033,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://kdvr.com/news/local/fort-collins-police-seeking-suspects-in-high-value-pokemon-card-theft/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.hmk0Qe0ypuQmh_NblWW2JA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-25T00:33:10.750Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hmk0Qe0ypuQmh_NblWW2JA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-24T05:00:00.000Z",
@@ -3017,7 +3083,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.kNjmNz32bmLFiaYgD9uRBw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3036,7 +3101,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-24T14:45:38.822Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.kNjmNz32bmLFiaYgD9uRBw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-24T04:10:00.000Z",
@@ -3428,6 +3494,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.streetinsider.com/Newsfile/CardTrack+Resale+Report+Reveals+Pok%C3%A9mon+Cards+Are+Reselling+for+up+to+140%25+Above+RRP/27514158.html",
+  "thumbUrl": "",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3446,8 +3513,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-23T20:25:05.998Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T22:28:57.000Z",
@@ -3469,6 +3535,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/buying-pokemon-cards-this-christmas-here-s-how-to-spot-a-fake/ar-AA2kfGRz",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3487,8 +3554,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-24T06:59:47.189Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.t1_c4uGO9dkCoAyZPROqcQ&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T21:00:18.000Z",
@@ -3593,11 +3659,11 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.imdb.com/news/ni66167556/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.k2gCL9Q4uj-ONENeNS8N2w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-26T06:28:02.113Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.k2gCL9Q4uj-ONENeNS8N2w&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-23T15:26:00.000Z",
@@ -4342,7 +4408,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.iphoneincanada.ca/2026/12/23/best-buy-canada-pokemon-cards-30th-anniversary-drop/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.KIneB7TOKTU92JSldZEpvg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.iphoneincanada.ca",
   "productSearchLinks": [
    {
@@ -4362,7 +4427,8 @@
   "productSearchRetailer": "Best Buy",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-25T07:21:01.497Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.KIneB7TOKTU92JSldZEpvg&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-23T04:24:00.000Z",
@@ -5242,71 +5308,5 @@
   "productLookupAt": "2026-12-23T14:37:23.031Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.RRsZtQ0y7JpOZkTUq2Eg5w&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-22T03:02:00.000Z",
-  "cat": "Promo",
-  "title": "Riply.us promo code ALSL gets new users 20 PERCENT back on their first Pokémon digital packs",
-  "summary": "Use the Riply.us promo code ALSL and receive 20 PERCENT back on your first Pokémon pack, up to $500. Claim the Riply.us invite code ALSL today.",
-  "source": "al.com",
-  "publisherUrl": "https://www.al.com",
-  "sourceUrl": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Riply.us promo code ALSL gets new users 20 PERCENT back on their first Pokémon digital packs"
-   }
-  ],
-  "imageLookupAt": "2026-12-22T20:29:33.220Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.al.com/card-rips/2026/12/riplyus-promo-code-alsl-gets-new-users-20-back-on-their-first-pokemon-digital-packs.html",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-22T20:29:33.220Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.4mqubp6pov70qWkbH-BKhQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-22T02:20:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Pokémon TCG Mega Evolution Stacking Tins listed for March at $14.99",
-  "summary": "Retailer and distributor listings put the US release of Pokémon Trading Card Game (TCG) Mega Evolution Stacking Tins on March 6, 2027, with a reported ...",
-  "source": "Softonic",
-  "publisherUrl": "https://en.softonic.com",
-  "sourceUrl": "https://en.softonic.com/articles/pokemon-tcg-mega-evolution-stacking-tins-listed-for-march-at-14-99",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon TCG Mega Evolution Stacking Tins listed for March at $14.99"
-   }
-  ],
-  "imageLookupAt": "2026-12-22T14:28:14.121Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://en.softonic.com/articles/pokemon-tcg-mega-evolution-stacking-tins-listed-for-march-at-14-99",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20evolution%20stacking%20tins%20listed%20distributor%20listings"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20evolution%20stacking%20tins%20listed%20distributor%20listings"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mega%20evolution%20stacking%20tins%20listed%20distributor%20listings"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20evolution%20stacking%20tins%20listed%20distributor%20listings",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-22T14:28:14.121Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hBZc1fx8yJ21UN_O3kzmag&pid=News&w=480&h=360&c=14"
  }
 ]
