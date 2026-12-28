@@ -4,17 +4,17 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 73,
+    "searchResults": 57,
     "sources": [
       {
         "name": "Restock",
         "ok": true,
-        "results": 30
+        "results": 12
       },
       {
         "name": "Deals",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Rare Drop",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 10
+        "results": 11
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 11,
-      "itemsWithImages": 101,
+      "pagesChecked": 6,
+      "itemsWithImages": 103,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 63,
-      "productSearchLinksAvailable": 63,
-      "productPagesMissing": 57,
+      "retailerSearchFallbacks": 64,
+      "productSearchLinksAvailable": 64,
+      "productPagesMissing": 56,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 45,
-        "successfulQueries": 45,
-        "resultLinks": 411,
+        "requests": 22,
+        "successfulQueries": 22,
+        "resultLinks": 205,
         "errors": 0,
-        "bingRequests": 45,
+        "bingRequests": 22,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 163,
-    "uniqueLeads": 130,
+    "searchResults": 172,
+    "uniqueLeads": 125,
     "savedLeads": 5,
     "directEntryLinksFound": 5,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 12,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 6
+        "results": 5
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -97,7 +97,7 @@
       {
         "name": "TCG sweepstakes",
         "ok": true,
-        "results": 7
+        "results": 12
       },
       {
         "name": "Card shop giveaways",
@@ -107,7 +107,7 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 10
+        "results": 11
       },
       {
         "name": "Target giveaways",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 8
+        "results": 10
       },
       {
         "name": "GameStop giveaways",
@@ -127,7 +127,7 @@
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Costco giveaways",
@@ -147,7 +147,7 @@
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 12,
-    "qualifiedLeads": 12,
-    "rejectedLeads": 118,
+    "entrySearchFallbacks": 9,
+    "qualifiedLeads": 9,
+    "rejectedLeads": 116,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
+      "publisherPagesChecked": 12,
       "prizeDetailsFound": 0,
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 118,
+      "rejectedFalsePositives": 116,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 57,
-        "successfulQueries": 57,
-        "resultLinks": 523,
+        "requests": 22,
+        "successfulQueries": 22,
+        "resultLinks": 205,
         "errors": 0,
-        "bingRequests": 57,
+        "bingRequests": 22,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-28T07:40:46.519Z",
+    "checkedAt": "2026-12-28T18:28:26.136Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 5,
     "withImage": 4,
-    "newsImagesAdded": 1
+    "newsImagesAdded": 0
   }
 }
