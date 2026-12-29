@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 57,
+    "searchResults": 54,
     "sources": [
       {
         "name": "Restock",
@@ -14,12 +14,12 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Rare Drop",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Release",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 11
+        "results": 10
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 6,
+      "pagesChecked": 5,
       "itemsWithImages": 103,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 64,
-      "productSearchLinksAvailable": 64,
-      "productPagesMissing": 56,
-      "productDetailPagesChecked": 5,
+      "retailerSearchFallbacks": 61,
+      "productSearchLinksAvailable": 61,
+      "productPagesMissing": 59,
+      "productDetailPagesChecked": 3,
       "imageErrors": 0,
       "search": {
-        "requests": 22,
-        "successfulQueries": 22,
-        "resultLinks": 205,
+        "requests": 21,
+        "successfulQueries": 21,
+        "resultLinks": 204,
         "errors": 0,
-        "bingRequests": 22,
+        "bingRequests": 21,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 172,
-    "uniqueLeads": 125,
+    "searchResults": 168,
+    "uniqueLeads": 122,
     "savedLeads": 5,
     "directEntryLinksFound": 5,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 10,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 5
+        "results": 6
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -107,7 +107,7 @@
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Target giveaways",
@@ -117,17 +117,17 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 10
+        "results": 8
       },
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Costco giveaways",
@@ -155,31 +155,31 @@
         "results": 14
       }
     ],
-    "entrySearchFallbacks": 9,
-    "qualifiedLeads": 9,
-    "rejectedLeads": 116,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 114,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
+      "publisherPagesChecked": 10,
       "prizeDetailsFound": 0,
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 116,
+      "rejectedFalsePositives": 114,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 22,
-        "successfulQueries": 22,
-        "resultLinks": 205,
+        "requests": 21,
+        "successfulQueries": 21,
+        "resultLinks": 204,
         "errors": 0,
-        "bingRequests": 22,
+        "bingRequests": 21,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-28T18:28:26.136Z",
+    "checkedAt": "2026-12-29T02:02:58.057Z",
     "sources": [
       "TCG Drop Radar"
     ],
