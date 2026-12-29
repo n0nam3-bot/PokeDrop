@@ -1,6 +1,46 @@
 [
  {
   "origin": "drop-feed",
+  "id": "drop-walmart-drawing-at-5-pm-et-prismatic-etb-4-more",
+  "title": "Walmart drawing at 5 PM ET: Prismatic ETB plus 4 more",
+  "date": "2026-12-29T17:00:00.000Z",
+  "url": "https://buttondown.com/tcgdropradar/archive/walmart-drawing-at-5-pm-et-prismatic-etb-4-more/",
+  "sourceUrl": "https://buttondown.com/tcgdropradar/archive/walmart-drawing-at-5-pm-et-prismatic-etb-4-more/",
+  "source": "TCG Drop Radar",
+  "siteName": "TCG Drop Radar",
+  "siteUrl": "https://buttondown.com/tcgdropradar/archive/walmart-drawing-at-5-pm-et-prismatic-etb-4-more/",
+  "store": "Walmart",
+  "retailer": "Walmart",
+  "summary": "Free to enter with a Walmart account, 5 to 6 PM ET. Winners are picked at random.",
+  "prize": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)",
+  "startDate": "2026-12-29T22:00:00.000Z",
+  "endDate": "2026-12-29T23:00:00.000Z",
+  "hint": "",
+  "entryUrl": "https://www.walmart.com/shop/collectibles/draw",
+  "entryLinkLabel": "Enter the Walmart drawing",
+  "entryLookupStatus": "alert-feed",
+  "entrySearchUrl": "",
+  "productUrl": "",
+  "productRetailer": "Walmart",
+  "productName": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)",
+  "productSearchUrl": "https://www.walmart.com/search?q=Prismatic%20Evolutions%20Pok%C3%A9mon%20Center%20Elite%20Trainer%20Box%20(Exclusive)",
+  "productSearchRetailer": "Walmart",
+  "imageUrls": [
+   {
+    "url": "https://tcgplayer-cdn.tcgplayer.com/product/593324_200w.jpg",
+    "label": "PRODUCT IMAGE",
+    "kind": "product",
+    "alt": "Prismatic Evolutions Pokémon Center Elite Trainer Box (Exclusive)"
+   }
+  ],
+  "imageType": "prize",
+  "status": "Closed",
+  "statusNote": "Closed Tue, Dec 29, 6:00 PM ET.",
+  "statusDate": "2026-12-29T23:00:00.000Z",
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
+ },
+ {
+  "origin": "drop-feed",
   "id": "drop-walmart-pokemon-drawing-monday-5-6-pm-et-30th",
   "title": "Walmart Pokémon drawing Monday 5-6 p.m. ET: 30th Binder, Unova Heavy Hitters and more",
   "date": "2026-12-19T17:00:00.000Z",
@@ -37,7 +77,7 @@
   "status": "Closed",
   "statusNote": "Closed Mon, Dec 21, 6:00 PM ET.",
   "statusDate": "2026-12-21T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-29T17:40:45.787Z"
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
  },
  {
   "origin": "drop-feed",
@@ -77,7 +117,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Dec 16, 10:00 PM ET.",
   "statusDate": "2026-12-17T03:00:00.000Z",
-  "lastVerifiedAt": "2026-12-29T17:40:45.787Z"
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
  },
  {
   "origin": "drop-feed",
@@ -110,7 +150,7 @@
   "status": "Closed",
   "statusNote": "Reported live on the day it was posted.",
   "statusDate": "2026-12-14T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-29T17:40:45.787Z"
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
  },
  {
   "origin": "drop-feed",
@@ -150,7 +190,7 @@
   "status": "Closed",
   "statusNote": "Closed Wed, Nov 25, 6:00 PM ET.",
   "statusDate": "2026-11-25T23:00:00.000Z",
-  "lastVerifiedAt": "2026-12-29T17:40:45.787Z"
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
  },
  {
   "origin": "drop-feed",
@@ -190,6 +230,6 @@
   "status": "Closed",
   "statusNote": "Reported open over a week ago with no deadline.",
   "statusDate": "2026-11-18T17:00:00.000Z",
-  "lastVerifiedAt": "2026-12-29T17:40:45.787Z"
+  "lastVerifiedAt": "2026-12-29T23:00:43.207Z"
  }
 ]

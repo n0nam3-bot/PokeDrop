@@ -24,30 +24,30 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Promo",
         "ok": true,
-        "results": 10
+        "results": 11
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 11,
-      "itemsWithImages": 107,
+      "pagesChecked": 5,
+      "itemsWithImages": 108,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 65,
-      "productSearchLinksAvailable": 65,
-      "productPagesMissing": 55,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
       "productDetailPagesChecked": 2,
       "imageErrors": 0,
       "search": {
-        "requests": 39,
-        "successfulQueries": 39,
-        "resultLinks": 333,
+        "requests": 21,
+        "successfulQueries": 21,
+        "resultLinks": 206,
         "errors": 0,
-        "bingRequests": 39,
+        "bingRequests": 21,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,10 +55,10 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 170,
-    "uniqueLeads": 127,
-    "savedLeads": 5,
-    "directEntryLinksFound": 5,
+    "searchResults": 173,
+    "uniqueLeads": 128,
+    "savedLeads": 6,
+    "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
     "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Pokémon card raffles",
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 6
+        "results": 5
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -122,17 +122,17 @@
       {
         "name": "GameStop giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Costco giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Pokémon Center lotteries",
@@ -152,12 +152,12 @@
       {
         "name": "Drop alerts: TCG Drop Radar",
         "ok": true,
-        "results": 14
+        "results": 15
       }
     ],
     "entrySearchFallbacks": 10,
     "qualifiedLeads": 10,
-    "rejectedLeads": 117,
+    "rejectedLeads": 118,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 13,
@@ -165,31 +165,31 @@
       "startDatesFound": 1,
       "endDatesFound": 0,
       "prizeImagesFound": 6,
-      "rejectedFalsePositives": 117,
+      "rejectedFalsePositives": 118,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 43,
-        "successfulQueries": 43,
-        "resultLinks": 373,
+        "requests": 25,
+        "successfulQueries": 25,
+        "resultLinks": 230,
         "errors": 0,
-        "bingRequests": 43,
+        "bingRequests": 25,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-29T17:40:45.787Z",
+    "checkedAt": "2026-12-29T23:00:43.207Z",
     "sources": [
       "TCG Drop Radar"
     ],
-    "alertPostsSeen": 14,
-    "newEvents": 0,
-    "events": 5,
+    "alertPostsSeen": 15,
+    "newEvents": 1,
+    "events": 6,
     "open": 0,
     "upcoming": 0,
-    "withEntryLink": 5,
-    "withImage": 4,
+    "withEntryLink": 6,
+    "withImage": 5,
     "newsImagesAdded": 0
   }
 }
