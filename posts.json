@@ -1,9 +1,213 @@
 [
  {
+  "date": "2026-12-29T16:00:00.000Z",
+  "cat": "Restock",
+  "title": "Pokémon TCG Pocket Players Can Grab 15 Free Booster Packs Until January 14",
+  "summary": "Even if you're a lapsed player for Pokémon TCG Pocket, you can log in now and get 15 free booster packs as part of a new promotion.",
+  "source": "opencritic",
+  "publisherUrl": "https://opencritic.com",
+  "sourceUrl": "https://opencritic.com/news/42359/pok-mon-tcg-pocket-players-can-grab-15-free-booster-packs-until-january-14",
+  "imageUrls": [
+   {
+    "url": "https://img.opencritic.com/article/Be1lley9N7NZRpouUGZRL7w8dmLNAEtq6IFE2omARQ3OeiU27E3MkpMfBh0Yue.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG Pocket Players Can Grab 15 Free Booster Packs Until January 14"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.189Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://opencritic.com/news/42359/pok-mon-tcg-pocket-players-can-grab-15-free-booster-packs-until-january-14",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ggDG1inw0802nMjSXxQnpA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://opencritic.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20players%20grab%20free%20until%20even%20lapsed"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20players%20grab%20free%20until%20even%20lapsed"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20players%20grab%20free%20until%20even%20lapsed"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20players%20grab%20free%20until%20even%20lapsed",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-30T03:36:37.189Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-29T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Most anticipated video games of 2027, from Stranger Than Heaven to Pokémon",
+  "summary": "God of War introduces a new protagonist as Fable, Injustice and a Simpsons cult classic make long-awaited comebacks ...",
+  "source": "The National",
+  "publisherUrl": "https://www.thenationalnews.com",
+  "sourceUrl": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/12/30/most-anticipated-video-games-of-2027-from-stranger-than-heaven-to-pokemon/",
+  "imageUrls": [
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/IPW5APCIAVDHJIWEYZR5NXS2Z4.png?auth=80f2b980ab7ca99e9d4a50854fb5d5504adce8ff5898080cf8bc6d3d328f27d2&smart=true&width=400&height=225",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Stranger Than Heaven explores five decades of Japanese history between 1915 and 1965. Photo: Sega"
+   },
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/related-CVCPPHAITBHRBIBAAX3EI6IS3M.jpg?auth=e01ed8edc80d13576c1b546113e8fcf94e16cac45eece46b4efb01c5bf356f66&smart=true&width=176&height=131",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The 10 best PS5 games of 2026"
+   },
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/7YAKNHDPOVHZRDFBWD732ZRRIM.jpg?auth=1e5e9bf0ec1aaa5947ac1adf5e361b77b88f3025975873e51a53e9924d513202&smart=true&width=800&height=450",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "In Until Dawn 2, players determine the fate of a group of ghost hunters investigating a remote island. Photo: Sony Interactive Entertainment"
+   },
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/VOSO6R3UFBB7RJTH2P4BKCEDYA.jpg?auth=24de3f2dade020412a43581f51ba7aec5bcec1ad72fde2732e3df608ab2581ba&smart=true&width=800&height=450",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The tunnels beneath post-apocalyptic Moscow provide the setting for Metro 2039. Photo: Deep Silver"
+   },
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/OYV2AA226REFTFAWLCEP4JFJ2E.png?auth=0a6cf80d9fde6e7a2aae52c86b32ad929e793a00ff5f495ce269d39972f39d3b&smart=true&width=800&height=450",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Tomb Raider: Legacy of Atlantis reimagines the adventure that introduced Lara Croft to gamers in 1996. Photo: Amazon Game Studios"
+   },
+   {
+    "url": "https://www.thenationalnews.com/resizer/v2/5GJJIU5Z4JH5FMPZQ6HHPA4FGQ.jpg?auth=eca070fe4f973933b2a45bcd8fbfcd6597c94518adf48070408e811f720c6b3d&smart=true&width=800&height=1200",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "The fantastical kingdom of Albion makes its return in Fable, the franchise's PlayStation debut. Photo: Xbox Game Studios"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.191Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.thenationalnews.com/arts-culture/pop-culture/2026/12/30/most-anticipated-video-games-of-2027-from-stranger-than-heaven-to-pokemon/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.bZRm33e_Rh3ZlRwMo1umaQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.thenationalnews.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-30T03:36:37.191Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-29T16:00:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon Horizons: Wonder Voyage Anime Reveals New Character Navi, Opening and Ending Theme Song Details",
+  "summary": "The Series will be launching into a new arc on May 22. Subtitled Wonder Voyage , the new chapter in Liko and Roy's adventure will featur ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni65811933/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.MybA1Ios_xHqUyTO0eS4qQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Horizons: Wonder Voyage Anime Reveals New Character Navi, Opening and Ending Theme Song Details"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.192Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni65811933/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MybA1Ios_xHqUyTO0eS4qQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-30T03:36:37.192Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2026-12-29T14:52:49.000Z",
+  "cat": "Deals",
+  "title": "Mexican dentist accepting Pokémon cards as payment",
+  "summary": "Toothfully, in this economy, that's a pretty good deal if dental work is in the cards.",
+  "source": "Odd News on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/health/general/mexican-dentist-accepting-pok%C3%A9mon-cards-as-payment/ar-AA2kzCDr",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.7cx34K7B5_PCxNv1WD6zFw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Mexican dentist accepting Pokémon cards as payment"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.193Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/health/general/mexican-dentist-accepting-pok%C3%A9mon-cards-as-payment/ar-AA2kzCDr",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7cx34K7B5_PCxNv1WD6zFw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mexican%20dentist%20accepting%20payment%20toothfully%20economy%20pretty"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mexican%20dentist%20accepting%20payment%20toothfully%20economy%20pretty"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mexican%20dentist%20accepting%20payment%20toothfully%20economy%20pretty"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mexican%20dentist%20accepting%20payment%20toothfully%20economy%20pretty",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-30T03:36:37.193Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-29T14:50:00.000Z",
   "cat": "Rare Drop",
   "title": "January 2027 Trading Card Release Preview: The Biggest Upcoming Sports And Pokémon Sets",
-  "summary": "January looks like a particularly interesting month for baseball collectors. Several products carrying a 2026 designation will finally reach collectors in 2027, while Pokémon fans have a quieter month ...",
+  "summary": "January is shaping up to be a big month for baseball cards. Here are the releases worth circling and the dates still worth watching.",
   "source": "cardlines",
   "publisherUrl": "https://cardlines.com",
   "sourceUrl": "https://cardlines.com/january-2027-trading-card-release-preview-the-biggest-upcoming-sports-and-pokemon-sets/",
@@ -51,12 +255,6 @@
   "url": "https://cardlines.com/january-2027-trading-card-release-preview-the-biggest-upcoming-sports-and-pokemon-sets/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.s0h3KUAwj4EneYJy7pnMNw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://cardlines.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Walmart",
@@ -75,9 +273,7 @@
   "productSearchRetailer": "Walmart",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T23:00:34.192Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T13:04:12.000Z",
@@ -86,7 +282,7 @@
   "summary": "VANCOUVER - Vancouver police have issued a warning to collectibles shops in the city after a store lost $300,000 worth of Pokémon cards during a Christmas Day break in.",
   "source": "The Canadian Press on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-ca/news/other/vancouver-police-issue-warning-after-collectible-shop-loses-300-000-in-pok%C3%A9mon-cards/ar-AA2kz5nW",
+  "sourceUrl": "https://www.msn.com/en-ca/news/other/vancouver-police-issue-warning-after-collectible-shop-loses-300-000-in-pok%C3%A9mon-cards/ar-AA2kyT6U",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.f5PzwXqvLGncRpUox54ykQ&pid=News&w=480&h=360&c=14",
@@ -98,15 +294,8 @@
   "imageLookupAt": "2026-12-29T23:00:34.193Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-ca/news/other/vancouver-police-issue-warning-after-collectible-shop-loses-300-000-in-pok%C3%A9mon-cards/ar-AA2kz5nW",
+  "url": "https://www.msn.com/en-ca/news/other/vancouver-police-issue-warning-after-collectible-shop-loses-300-000-in-pok%C3%A9mon-cards/ar-AA2kyT6U",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.f5PzwXqvLGncRpUox54ykQ&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -125,9 +314,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T23:00:34.193Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T11:30:00.000Z",
@@ -157,20 +344,9 @@
   "url": "https://www.analyticsinsight.net/gaming/new-year-2027-mobile-gaming-rewards-free-clash-royale-pass-genshin-impact-event-and-pok%C3%A9mon-go-bonuses",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.8S9T50e1UdmRFhXaLxaEIg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.analyticsinsight.net",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-29T23:00:34.194Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T10:55:38.000Z",
@@ -192,7 +368,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-in/gaming/general/omega-mystery-box-opens-with-a-gem-mint-pok%C3%A9mon-card/vi-AA2kyKnv",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.LaACUzer8Yf_JMgepgLJPw&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -220,7 +395,8 @@
   "productLookupAt": "2026-12-29T23:00:34.194Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.LaACUzer8Yf_JMgepgLJPw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T07:50:53.000Z",
@@ -279,7 +455,7 @@
   "summary": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
   "source": "UPI on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/dentist-accepts-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
+  "sourceUrl": "https://www.msn.com/en-us/health/general/dentist-accepts-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.YgXXADBA_aR8PuIyKTz_WA&pid=News&w=480&h=360&c=14",
@@ -291,15 +467,8 @@
   "imageLookupAt": "2026-12-29T23:00:34.714Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/dentist-accepts-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
+  "url": "https://www.msn.com/en-us/health/general/dentist-accepts-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.YgXXADBA_aR8PuIyKTz_WA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -318,9 +487,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T23:00:34.714Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T07:14:43.000Z",
@@ -371,6 +538,48 @@
   "productPageChecks": 0,
   "productVerifiedAt": "",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-29T06:14:00.000Z",
+  "cat": "Restock",
+  "title": "Pokémon TCG Retailer Finds Perfect Solution To Combat Scalpers",
+  "summary": "As the Pokémon TCG continues to surge in popularity thanks to the 30th anniversary and the accompanying set, one retailer is getting creative.",
+  "source": "Yahoo",
+  "publisherUrl": "https://www.yahoo.com",
+  "sourceUrl": "https://www.yahoo.com/entertainment/articles/pok-mon-tcg-retailer-finds-141404738.html",
+  "imageUrls": [
+   {
+    "url": "https://img.opencritic.com/article/Vs3XILPlomXcfj2bhdU1vZwezGhjUHSbn6iglWiaxBJzev4puO9mV1aQ9nb71o.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokémon TCG Retailer Finds Perfect Solution To Combat Scalpers"
+   }
+  ],
+  "imageLookupAt": "2026-12-29T17:40:36.184Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.yahoo.com/entertainment/articles/pok-mon-tcg-retailer-finds-141404738.html",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.QcJLgvhmBNaTGvfLR3BzAQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://opencritic.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-29T17:40:36.184Z",
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T05:04:00.000Z",
@@ -439,7 +648,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.cambridge-news.co.uk/news/cost-of-living/old-pokemon-cards-could-earn-35086813",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.MgJbASVKR_Nj7d2JXsniZQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.examinerlive.co.uk",
   "productSearchLinks": [
    {
@@ -459,7 +667,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T17:40:34.361Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.MgJbASVKR_Nj7d2JXsniZQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T04:24:00.000Z",
@@ -656,6 +865,43 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.s_NpZIBwsfN37R5zafp5Mg&pid=News&w=480&h=360&c=14"
  },
  {
+  "date": "2026-12-29T02:56:30.000Z",
+  "cat": "Rare Drop",
+  "title": "Pokémon Pokopia Beats Ocarina of Time in Impressive New Milestone",
+  "summary": "Switch 2 exclusive Pokémon Pokopia scores a new impressive milestone, successfully defeating The Legend of Zelda: Ocarina of Time for the spot.",
+  "source": "Game Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-gb/gaming/general/pokemon-pokopia-beats-ocarina-of-time-in-impressive-new-milestone/ar-AA2kyTKT",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.x4ClgXlih1c7isrJ1_srew&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon Pokopia Beats Ocarina of Time in Impressive New Milestone"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.759Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-gb/gaming/general/pokemon-pokopia-beats-ocarina-of-time-in-impressive-new-milestone/ar-AA2kyTKT",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.x4ClgXlih1c7isrJ1_srew&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-30T03:36:37.759Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 1,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-29T01:23:00.000Z",
   "cat": "Rare Drop",
   "title": "Your old Pokémon cards could be worth 50,000 - don't throw these 5 away",
@@ -675,7 +921,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.mirror.co.uk/money/your-old-pokemon-cards-could-38000558",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ur276RZdeu5lxk1MzRQ7ww&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.mirror.co.uk",
   "productSearchLinks": [
    {
@@ -695,7 +940,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T09:50:34.379Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.Ur276RZdeu5lxk1MzRQ7ww&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T00:33:00.000Z",
@@ -823,103 +1069,7 @@
   "productLookupVersion": 7
  },
  {
-  "date": "2026-12-28T18:15:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon card deal turns sour after buyer allegedly flees with collectible in late-night meetup",
-  "summary": "A Pokémon card seller has urged fellow collectors in the trading community to be cautious after a buyer allegedly made off with a collectible during a late-night transaction.In a post shared on Reddit ...",
-  "source": "AsiaOne",
-  "publisherUrl": "https://www.asiaone.com",
-  "sourceUrl": "https://www.asiaone.com/singapore/pokemon-buyer-flees-card-night-meetup",
-  "imageUrls": [
-   {
-    "url": "https://media.asiaone.com/creative/award/top_placement.png?3",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Award Banner"
-   },
-   {
-    "url": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/pokemon_card_robbery_theft.jpg?itok=SI_jE4vU",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon card deal turns sour after buyer allegedly flees with collectible in late-night meetup"
-   },
-   {
-    "url": "https://media.asiaone.com/sites/default/files/byline_images/byline/koh-xing-ying.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Koh Xing Ying"
-   }
-  ],
-  "imageLookupAt": "2026-12-29T17:40:36.169Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.asiaone.com/singapore/pokemon-buyer-flees-card-night-meetup",
-  "thumbUrl": "",
-  "siteUrl": "https://www.asiaone.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-29T17:40:36.169Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-28T15:59:00.000Z",
-  "cat": "Restock",
-  "title": "Pokémon TCG Retailer Finds Perfect Solution To Combat Scalpers",
-  "summary": "As the Pokémon TCG continues to surge in popularity thanks to the 30th anniversary and the accompanying set, one retailer is getting creative.",
-  "source": "opencritic",
-  "publisherUrl": "https://opencritic.com",
-  "sourceUrl": "https://opencritic.com/news/42324/pok-mon-tcg-retailer-finds-perfect-solution-to-combat-scalpers",
-  "imageUrls": [
-   {
-    "url": "https://img.opencritic.com/article/Vs3XILPlomXcfj2bhdU1vZwezGhjUHSbn6iglWiaxBJzev4puO9mV1aQ9nb71o.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokémon TCG Retailer Finds Perfect Solution To Combat Scalpers"
-   }
-  ],
-  "imageLookupAt": "2026-12-29T17:40:36.184Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://opencritic.com/news/42324/pok-mon-tcg-retailer-finds-perfect-solution-to-combat-scalpers",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.5EswmMa_NOumbGh_cUtzyA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "https://opencritic.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20finds%20perfect%20solution%20combat%20scalpers%20continues%20surge",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-29T17:40:36.184Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-28T15:59:00.000Z",
+  "date": "2026-12-28T22:00:00.000Z",
   "cat": "Deals",
   "title": "Patient owes $75 for a tooth extraction in Mexico, then allegedly gets $30 knocked off the bill by giving the dentist a Pokémon card",
   "summary": "It is easy to overlook dental health, especially when it is not within the budget. But one dentist in Puebla, a city around 80 miles southeast of Mexico City, had found a way to encourage individuals ...",
@@ -959,6 +1109,97 @@
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T09:50:34.783Z",
   "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-28T18:15:00.000Z",
+  "cat": "Deals",
+  "title": "Pokémon card deal turns sour after buyer allegedly flees with collectible in late-night meetup",
+  "summary": "A Pokémon card seller has urged fellow collectors in the trading community to be cautious after a buyer allegedly made off with a collectible during a late-night transaction.In a post shared on Reddit ...",
+  "source": "AsiaOne",
+  "publisherUrl": "https://www.asiaone.com",
+  "sourceUrl": "https://www.asiaone.com/singapore/pokemon-buyer-flees-card-night-meetup",
+  "imageUrls": [
+   {
+    "url": "https://media.asiaone.com/creative/award/top_placement.png?3",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Award Banner"
+   },
+   {
+    "url": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/pokemon_card_robbery_theft.jpg?itok=SI_jE4vU",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon card deal turns sour after buyer allegedly flees with collectible in late-night meetup"
+   },
+   {
+    "url": "https://media.asiaone.com/sites/default/files/byline_images/byline/koh-xing-ying.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Koh Xing Ying"
+   }
+  ],
+  "imageLookupAt": "2026-12-29T17:40:36.169Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://www.asiaone.com/singapore/pokemon-buyer-flees-card-night-meetup",
+  "siteUrl": "https://www.asiaone.com",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20turns%20sour%20buyer%20allegedly%20flees%20collectible%20late",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-29T17:40:36.169Z",
+  "productLookupVersion": 7,
+  "thumbUrl": ""
+ },
+ {
+  "date": "2026-12-28T15:59:00.000Z",
+  "cat": "Restock",
+  "title": "$300K in Pokémon cards stolen on Christmas Day from Vancouver business",
+  "summary": "It's not the first time Vaulted Icons was targeted, according to the business's owner, as police advise business owners to beef up security.",
+  "source": "CBC.ca",
+  "publisherUrl": "https://www.cbc.ca",
+  "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/pokemon-cards-stolen-vancouver-christmas-day-robbery-9.7476840",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.RgVWk3WPRYxdGNxaZn7rTw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "$300K in Pokémon cards stolen on Christmas Day from Vancouver business"
+   }
+  ],
+  "imageLookupAt": "2026-12-30T03:36:37.787Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.cbc.ca/news/canada/british-columbia/pokemon-cards-stolen-vancouver-christmas-day-robbery-9.7476840",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RgVWk3WPRYxdGNxaZn7rTw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-30T03:36:37.787Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-28T14:00:01.000Z",
@@ -1030,7 +1271,7 @@
   "summary": "Maryland basketball is giving a Testudo Pokémon card to the first 2,000 fans at Tuesday's Radford game. Here's what to know before tipoff.",
   "source": "Idaho Statesman on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/sports/college-sports/college-basketball-meets-pok%C3%A9mon-maryland-giving-away-2-000-testudo-trading-cards/ar-AA2kvh8V",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/college-basketball-meets-pok%C3%A9mon-maryland-giving-away-2000-testudo-trading-cards/ar-AA2kvh8V",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.twtQMbRE3pfHoYHrr_8LiQ&pid=News&w=480&h=360&c=14",
@@ -1042,7 +1283,7 @@
   "imageLookupAt": "2026-12-29T02:02:52.625Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/sports/college-sports/college-basketball-meets-pok%C3%A9mon-maryland-giving-away-2-000-testudo-trading-cards/ar-AA2kvh8V",
+  "url": "https://www.msn.com/en-us/news/other/college-basketball-meets-pok%C3%A9mon-maryland-giving-away-2000-testudo-trading-cards/ar-AA2kvh8V",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.twtQMbRE3pfHoYHrr_8LiQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
@@ -1090,11 +1331,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/articles/pok-mon-red-green-return-203518515.html",
-  "thumbUrl": "",
   "siteUrl": "https://www.cbr.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-29T09:50:34.960Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-28T12:35:18.000Z",
@@ -1279,11 +1520,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gamerant.com/pokemon-dream-world-reawakened-fan-game/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.IHrqlynIe75ZbZj6DvrR3w&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-28T18:28:17.632Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.IHrqlynIe75ZbZj6DvrR3w&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-28T07:05:54.000Z",
@@ -3578,11 +3819,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.wDPTzemBGkBWsm9oG_Oi0g&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://hypebeast.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-26T13:37:14.102Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.wDPTzemBGkBWsm9oG_Oi0g&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-25T19:31:00.000Z",
@@ -4996,264 +5237,5 @@
   "productLookupAt": "2026-12-25T00:33:10.750Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.hmk0Qe0ypuQmh_NblWW2JA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T05:00:00.000Z",
-  "cat": "Restock",
-  "title": "Why some of the most powerful Pokémon are completely useless in competitive battles",
-  "summary": "If you've ever completed a Pokémon game with a team consisting almost entirely of your favorite creatures, you might feel reasonably confident about your battling abilities. After all, you've defeated ...",
-  "source": "Savvy Gamer on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-in/news/other/why-some-of-the-most-powerful-pok%C3%A9mon-are-completely-useless-in-competitive-battles/ar-AA2khoCd",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.ODQ6qXxJNvEIurMqvPInOA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Why some of the most powerful Pokémon are completely useless in competitive battles"
-   }
-  ],
-  "imageLookupAt": "2026-12-24T20:26:42.728Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-in/news/other/why-some-of-the-most-powerful-pok%C3%A9mon-are-completely-useless-in-competitive-battles/ar-AA2khoCd",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-24T20:26:42.728Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ODQ6qXxJNvEIurMqvPInOA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T04:49:00.000Z",
-  "cat": "Deals",
-  "title": "Pokémon Card Thefts are Increasing Across the US and Japan",
-  "summary": "Pokémon card thefts hit Japan and the US as rising prices push retailers to tighten security and restrict sales.",
-  "source": "BeInCrypto",
-  "publisherUrl": "https://beincrypto.com",
-  "sourceUrl": "https://beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.kNjmNz32bmLFiaYgD9uRBw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Card Thefts are Increasing Across the US and Japan"
-   }
-  ],
-  "imageLookupAt": "2026-12-24T14:45:38.822Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20thefts%20increasing%20across%20japan%20rising%20prices%20push"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20thefts%20increasing%20across%20japan%20rising%20prices%20push"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20thefts%20increasing%20across%20japan%20rising%20prices%20push"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20thefts%20increasing%20across%20japan%20rising%20prices%20push",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-24T14:45:38.822Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.kNjmNz32bmLFiaYgD9uRBw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T04:10:00.000Z",
-  "cat": "Rare Drop",
-  "title": "Inside the madcap world of Pokémon card collectors and sellers",
-  "summary": "People in their 30s and 40s, the generation that grew up with the game when it launched in 1996, are responsible for 38 PERCENT of Pokémon card purchases ...",
-  "source": "The Edge Singapore",
-  "publisherUrl": "https://www.theedgesingapore.com",
-  "sourceUrl": "https://www.theedgesingapore.com/news/culture/inside-madcap-world-pokmon-card-collectors-and-sellers",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.sF4fFyz5dkU-itV1R72Oyw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Inside the madcap world of Pokémon card collectors and sellers"
-   }
-  ],
-  "imageLookupAt": "2026-12-24T06:59:47.191Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.theedgesingapore.com/news/culture/inside-madcap-world-pokmon-card-collectors-and-sellers",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20inside%20madcap%20world%20collectors%20sellers%20people%20generation"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20inside%20madcap%20world%20collectors%20sellers%20people%20generation"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20inside%20madcap%20world%20collectors%20sellers%20people%20generation"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20inside%20madcap%20world%20collectors%20sellers%20people%20generation",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-24T06:59:47.191Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.sF4fFyz5dkU-itV1R72Oyw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T04:00:18.000Z",
-  "cat": "Promo",
-  "title": "Mega Lucario Z returns for new Pokémon TCG collection in March 2027",
-  "summary": "Even though Mega Lucario Z is already the face of the Flowing Fists set, the beloved Pokémon is making a comeback in a new collection in March 2027.",
-  "source": "Screen Rant on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Mega Lucario Z returns for new Pokémon TCG collection in March 2027"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T00:33:11.534Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/mega-lucario-z-returns-for-new-pok%C3%A9mon-tcg-collection-in-march-2027/ar-AA2khOB3",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20lucario%20returns%20even%20though%20already%20face"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20mega%20lucario%20returns%20even%20though%20already%20face"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20mega%20lucario%20returns%20even%20though%20already%20face"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20mega%20lucario%20returns%20even%20though%20already%20face",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-25T00:33:11.534Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.X8LE1WXpQ-BKpu3fbPYgwg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T04:00:00.000Z",
-  "cat": "Rare Drop",
-  "title": "10 most valuable Pokémon cards of 2026",
-  "summary": "A longstanding tradition at the Pokémon World Championships is the distribution of exclusive promotional cards featuring artwork inspired by the host city. For the 2026 World Championships in San ...",
-  "source": "Polygon",
-  "publisherUrl": "https://www.polygon.com",
-  "sourceUrl": "https://www.polygon.com/most-valuable-pokemon-cards-2026/",
-  "imageUrls": [
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19253208/teamrocketadmins.jpg?q=49&fit=crop&w=120&h=80&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Artwork from Pokemon Go showing the new Team Rocket admins, Giovanni, and a group of shadow Pokemon"
-   },
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/most-valuable-pok-mon-tcg-delta-reign-cards-head.jpg?q=49&fit=crop&w=292&h=384&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Most Valuable Pokémon TCG Delta Reign Cards Head Screenshot"
-   },
-   {
-    "url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eyes-wide-shut-christmas-movie.avif?g=fp:0.55490196078431:0.25890522875817&q=49&fit=crop&w=256&h=337&dpr=2",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "eyes-wide-shut-christmas-movie"
-   }
-  ],
-  "imageLookupAt": "2026-12-24T14:45:38.823Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.polygon.com/most-valuable-pokemon-cards-2026/",
-  "siteUrl": "https://www.polygon.com",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20longstanding%20tradition%20world%20championships%20distribution"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20most%20valuable%20longstanding%20tradition%20world%20championships%20distribution"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20most%20valuable%20longstanding%20tradition%20world%20championships%20distribution"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20most%20valuable%20longstanding%20tradition%20world%20championships%20distribution",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-24T14:45:38.823Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.Y0iNEuqJ6mG-sGxgDxzvtA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-24T02:00:00.000Z",
-  "cat": "Restock",
-  "title": "Kentucky Has A Record 16.6 Million Barrels Of Bourbon And Not Enough People To Drink It",
-  "summary": "It's been a rough week for middle-aged dudes with beards. On Monday, I wrote about a $6.99 fridge of Pliny the Elder at Whole Foods. On Tuesday, I wrote ...",
-  "source": "BroBible",
-  "publisherUrl": "https://brobible.com",
-  "sourceUrl": "https://brobible.com/culture/article/kentucky-is-stuck-with-a-record-16-6-million-barrels-of-bourbon-the-boom-is-officially-over/",
-  "imageUrls": [
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/ryan-jung-michigan-kicker-cincinnati-nil-payment-LOI-recruiting-football-flip.jpg?w=512",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Top-Ranked Kicker Abruptly Backs Away From Michigan As NIL Uncertainty Raises Questions About Recruiting"
-   },
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/faizon-brandon-transfer-portal-tennessee-george-macintyre-reuters-fake-report-espn.jpg?w=512",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "George MacIntyre Puts Pressure On Tennessee As Volunteers Vehemently Deny Fake Faizon Brandon Reports"
-   },
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/bourbon-glut.jpg?w=432",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Kentucky Has A Record 16.6 Million Barrels Of Bourbon And Not Enough People To Drink It"
-   },
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/Woman-goes-to-seafood-restaurant.jpg?w=512",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Woman Goes To Seafood Restaurant In Maryland. Then She Notices A New ‘Split Plate’ Charge—It’s Increasingly Common"
-   },
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/North-Carolina-Woman-Goes-To-Red-Lobster-For-12.99-%E2%80%98.jpg?w=512",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "North Carolina Woman Goes To Red Lobster For $12.99 ‘Special Biscuits.’ Then She Looks Around For Her Server: ‘I Should Have Left’"
-   },
-   {
-    "url": "https://brobible.com/wp-content/uploads/2026/12/Woman-Flies-Allegiant.jpg?w=512",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Woman Flies Allegiant. Then She Looks At Boarding Pass In TSA Line—And Realizes Their Major Mistake: ‘Leaving Us Stranded’"
-   }
-  ],
-  "imageLookupAt": "2026-12-24T20:26:42.728Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://brobible.com/culture/article/kentucky-is-stuck-with-a-record-16-6-million-barrels-of-bourbon-the-boom-is-officially-over/",
-  "siteUrl": "https://brobible.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-24T20:26:42.728Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ubvUCqjiNHrHO1yheUZKGw&pid=News&w=480&h=360&c=14"
  }
 ]
