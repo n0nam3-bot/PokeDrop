@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 6,
-      "itemsWithImages": 108,
+      "pagesChecked": 5,
+      "itemsWithImages": 110,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 66,
-      "productSearchLinksAvailable": 66,
-      "productPagesMissing": 54,
+      "retailerSearchFallbacks": 67,
+      "productSearchLinksAvailable": 67,
+      "productPagesMissing": 53,
       "productDetailPagesChecked": 2,
       "imageErrors": 0,
       "search": {
-        "requests": 23,
-        "successfulQueries": 23,
-        "resultLinks": 194,
+        "requests": 17,
+        "successfulQueries": 17,
+        "resultLinks": 158,
         "errors": 0,
-        "bingRequests": 23,
+        "bingRequests": 17,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 171,
-    "uniqueLeads": 123,
+    "searchResults": 173,
+    "uniqueLeads": 130,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 12,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 3
+        "results": 5
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -155,31 +155,31 @@
         "results": 15
       }
     ],
-    "entrySearchFallbacks": 9,
-    "qualifiedLeads": 9,
-    "rejectedLeads": 114,
+    "entrySearchFallbacks": 10,
+    "qualifiedLeads": 10,
+    "rejectedLeads": 120,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 12,
-      "prizeDetailsFound": 1,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 4,
       "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 114,
+      "prizeImagesFound": 6,
+      "rejectedFalsePositives": 120,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 27,
-        "successfulQueries": 27,
-        "resultLinks": 218,
+        "requests": 21,
+        "successfulQueries": 21,
+        "resultLinks": 198,
         "errors": 0,
-        "bingRequests": 27,
+        "bingRequests": 21,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-30T03:36:56.852Z",
+    "checkedAt": "2026-12-30T11:30:23.613Z",
     "sources": [
       "TCG Drop Radar"
     ],
