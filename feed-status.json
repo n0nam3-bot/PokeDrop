@@ -9,7 +9,7 @@
       {
         "name": "Restock",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Deals",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 10
+        "results": 11
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 8,
-      "itemsWithImages": 116,
+      "pagesChecked": 7,
+      "itemsWithImages": 117,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 69,
-      "productSearchLinksAvailable": 69,
-      "productPagesMissing": 51,
-      "productDetailPagesChecked": 4,
+      "retailerSearchFallbacks": 70,
+      "productSearchLinksAvailable": 70,
+      "productPagesMissing": 50,
+      "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 32,
-        "successfulQueries": 32,
+        "requests": 30,
+        "successfulQueries": 30,
         "resultLinks": 294,
         "errors": 0,
-        "bingRequests": 32,
+        "bingRequests": 30,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 167,
-    "uniqueLeads": 125,
+    "searchResults": 164,
+    "uniqueLeads": 123,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 13,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -102,7 +102,7 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 8
+        "results": 3
       },
       {
         "name": "Card shop raffles",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 9
+        "results": 11
       },
       {
         "name": "GameStop giveaways",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 10,
     "qualifiedLeads": 10,
-    "rejectedLeads": 115,
+    "rejectedLeads": 113,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
-      "prizeDetailsFound": 2,
+      "publisherPagesChecked": 13,
+      "prizeDetailsFound": 1,
       "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 6,
-      "rejectedFalsePositives": 115,
+      "prizeImagesFound": 5,
+      "rejectedFalsePositives": 113,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 36,
-        "successfulQueries": 36,
-        "resultLinks": 322,
+        "requests": 38,
+        "successfulQueries": 38,
+        "resultLinks": 370,
         "errors": 0,
-        "bingRequests": 36,
+        "bingRequests": 38,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-31T15:34:58.888Z",
+    "checkedAt": "2026-12-31T21:41:49.034Z",
     "sources": [
       "TCG Drop Radar"
     ],
