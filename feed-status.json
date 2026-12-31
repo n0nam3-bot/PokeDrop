@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "state": "ok",
+  "state": "partial",
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
@@ -34,33 +34,33 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 5,
-      "itemsWithImages": 114,
+      "pagesChecked": 12,
+      "itemsWithImages": 113,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 72,
-      "productSearchLinksAvailable": 72,
-      "productPagesMissing": 48,
+      "retailerSearchFallbacks": 70,
+      "productSearchLinksAvailable": 70,
+      "productPagesMissing": 50,
       "productDetailPagesChecked": 3,
       "imageErrors": 0,
       "search": {
-        "requests": 20,
-        "successfulQueries": 20,
-        "resultLinks": 195,
+        "requests": 48,
+        "successfulQueries": 48,
+        "resultLinks": 457,
         "errors": 0,
-        "bingRequests": 20,
+        "bingRequests": 48,
         "duckDuckGoRequests": 0
       }
     }
   },
   "raffles": {
     "sourceCount": 17,
-    "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 123,
+    "sourcesResponded": 15,
+    "searchResults": 175,
+    "uniqueLeads": 137,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 11,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -71,13 +71,14 @@
       },
       {
         "name": "TCG raffles",
-        "ok": true,
-        "results": 12
+        "ok": false,
+        "results": 0,
+        "error": "HTTP 429"
       },
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Pokémon card raffles",
@@ -111,8 +112,9 @@
       },
       {
         "name": "Target giveaways",
-        "ok": true,
-        "results": 11
+        "ok": false,
+        "results": 0,
+        "error": "HTTP 429"
       },
       {
         "name": "Walmart giveaways",
@@ -127,7 +129,7 @@
       {
         "name": "Best Buy giveaways",
         "ok": true,
-        "results": 10
+        "results": 36
       },
       {
         "name": "Costco giveaways",
@@ -155,31 +157,34 @@
         "results": 15
       }
     ],
-    "entrySearchFallbacks": 11,
-    "qualifiedLeads": 11,
-    "rejectedLeads": 112,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 129,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
-      "prizeDetailsFound": 4,
+      "publisherPagesChecked": 11,
+      "prizeDetailsFound": 2,
       "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 7,
-      "rejectedFalsePositives": 112,
+      "prizeImagesFound": 6,
+      "rejectedFalsePositives": 129,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 24,
-        "successfulQueries": 24,
-        "resultLinks": 235,
+        "requests": 52,
+        "successfulQueries": 52,
+        "resultLinks": 493,
         "errors": 0,
-        "bingRequests": 24,
+        "bingRequests": 52,
         "duckDuckGoRequests": 0
       }
     }
   },
-  "failures": [],
+  "failures": [
+    "Raffles / TCG raffles: HTTP 429",
+    "Raffles / Target giveaways: HTTP 429"
+  ],
   "dropFeeds": {
-    "checkedAt": "2026-12-31T00:17:22.202Z",
+    "checkedAt": "2026-12-31T07:01:47.534Z",
     "sources": [
       "TCG Drop Radar"
     ],
