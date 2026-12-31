@@ -9,7 +9,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -24,22 +24,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-24T21:41:32.841Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-chaos-rising-booster/dp/b0gr6q72nd",
-    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Chaos Rising Booster Bundle, 6 Pack : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Chaos-Rising-Booster/dp/B0GR6Q72ND",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-31T17:48:44.244Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -54,7 +39,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -69,7 +54,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-23T10:57:58.342Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -84,7 +69,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-chaos-rising-booster/dp/b0gr6q72nd",
+    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Chaos Rising Booster Bundle, 6 Pack : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Chaos-Rising-Booster/dp/B0GR6Q72ND",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -99,7 +99,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -125,7 +125,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-19T18:47:36.924Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -140,7 +140,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -176,7 +176,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -191,7 +191,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-10T04:23:32.254Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -206,7 +206,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-17T08:56:24.548Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -221,7 +221,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -236,7 +236,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-08T04:09:59.262Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -251,7 +251,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -266,7 +266,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -281,7 +281,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -296,7 +296,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -311,7 +311,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -326,7 +326,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-14T10:49:45.514Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -367,7 +367,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -382,10 +382,51 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
+  },
+  {
+    "id": "https://www.walmart.com/ip/pokemon-tcg-30th-celebration-elite-trainer-box/20640569221",
+    "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
+    "retailer": "Walmart",
+    "productUrl": "https://www.walmart.com/ip/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box/20640569221?conditionGroupCode=4",
+    "imageUrl": "https://i5.walmartimages.com/seo/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_116d57ed-c918-44ba-86c2-c816d3ba1995.9221e464c3d285577bf214b48bab4b7f.jpeg",
+    "price": "$119",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "structured-data",
+    "firstSeenAt": "2026-11-22T23:52:54.890Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": [
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-26T07:17:03.120Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-29T04:15:08.738Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-30T01:31:32.985Z"
+      },
+      {
+        "from": "IN_STOCK",
+        "to": "OUT_OF_STOCK",
+        "at": "2026-12-30T22:21:57.603Z"
+      },
+      {
+        "from": "OUT_OF_STOCK",
+        "to": "IN_STOCK",
+        "at": "2026-12-31T09:59:58.969Z"
+      }
+    ]
   },
   {
     "id": "https://www.amazon.com/pokemon-tcg-scarlet-violet-prismatic-evolutions/dp/b0dlpl7lc5",
@@ -397,7 +438,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -412,7 +453,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -427,7 +468,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -459,52 +500,6 @@
     ]
   },
   {
-    "id": "https://www.walmart.com/ip/pokemon-tcg-30th-celebration-elite-trainer-box/20640569221",
-    "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-    "retailer": "Walmart",
-    "productUrl": "https://www.walmart.com/ip/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box/20640569221?conditionGroupCode=4",
-    "imageUrl": "https://i5.walmartimages.com/seo/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box_116d57ed-c918-44ba-86c2-c816d3ba1995.9221e464c3d285577bf214b48bab4b7f.jpeg",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
-    "lastCheckStatus": "ERROR",
-    "lastError": "Final destination is not a retailer product-detail page",
-    "history": [
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-25T21:09:54.811Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-26T07:17:03.120Z"
-      },
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-29T04:15:08.738Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-30T01:31:32.985Z"
-      },
-      {
-        "from": "IN_STOCK",
-        "to": "OUT_OF_STOCK",
-        "at": "2026-12-30T22:21:57.603Z"
-      },
-      {
-        "from": "OUT_OF_STOCK",
-        "to": "IN_STOCK",
-        "at": "2026-12-31T09:59:58.969Z"
-      }
-    ]
-  },
-  {
     "id": "https://www.costco.com/p/-/pokmon-elite-trainer-box-crown-zenith-koraidon-ex-tin-miraidon-window-tin/4000283872",
     "name": "Pokémon Elite Trainer Box: Crown Zenith + Koraidon ex Tin + Miraidon Window Tin",
     "retailer": "Costco",
@@ -514,7 +509,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -529,7 +524,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -544,7 +539,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -585,7 +580,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -616,7 +611,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -631,7 +626,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -646,7 +641,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -661,7 +656,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -676,7 +671,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-31T17:48:44.244Z",
+    "lastCheckedAt": "2026-12-31T22:52:37.666Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
