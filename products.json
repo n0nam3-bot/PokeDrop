@@ -9,7 +9,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -24,7 +24,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -39,22 +39,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-23T10:57:58.342Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/pok%c3%a9mon-official-pokemon-holofoil-trainer/dp/b0hg27qldl",
-    "name": "Amazon.com: Pokémon Official 100 Pokemon Card Lot with Rare, Holofoil, Trainer and Energy Cards - Bundle with Random Colored Deck Box Included NFL (100 Assorted Cards) : Toys & Gam",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-Official-Pokemon-Holofoil-Trainer/dp/B0HG27QLDL",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-24T21:41:32.841Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -69,7 +54,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-official-pokemon-holofoil-trainer/dp/b0hg27qldl",
+    "name": "Amazon.com: Pokémon Official 100 Pokemon Card Lot with Rare, Holofoil, Trainer and Energy Cards - Bundle with Random Colored Deck Box Included NFL (100 Assorted Cards) : Toys & Gam",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-Official-Pokemon-Holofoil-Trainer/dp/B0HG27QLDL",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-24T21:41:32.841Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -84,7 +84,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -110,7 +110,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-19T18:47:36.924Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pokemon-tcg-violet-prismatic-evolutions-super-premium/dp/b0dyr8d7yc",
+    "name": "Amazon.com: Pokemon TCG: Scarlet & Violet Prismatic Evolutions Super-Premium Collection | 15 Packs, 65 Card Sleeves, Full Art Foil Promo Card, Deck Box, Playmat, Code Card : Toys &",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pokemon-TCG-Violet-Prismatic-Evolutions-Super-Premium/dp/B0DYR8D7YC",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-11-24T23:01:57.686Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -125,7 +140,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-05T18:08:52.008Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -152,21 +167,6 @@
     ]
   },
   {
-    "id": "https://www.amazon.com/pokemon-tcg-violet-prismatic-evolutions-super-premium/dp/b0dyr8d7yc",
-    "name": "Amazon.com: Pokemon TCG: Scarlet & Violet Prismatic Evolutions Super-Premium Collection | 15 Packs, 65 Card Sleeves, Full Art Foil Promo Card, Deck Box, Playmat, Code Card : Toys &",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pokemon-TCG-Violet-Prismatic-Evolutions-Super-Premium/dp/B0DYR8D7YC",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
     "id": "https://www.amazon.com/random-pokemon-japanese-booster-pack/dp/b0d81jczhy",
     "name": "Amazon.com: Random Pokemon Japanese Booster Pack Lot of 4 : Toys & Games",
     "retailer": "Amazon",
@@ -176,7 +176,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-15T08:04:21.374Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -191,7 +191,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-10T04:23:32.254Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -206,7 +206,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-17T08:56:24.548Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -221,22 +221,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-08T04:09:59.262Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
-    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
-    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-12-03T18:25:40.795Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -251,7 +236,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/meta-labwear-pokemon-tcg-guaranteed/dp/b016by59po",
+    "name": "Amazon.com: Pokemon TCG : 100 Card LOT Rare, COM/UNC, Holo & Guaranteed EX, MEGA OR Full Art, : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/meta-labwear-Pokemon-TCG-Guaranteed/dp/B016BY59PO",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-12-03T18:25:40.795Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -266,7 +266,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-01T20:49:21.427Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -281,7 +281,22 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T13:09:36.468Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-delta-reign-trainer/dp/b0hg3mqdwp",
+    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box : Toys & Games",
+    "retailer": "Amazon",
+    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Delta-Reign-Trainer/dp/B0HG3MQDWP",
+    "imageUrl": "",
+    "price": "",
+    "stockState": "IN_STOCK",
+    "availabilitySource": "page-text",
+    "firstSeenAt": "2026-11-21T19:58:52.458Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -296,7 +311,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-14T10:49:45.514Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -328,21 +343,6 @@
     ]
   },
   {
-    "id": "https://www.amazon.com/pok%c3%a9mon-tcg-evolution-delta-reign-trainer/dp/b0hg3mqdwp",
-    "name": "Amazon.com: Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box : Toys & Games",
-    "retailer": "Amazon",
-    "productUrl": "https://www.amazon.com/Pok%C3%A9mon-TCG-Evolution-Delta-Reign-Trainer/dp/B0HG3MQDWP",
-    "imageUrl": "",
-    "price": "",
-    "stockState": "IN_STOCK",
-    "availabilitySource": "page-text",
-    "firstSeenAt": "2026-11-21T19:58:52.458Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
-    "history": []
-  },
-  {
     "id": "https://www.amazon.com/pokemon-tcg-evolutions-perfect-chikorita/dp/b0ggcclcjm",
     "name": "Amazon.com: Pokemon TCG: Mega Evolutions - Perfect Order 3 Pack Blister (Chikorita) : Toys & Games",
     "retailer": "Amazon",
@@ -352,7 +352,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-22T18:30:15.412Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -367,7 +367,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -382,7 +382,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-06T00:00:29.757Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -397,7 +397,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-12-02T16:27:53.362Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -412,7 +412,7 @@
     "stockState": "IN_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-25T05:24:03.624Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -453,9 +453,24 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "BLOCKED",
-    "lastError": "HTTP 429",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
+    "history": []
+  },
+  {
+    "id": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
+    "name": "Pokémon Evolving Skies Elite Trainer Box + Vaporeon Window Tin",
+    "retailer": "Costco",
+    "productUrl": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
+    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:922c6672-4d97-47d0-bb10-59e7c4dbbb3d/as/2351667-847__1.avif",
+    "price": "$47.99",
+    "stockState": "OUT_OF_STOCK",
+    "availabilitySource": "structured-data",
+    "firstSeenAt": "2026-11-21T23:28:33.174Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "OK",
+    "lastError": "",
     "history": []
   },
   {
@@ -468,9 +483,9 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "structured-data",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "OK",
-    "lastError": "",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
+    "lastCheckStatus": "ERROR",
+    "lastError": "Final destination is not a retailer product-detail page",
     "history": [
       {
         "from": "OUT_OF_STOCK",
@@ -505,21 +520,6 @@
     ]
   },
   {
-    "id": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
-    "name": "Pokémon Evolving Skies Elite Trainer Box + Vaporeon Window Tin",
-    "retailer": "Costco",
-    "productUrl": "https://www.costco.com/p/-/pokmon-evolving-skies-elite-trainer-box-vaporeon-window-tin/100983804",
-    "imageUrl": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:922c6672-4d97-47d0-bb10-59e7c4dbbb3d/as/2351667-847__1.avif",
-    "price": "$47.99",
-    "stockState": "OUT_OF_STOCK",
-    "availabilitySource": "structured-data",
-    "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
-    "lastCheckStatus": "BLOCKED",
-    "lastError": "HTTP 429",
-    "history": []
-  },
-  {
     "id": "https://www.amazon.com/pok%c3%a9mon-tcg-celebration-booster-bundle/dp/b0h783fy5z",
     "name": "Amazon.com: Pokémon TCG: 30th Celebration Booster Bundle : Toys & Games",
     "retailer": "Amazon",
@@ -529,7 +529,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-24T23:01:57.686Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -570,7 +570,7 @@
     "stockState": "OUT_OF_STOCK",
     "availabilitySource": "page-text",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
@@ -601,7 +601,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -616,7 +616,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -631,7 +631,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -646,7 +646,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-22T23:52:54.890Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": []
@@ -661,7 +661,7 @@
     "stockState": "UNKNOWN",
     "availabilitySource": "none",
     "firstSeenAt": "2026-11-21T23:28:33.174Z",
-    "lastCheckedAt": "2026-12-30T22:21:57.603Z",
+    "lastCheckedAt": "2026-12-31T02:52:18.894Z",
     "lastCheckStatus": "OK",
     "lastError": "",
     "history": [
