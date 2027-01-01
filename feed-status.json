@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 0,
+      "pagesChecked": 4,
       "itemsWithImages": 118,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 68,
-      "productSearchLinksAvailable": 68,
-      "productPagesMissing": 52,
+      "retailerSearchFallbacks": 67,
+      "productSearchLinksAvailable": 67,
+      "productPagesMissing": 53,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 0,
-        "successfulQueries": 0,
-        "resultLinks": 0,
+        "requests": 15,
+        "successfulQueries": 15,
+        "resultLinks": 135,
         "errors": 0,
-        "bingRequests": 0,
+        "bingRequests": 15,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,8 +55,8 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 163,
-    "uniqueLeads": 119,
+    "searchResults": 166,
+    "uniqueLeads": 123,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
@@ -102,7 +102,7 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 8
+        "results": 11
       },
       {
         "name": "Card shop raffles",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "GameStop giveaways",
@@ -147,7 +147,7 @@
       {
         "name": "Community card giveaways",
         "ok": true,
-        "results": 11
+        "results": 10
       },
       {
         "name": "Drop alerts: TCG Drop Radar",
@@ -155,9 +155,9 @@
         "results": 15
       }
     ],
-    "entrySearchFallbacks": 8,
-    "qualifiedLeads": 8,
-    "rejectedLeads": 111,
+    "entrySearchFallbacks": 9,
+    "qualifiedLeads": 9,
+    "rejectedLeads": 114,
     "discoveryEngine": {
       "version": 7,
       "publisherPagesChecked": 12,
@@ -165,21 +165,21 @@
       "startDatesFound": 0,
       "endDatesFound": 0,
       "prizeImagesFound": 4,
-      "rejectedFalsePositives": 111,
+      "rejectedFalsePositives": 114,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 4,
-        "successfulQueries": 4,
-        "resultLinks": 40,
+        "requests": 19,
+        "successfulQueries": 19,
+        "resultLinks": 175,
         "errors": 0,
-        "bingRequests": 4,
+        "bingRequests": 19,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2027-01-01T10:00:02.000Z",
+    "checkedAt": "2027-01-01T18:05:21.238Z",
     "sources": [
       "TCG Drop Radar"
     ],
