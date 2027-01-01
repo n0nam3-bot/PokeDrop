@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 57,
+    "searchResults": 59,
     "sources": [
       {
         "name": "Restock",
@@ -19,7 +19,7 @@
       {
         "name": "Rare Drop",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Release",
@@ -29,25 +29,25 @@
       {
         "name": "Promo",
         "ok": true,
-        "results": 11
+        "results": 12
       }
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 7,
-      "itemsWithImages": 117,
+      "pagesChecked": 3,
+      "itemsWithImages": 118,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 70,
-      "productSearchLinksAvailable": 70,
-      "productPagesMissing": 50,
+      "retailerSearchFallbacks": 68,
+      "productSearchLinksAvailable": 68,
+      "productPagesMissing": 52,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 30,
-        "successfulQueries": 30,
-        "resultLinks": 294,
+        "requests": 9,
+        "successfulQueries": 9,
+        "resultLinks": 90,
         "errors": 0,
-        "bingRequests": 30,
+        "bingRequests": 9,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 164,
-    "uniqueLeads": 123,
+    "searchResults": 173,
+    "uniqueLeads": 120,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 13,
+    "entryLookupsThisRun": 14,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -77,7 +77,7 @@
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 9
+        "results": 10
       },
       {
         "name": "Pokémon card raffles",
@@ -102,7 +102,7 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 3
+        "results": 11
       },
       {
         "name": "Card shop raffles",
@@ -157,29 +157,29 @@
     ],
     "entrySearchFallbacks": 10,
     "qualifiedLeads": 10,
-    "rejectedLeads": 113,
+    "rejectedLeads": 110,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 13,
-      "prizeDetailsFound": 1,
+      "publisherPagesChecked": 14,
+      "prizeDetailsFound": 2,
       "startDatesFound": 1,
       "endDatesFound": 0,
-      "prizeImagesFound": 5,
-      "rejectedFalsePositives": 113,
+      "prizeImagesFound": 6,
+      "rejectedFalsePositives": 110,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 38,
-        "successfulQueries": 38,
-        "resultLinks": 370,
+        "requests": 13,
+        "successfulQueries": 13,
+        "resultLinks": 130,
         "errors": 0,
-        "bingRequests": 38,
+        "bingRequests": 13,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2026-12-31T21:41:49.034Z",
+    "checkedAt": "2027-01-01T02:23:27.104Z",
     "sources": [
       "TCG Drop Radar"
     ],
