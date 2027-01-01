@@ -1,12 +1,111 @@
 [
  {
-  "date": "2027-01-01T03:30:00.000Z",
+  "date": "2027-01-01T10:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "Masked thieves steal $400,000 in rare Pokémon cards across two violent Sydney ambushes",
+  "summary": "Ultra-rare Pokémon cards worth more than $400,000 have been stolen in two violent robberies targeting collectors in Sydney's southwest, with one victim now offering a $50,000 reward to identify his ...",
+  "source": "The Courier Mail",
+  "publisherUrl": "https://www.couriermail.com.au",
+  "sourceUrl": "https://www.couriermail.com.au/news/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.VcN378reA8MMHXCAlYHClA&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Masked thieves steal $400,000 in rare Pokémon cards across two violent Sydney ambushes"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T23:56:26.838Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.couriermail.com.au/news/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.VcN378reA8MMHXCAlYHClA&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2027-01-01T23:56:26.838Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2027-01-01T08:09:00.000Z",
+  "cat": "Release",
+  "title": "One of Only 10 PSA 10 Glaceon LV.X Pokémon Cards Pulls in $528,000 at Auction",
+  "summary": "A rare Glaceon LV.X Pokémon card from 2008's Majestic Dawn expansion fetched $528,000 at auction, one of just 10 copies graded PSA 10.",
+  "source": "ComicBook.com",
+  "publisherUrl": "https://comicbook.com",
+  "sourceUrl": "https://comicbook.com/collectibles/news/one-of-only-10-psa-10-glaceon-lv-x-pokemon-cards-pulls-in-528000-at-auction/",
+  "imageUrls": [
+   {
+    "url": "https://sb.scorecardresearch.com/p?c1=2&c2=8568956&cj=1",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "var _comscore = _comscore || []; _comscore.push({ c1: '2', c2: \"8568956\", options: { enableFirstPartyCookie: true, bypassUserConsentRequirem"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/LEGO-Pokemon-Blastoise.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "LEGO Report Reveals New Pokemon Set Coming in the First Half of 2027"
+   },
+   {
+    "url": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Obi-Wan-Kenobi-Alec-Guinness.jpg",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Star Wars Dominates Hake’s Auctions List of Biggest Vintage Collectibles of 2026 but Another Franchise Stole the #1 Spot"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T23:56:26.840Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://comicbook.com/collectibles/news/one-of-only-10-psa-10-glaceon-lv-x-pokemon-cards-pulls-in-528000-at-auction/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RcoR-oIlEmD6tB205ZUC6A&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://comicbook.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20only%20glaceon%20pulls%20auction%20majestic%20dawn%20expansion"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20only%20glaceon%20pulls%20auction%20majestic%20dawn%20expansion"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20only%20glaceon%20pulls%20auction%20majestic%20dawn%20expansion"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20only%20glaceon%20pulls%20auction%20majestic%20dawn%20expansion",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2027-01-01T23:56:26.840Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2027-01-01T03:30:19.000Z",
   "cat": "Release",
   "title": "Pokémon TCG Leak Reveals 29 New Cards and New Holo Effect",
-  "summary": "She became a gamer for life at 8, thanks to a copy of Pokémon Red and her Game Boy. Her passion for RPGs, TCGs, and MMOs was combined with work when she came across GameRant in 2021, when she started ...",
-  "source": "Game Rant",
-  "publisherUrl": "https://gamerant.com",
-  "sourceUrl": "https://gamerant.com/pokemon-tcg-valentines-box-themed-set-card-list-leaks/",
+  "summary": "The Pokémon Company is allegedly releasing a new mini set for Pokémon TCG with new cards and holo effect.",
+  "source": "Game Rant on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
   "imageUrls": [
    {
     "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/a_sky_where_latias_and_latios_roam_-_pokemon_gallery_collection-1-aaa442e3de3f132957ee582a57e19174.webp?&fit=crop&w=1600&h=900",
@@ -48,15 +147,9 @@
   "imageLookupAt": "2027-01-01T18:05:16.416Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://gamerant.com/pokemon-tcg-valentines-box-themed-set-card-list-leaks/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ceeYIAMRSg68zQc05toOIQ&pid=News&w=480&h=360&c=14",
+  "url": "https://www.msn.com/en-us/news/other/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.JnA1bJfd4CRgc0TI28wPcg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Amazon",
@@ -75,9 +168,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2027-01-01T18:05:16.416Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2027-01-01T03:00:00.000Z",
@@ -100,21 +191,9 @@
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/iphone-owning-pok%C3%A9mon-fans-should-probably-see-these-casetify-cases/ar-AA2kJxbY",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.-Bc1NJak-6O1o1ZvBeW7LA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2027-01-01T18:05:16.418Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2027-01-01T02:00:00.000Z",
@@ -150,12 +229,6 @@
   "url": "https://www.courant.com/2027/01/01/card-store-west-hartford/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.dAaP4LHHXcGROedQxlCbxA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.courant.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -174,9 +247,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2027-01-01T18:05:16.418Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-31T16:03:00.000Z",
@@ -242,6 +313,43 @@
   "productPageChecks": 1
  },
  {
+  "date": "2026-12-31T16:00:00.000Z",
+  "cat": "Release",
+  "title": "Brand-New Pokémon Lego Set for 2027 Leaked",
+  "summary": "IMDb, the world's most popular and authoritative source for movie, TV and celebrity content.",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66174269/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.RYTuyQ_f9mpgEmuYbr5gOQ&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Brand-New Pokémon Lego Set for 2027 Leaked"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T23:56:26.840Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66174269/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.RYTuyQ_f9mpgEmuYbr5gOQ&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://www.imdb.com",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2027-01-01T23:56:26.840Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-31T14:18:32.000Z",
   "cat": "Restock",
   "title": "New unofficial Pokémon game has 422 Pokémon and 3 regions",
@@ -261,7 +369,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-au/gaming/gaming-platforms/new-unofficial-pokemon-game-has-422-pokemon-and-3-regions/ar-AA2kIXwO",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.r3ti4GEWCavy8BFPM-E_Ag&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -276,7 +383,8 @@
   "productLookupAt": "2027-01-01T18:05:16.419Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.r3ti4GEWCavy8BFPM-E_Ag&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-31T12:41:00.000Z",
@@ -317,6 +425,78 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-31T21:41:42.638Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-31T11:29:00.000Z",
+  "cat": "Release",
+  "title": "Pokémon TCG Pocket Codes (January 2027): Free Promos and Gifts",
+  "summary": "Once the active codes expire, we will move them to this section. Make sure that you redeem the active codes as soon as they are released, so that you don't miss out on the rewards. As you wait for new ...",
+  "source": "Beebom",
+  "publisherUrl": "https://beebom.com",
+  "sourceUrl": "https://beebom.com/pokemon-tcg-pocket-codes/",
+  "imageUrls": [
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Official-Website.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon TCG Pocket Code Redemption website"
+   },
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Support-ID.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon TCG Pocket Support ID menu"
+   },
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Gift-Mail-Box.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon TCG Pocket Gift Mail Box"
+   },
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Twitch-Drop.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon TCG Pocket Twitch Drop"
+   },
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2026/04/pokemon-tcg-pocket-hourglass.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "How to Get Free Pokemon TCG Pocket Pack Hourglasses"
+   },
+   {
+    "url": "https://static.beebom.com/wp-content/uploads/2026/04/Pokemon-TCG-Pocket-Pulsing-Aura-card-list.jpg?quality=75&strip=all",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "Pokemon TCG Pocket Pulsing Aura Set Card List"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T02:23:21.969Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://beebom.com/pokemon-tcg-pocket-codes/",
+  "thumbUrl": "",
+  "siteUrl": "https://beebom.com",
+  "productSearchLinks": [
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
+   },
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
+   }
+  ],
+  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire",
+  "productSearchRetailer": "Target",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2027-01-01T02:23:21.969Z",
   "productLookupVersion": 7
  },
  {
@@ -806,7 +986,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.pokemon.com/us/news/get-new-years-gifts-in-pokemon-trading-card-game-live",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.meag3XET7dVNGRq57hd2yw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.pokemon.com",
   "productSearchLinks": [
    {
@@ -826,79 +1005,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-31T21:41:43.510Z",
-  "productLookupVersion": 7
- },
- {
-  "date": "2026-12-30T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon TCG Pocket Codes (January 2027): Free Promos and Gifts",
-  "summary": "Once the active codes expire, we will move them to this section. Make sure that you redeem the active codes as soon as they are released, so that you don't miss out on the rewards. As you wait for new ...",
-  "source": "Beebom",
-  "publisherUrl": "https://beebom.com",
-  "sourceUrl": "https://beebom.com/pokemon-tcg-pocket-codes/",
-  "imageUrls": [
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Official-Website.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon TCG Pocket Code Redemption website"
-   },
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Support-ID.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon TCG Pocket Support ID menu"
-   },
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Gift-Mail-Box.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon TCG Pocket Gift Mail Box"
-   },
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2025/11/Twitch-Drop.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon TCG Pocket Twitch Drop"
-   },
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2026/04/pokemon-tcg-pocket-hourglass.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "How to Get Free Pokemon TCG Pocket Pack Hourglasses"
-   },
-   {
-    "url": "https://static.beebom.com/wp-content/uploads/2026/04/Pokemon-TCG-Pocket-Pulsing-Aura-card-list.jpg?quality=75&strip=all",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemon TCG Pocket Pulsing Aura Set Card List"
-   }
-  ],
-  "imageLookupAt": "2027-01-01T02:23:21.969Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://beebom.com/pokemon-tcg-pocket-codes/",
-  "thumbUrl": "",
-  "siteUrl": "https://beebom.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire"
-   }
-  ],
-  "productSearchUrl": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20pocket%20codes%20free%20gifts%20once%20active%20expire",
-  "productSearchRetailer": "Target",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2027-01-01T02:23:21.969Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.meag3XET7dVNGRq57hd2yw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-30T16:00:00.000Z",
@@ -1210,6 +1318,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/music/articles/pok-mon-brings-back-blastoise-193519050.html",
+  "thumbUrl": "",
   "siteUrl": "https://www.cbr.com",
   "productSearchLinks": [
    {
@@ -1229,8 +1338,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-31T15:34:53.637Z",
-  "productLookupVersion": 7,
-  "thumbUrl": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-30T11:24:00.000Z",
@@ -2310,6 +2418,43 @@
   "thumbUrl": "https://www.bing.com/th?id=ONUT.MybA1Ios_xHqUyTO0eS4qQ&pid=News&w=480&h=360&c=14"
  },
  {
+  "date": "2026-12-29T15:17:00.000Z",
+  "cat": "Rare Drop",
+  "title": "This Week in Pokémon GO: 28 December - 3 January, 2027",
+  "summary": "Happy new year, Trainers! Bring in the New Year with increased odds of encountering Shiny Abra, Shiny Aipom, and Shiny Popplio. Flashback to Treecko Community Day Classic for the first weekend event ...",
+  "source": "Pokémon GO Hub",
+  "publisherUrl": "https://pokemongohub.net",
+  "sourceUrl": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.STvlHGgVS27a072IMjYNzw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "This Week in Pokémon GO: 28 December - 3 January, 2027"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T23:56:26.841Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.STvlHGgVS27a072IMjYNzw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2027-01-01T23:56:26.841Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
   "date": "2026-12-29T14:52:49.000Z",
   "cat": "Deals",
   "title": "Mexican dentist accepting Pokémon cards as payment",
@@ -2684,7 +2829,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/gaming/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -2703,7 +2847,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T17:40:34.360Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T07:14:43.000Z",
@@ -2745,6 +2890,43 @@
   "productLookupAt": "2026-12-29T23:00:34.714Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.YgXXADBA_aR8PuIyKTz_WA&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-29T06:50:19.000Z",
+  "cat": "Release",
+  "title": "Pokémon winds & waves leak reveals major changes to Pokémon battles",
+  "summary": "New Pokémon Winds & Waves leaks have revealed huge changes to the battle system, ones that will drastically alter the future of the mainline entries.",
+  "source": "Comic Book Resources on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-winds-waves-leak-reveals-major-changes-to-pok%C3%A9mon-battles/ar-AA2kxYbW",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.XRu7ee7jF1slc1IKlYbgRw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Pokémon winds & waves leak reveals major changes to Pokémon battles"
+   }
+  ],
+  "imageLookupAt": "2027-01-01T23:56:27.326Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-winds-waves-leak-reveals-major-changes-to-pok%C3%A9mon-battles/ar-AA2kxYbW",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.XRu7ee7jF1slc1IKlYbgRw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2027-01-01T23:56:27.326Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
  },
  {
   "date": "2026-12-29T06:14:00.000Z",
@@ -3201,14 +3383,14 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.mlive.com/sweepstakes-casinos/2026/12/our-list-of-sweeps-casinos-rounds-up-12-platforms-before-year-end.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-31T21:41:43.533Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-28T23:30:00.000Z",
-  "cat": "Rare Drop",
+  "cat": "Restock",
   "title": "Pokémon TCG Wonderful Waters Collection Releases January 2027",
   "summary": "While the latest set is making less waves in Pokémon TCG than expected, there's another new release coming very soon just around the corner.",
   "source": "Yahoo",
@@ -3591,7 +3773,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gonintendo.com/contents/68572-pokemon-tcg-mega-evolution-flowing-fists-prerelease-event-detailed",
-  "thumbUrl": "",
   "siteUrl": "https://gonintendo.com",
   "productSearchLinks": [
    {
@@ -3611,7 +3792,8 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T02:02:53.207Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": ""
  },
  {
   "date": "2026-12-28T09:39:00.000Z",
@@ -5192,208 +5374,5 @@
   "productLookupAt": "2026-12-27T09:10:05.629Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.VmvvdF0TPUdYZyTGvC8UWA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-26T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Winds and Waves Leak Reveals New Travel Mechanic",
-  "summary": "Pokémon Winds and Waves has sprung a major leak once again, with new early gameplay footage releasing online. This latest leak has included several new looks at the game (albeit i ...",
-  "source": "IMDb",
-  "publisherUrl": "https://www.imdb.com",
-  "sourceUrl": "https://www.imdb.com/news/ni66169660/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Winds and Waves Leak Reveals New Travel Mechanic"
-   }
-  ],
-  "imageLookupAt": "2026-12-25T20:28:38.832Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.imdb.com/news/ni66169660/",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-25T20:28:38.832Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.myZKOfcfTw0I5mPj4K8_KA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-26T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Is Reviving Its Classic 1996 Toy Line For 30th Anniversary",
-  "summary": "Pokémon has been a phenomenon for nearly 30 years. Although Pokémon Sword/Shield and Pokémon Scarlet/Violet have been big sellers for The Pokémon Company, skyrocketing into th ...",
-  "source": "IMDb",
-  "publisherUrl": "https://www.imdb.com",
-  "sourceUrl": "https://www.imdb.com/news/ni66169962/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.eu2vC31vYEQB08PmOV61TQ&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Is Reviving Its Classic 1996 Toy Line For 30th Anniversary"
-   }
-  ],
-  "imageLookupAt": "2026-12-29T09:50:35.031Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.imdb.com/news/ni66169962/",
-  "siteUrl": "https://www.imdb.com",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-29T09:50:35.031Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.eu2vC31vYEQB08PmOV61TQ&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-26T16:00:00.000Z",
-  "cat": "Release",
-  "title": "Pokémon Winds & Waves Gameplay Has Leaked",
-  "summary": "Pokémon fans have spent much of 2026 knowing what their next starter Pokémon will look like, but very little about how they'll actually be battling with them. Thankfully, an u ...",
-  "source": "IMDb",
-  "publisherUrl": "https://www.imdb.com",
-  "sourceUrl": "https://www.imdb.com/news/ni66168348/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.hJi_Ie2QyF2xs0kgxmuXYg&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Pokémon Winds & Waves Gameplay Has Leaked"
-   }
-  ],
-  "imageLookupAt": "2026-12-28T07:40:39.226Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.imdb.com/news/ni66168348/",
-  "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-28T07:40:39.226Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.hJi_Ie2QyF2xs0kgxmuXYg&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-26T14:59:00.000Z",
-  "cat": "Rare Drop",
-  "title": "One Dentist Will Let You Pay For Root Canals With Rare Pokémon Cards",
-  "summary": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic ...",
-  "source": "Kotaku",
-  "publisherUrl": "https://kotaku.com",
-  "sourceUrl": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
-  "imageUrls": [
-   {
-    "url": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemonsmile"
-   },
-   {
-    "url": "https://kotaku.com/app/uploads/2026/11/pokemonchristmas.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemonchristmas"
-   },
-   {
-    "url": "https://kotaku.com/app/uploads/2026/12/pokemonsmile-160x160.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Pokemonsmile"
-   },
-   {
-    "url": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-160x160.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "div> One Dentist Will Let You Pay For Root Canals With Rare Pokémon Cards Newly Uncovered Design Documents Reveal That GoldenEye 007’s Origi"
-   }
-  ],
-  "imageLookupAt": "2026-12-27T16:27:18.350Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
-  "siteUrl": "https://kotaku.com",
-  "productSearchLinks": [
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20will%20root%20canals%20david%20ochoa%20collector"
-   },
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20will%20root%20canals%20david%20ochoa%20collector"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20dentist%20will%20root%20canals%20david%20ochoa%20collector"
-   }
-  ],
-  "productSearchUrl": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20will%20root%20canals%20david%20ochoa%20collector",
-  "productSearchRetailer": "Amazon",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-27T16:27:18.350Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.8g4UuHhcqOv7uz6Yj8POZw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-26T14:03:00.000Z",
-  "cat": "Promo",
-  "title": "Jackpot Arena Promo Code ROTORIPS: Deposit $5, Get $5 for 12/26",
-  "summary": "Packs start at $1, and the Jackpot Arena promo code ROTORIPS bonus turns a $5 deposit into $10 to spend. On every tier, the minimum card value sits below the pack price, so a rip can return less than ...",
-  "source": "RotoWire",
-  "publisherUrl": "https://www.rotowire.com",
-  "sourceUrl": "https://www.rotowire.com/news/jackpot-arena-promo-code-rotorips-deposit-5-get-5-for-12-26-153922",
-  "imageUrls": [
-   {
-    "url": "https://res.cloudinary.com/rotowire/image/upload/ar_16:7,c_fill,dpr_auto,f_auto,g_auto:custom_no_override,q_auto,w_auto/m8zqzt7nd6xhsqst4qnx.jpg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Jackpot Arena Promo Code ROTORIPS: Deposit $5, Get $5 for 12/26"
-   },
-   {
-    "url": "https://assets.rotowire.com/images/photos/blake-weishaar.png",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Author Image"
-   },
-   {
-    "url": "https://assets.rotowire.com/images/rebrand-assets/helpline-ma.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "The MA Problem Gambling Helpline"
-   },
-   {
-    "url": "https://assets.rotowire.com/images/rebrand-assets/gamesense.svg",
-    "label": "ITEM IMAGE",
-    "kind": "product",
-    "alt": "Gamesense"
-   }
-  ],
-  "imageLookupAt": "2026-12-27T02:12:34.803Z",
-  "imageLookupStatus": "found",
-  "imageLookupVersion": 7,
-  "url": "https://www.rotowire.com/news/jackpot-arena-promo-code-rotorips-deposit-5-get-5-for-12-26-153922",
-  "siteUrl": "https://www.rotowire.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-27T02:12:34.803Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.EUofBB_Nco0lTheGZ6Iw4w&pid=News&w=480&h=360&c=14"
  }
 ]
