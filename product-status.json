@@ -1,12 +1,12 @@
 {
   "state": "ok",
-  "lastScanAt": "2026-12-31T22:52:28.257Z",
+  "lastScanAt": "2027-01-01T03:27:25.833Z",
   "retailersChecked": 10,
   "retailersReached": 10,
   "retailersWithProducts": 1,
   "productsFound": 35,
   "productsChecked": 38,
-  "productsVerified": 32,
+  "productsVerified": 31,
   "alertsSent": 0,
   "sources": [
     {
@@ -34,7 +34,7 @@
       "productsFound": 0,
       "pagesChecked": 1,
       "method": "none",
-      "error": "Retailer search page loaded but did not expose matching product-detail links in its HTML | bing-rss: response contained no matching product-detail links | bing-html: response contained no matching product-detail links | duckduckgo-html: res"
+      "error": "Final destination is not a retailer product-detail page"
     },
     {
       "retailer": "Best Buy",
@@ -101,7 +101,8 @@
     }
   ],
   "errors": [
-    "Amazon: Product detail page did not confirm a Pokémon TCG item"
+    "Amazon: Product detail page did not confirm a Pokémon TCG item",
+    "Walmart: Final destination is not a retailer product-detail page"
   ],
   "search": {
     "requests": 37,
