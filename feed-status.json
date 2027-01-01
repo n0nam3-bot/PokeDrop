@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 59,
+    "searchResults": 57,
     "sources": [
       {
         "name": "Restock",
@@ -14,7 +14,7 @@
       {
         "name": "Deals",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Rare Drop",
@@ -24,7 +24,7 @@
       {
         "name": "Release",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Promo",
@@ -34,7 +34,7 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 3,
+      "pagesChecked": 0,
       "itemsWithImages": 118,
       "verifiedProductPages": 0,
       "retailerSearchFallbacks": 68,
@@ -43,11 +43,11 @@
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 9,
-        "successfulQueries": 9,
-        "resultLinks": 90,
+        "requests": 0,
+        "successfulQueries": 0,
+        "resultLinks": 0,
         "errors": 0,
-        "bingRequests": 9,
+        "bingRequests": 0,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 173,
-    "uniqueLeads": 120,
+    "searchResults": 163,
+    "uniqueLeads": 119,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 14,
+    "entryLookupsThisRun": 12,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -72,12 +72,12 @@
       {
         "name": "TCG raffles",
         "ok": true,
-        "results": 12
+        "results": 11
       },
       {
         "name": "Pokémon card giveaways",
         "ok": true,
-        "results": 10
+        "results": 9
       },
       {
         "name": "Pokémon card raffles",
@@ -102,12 +102,12 @@
       {
         "name": "Card shop giveaways",
         "ok": true,
-        "results": 11
+        "results": 8
       },
       {
         "name": "Card shop raffles",
         "ok": true,
-        "results": 11
+        "results": 8
       },
       {
         "name": "Target giveaways",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 11
+        "results": 9
       },
       {
         "name": "GameStop giveaways",
@@ -155,31 +155,31 @@
         "results": 15
       }
     ],
-    "entrySearchFallbacks": 10,
-    "qualifiedLeads": 10,
-    "rejectedLeads": 110,
+    "entrySearchFallbacks": 8,
+    "qualifiedLeads": 8,
+    "rejectedLeads": 111,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 14,
-      "prizeDetailsFound": 2,
-      "startDatesFound": 1,
+      "publisherPagesChecked": 12,
+      "prizeDetailsFound": 0,
+      "startDatesFound": 0,
       "endDatesFound": 0,
-      "prizeImagesFound": 6,
-      "rejectedFalsePositives": 110,
+      "prizeImagesFound": 4,
+      "rejectedFalsePositives": 111,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 13,
-        "successfulQueries": 13,
-        "resultLinks": 130,
+        "requests": 4,
+        "successfulQueries": 4,
+        "resultLinks": 40,
         "errors": 0,
-        "bingRequests": 13,
+        "bingRequests": 4,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2027-01-01T02:23:27.104Z",
+    "checkedAt": "2027-01-01T10:00:02.000Z",
     "sources": [
       "TCG Drop Radar"
     ],

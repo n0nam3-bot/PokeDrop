@@ -19,7 +19,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.rotowire.com/news/betr-rips-promo-code-rotorips-rip-20-get-20-december-31-155177",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.rotowire.com",
   "productUrl": "",
   "productRetailer": "",
@@ -34,7 +33,34 @@
   "productLookupAt": "2027-01-01T02:23:21.968Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14"
+ },
+ {
+  "date": "2026-12-31T16:00:00.000Z",
+  "cat": "Rare Drop",
+  "title": "New Lego Pokémon Set Leaked Featuring A Fan-Favorite",
+  "summary": "Pokémon has been massively successful in the wake of its 30th anniversary, and has no doubt endeared many new generations of fans to the world of Pocket Monsters. That goes for m ...",
+  "source": "IMDb",
+  "publisherUrl": "https://www.imdb.com",
+  "sourceUrl": "https://www.imdb.com/news/ni66171953/",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.oNHWUr5LAuvcAM1wm1zQPw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "New LEGO Pokémon set leaked featuring a fan-favorite"
+   }
+  ],
+  "imageLookupAt": "2026-12-31T07:01:29.350Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.imdb.com/news/ni66171953/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.7xFm5h0-8r-U7kLqqWCdmg&pid=News&w=480&h=360&c=14",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2026-12-31T07:01:29.350Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 1
  },
  {
   "date": "2026-12-31T12:41:00.000Z",
@@ -478,20 +504,9 @@
   "url": "https://cardlines.com/complete-a-pokemon-30th-celebration-master-set/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.9ux2l6vqZAiYJ9F4TqLbjQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://cardlines.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2027-01-01T02:23:21.969Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-30T20:04:39.000Z",
@@ -513,10 +528,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-ca/money/investment/300k-pok%C3%A9mon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles/ar-AA2kEspj",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.iikm-WH_tlslzKzS_PCxAQ&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-31T07:01:27.828Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.iikm-WH_tlslzKzS_PCxAQ&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-30T19:45:18.000Z",
@@ -649,12 +664,6 @@
   "url": "https://beebom.com/pokemon-tcg-pocket-codes/",
   "thumbUrl": "",
   "siteUrl": "https://beebom.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "Target",
@@ -673,9 +682,7 @@
   "productSearchRetailer": "Target",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2027-01-01T02:23:21.969Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-30T16:00:00.000Z",
@@ -934,7 +941,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-brings-back-blastoise-machamp-with-4-new-tcg-releases-coming-january-23/ar-AA2kDOO8",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZmuRZUuhE07vNXfQ2qaVPw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -953,7 +959,8 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-31T00:17:16.245Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.ZmuRZUuhE07vNXfQ2qaVPw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-30T11:35:00.000Z",
@@ -1327,43 +1334,6 @@
   "productLookupAt": "2026-12-30T18:40:56.483Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.TFNRQpo0uxktqpVn4FxVGw&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-30T06:13:29.000Z",
-  "cat": "Restock",
-  "title": "New LEGO Pokémon set leaked featuring a fan-favorite",
-  "summary": "If you've been holding off on the more expensive inaugural LEGO Pokémon sets, more are coming in 2027, and there's something special for fans.",
-  "source": "Screen Rant on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-ca/gaming/the-pokemon-company/new-lego-pok%C3%A9mon-set-leaked-featuring-a-fan-favorite/ar-AA2kEwLx",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.oNHWUr5LAuvcAM1wm1zQPw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "New LEGO Pokémon set leaked featuring a fan-favorite"
-   }
-  ],
-  "imageLookupAt": "2026-12-31T07:01:29.350Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-ca/gaming/the-pokemon-company/new-lego-pok%C3%A9mon-set-leaked-featuring-a-fan-favorite/ar-AA2kEwLx",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-31T07:01:29.350Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 1,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.oNHWUr5LAuvcAM1wm1zQPw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-30T06:02:27.000Z",
@@ -1976,11 +1946,11 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.rotowire.com/news/betr-rips-promo-code-rotorips-rip-20-get-20-december-29-154672",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.rotowire.com",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-31T07:01:30.102Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.xvUyLpTKrjzIgHHR4pmZqQ&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T16:00:00.000Z",
@@ -2481,6 +2451,47 @@
  {
   "date": "2026-12-29T07:14:43.000Z",
   "cat": "Release",
+  "title": "Dentist accepting Pokémon cards as payment for procedures",
+  "summary": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
+  "source": "UPI on MSN",
+  "publisherUrl": "https://www.msn.com",
+  "sourceUrl": "https://www.msn.com/en-us/gaming/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
+  "imageUrls": [
+   {
+    "url": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14",
+    "label": "ARTICLE IMAGE",
+    "kind": "article",
+    "alt": "Dentist accepting Pokémon cards as payment for procedures"
+   }
+  ],
+  "imageLookupAt": "2026-12-29T17:40:34.360Z",
+  "imageLookupStatus": "not-found",
+  "imageLookupVersion": 7,
+  "url": "https://www.msn.com/en-us/gaming/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14",
+  "productSearchLinks": [
+   {
+    "retailer": "TCGplayer",
+    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
+   },
+   {
+    "retailer": "Amazon",
+    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
+   },
+   {
+    "retailer": "Target",
+    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
+   }
+  ],
+  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients",
+  "productSearchRetailer": "TCGplayer",
+  "productLookupStatus": "search-fallback",
+  "productLookupAt": "2026-12-29T17:40:34.360Z",
+  "productLookupVersion": 7
+ },
+ {
+  "date": "2026-12-29T07:14:43.000Z",
+  "cat": "Release",
   "title": "Dentist accepts Pokémon cards as payment for procedures",
   "summary": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
   "source": "UPI on MSN",
@@ -2518,47 +2529,6 @@
   "productLookupAt": "2026-12-29T23:00:34.714Z",
   "productLookupVersion": 7,
   "thumbUrl": "https://www.bing.com/th?id=ONUT.YgXXADBA_aR8PuIyKTz_WA&pid=News&w=480&h=360&c=14"
- },
- {
-  "date": "2026-12-29T07:14:43.000Z",
-  "cat": "Release",
-  "title": "Dentist accepting Pokémon cards as payment for procedures",
-  "summary": "A dentist in Mexico is encouraging patients to prioritize their health by accepting an unusual form of payment for procedures: Pokémon cards.",
-  "source": "UPI on MSN",
-  "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/money/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "Dentist accepting Pokémon cards as payment for procedures"
-   }
-  ],
-  "imageLookupAt": "2026-12-29T17:40:34.360Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/money/general/dentist-accepting-pok%C3%A9mon-cards-as-payment-for-procedures/ar-AA2kyJry",
-  "productSearchLinks": [
-   {
-    "retailer": "TCGplayer",
-    "url": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
-   },
-   {
-    "retailer": "Amazon",
-    "url": "https://www.amazon.com/s?k=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
-   },
-   {
-    "retailer": "Target",
-    "url": "https://www.target.com/s?searchTerm=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients"
-   }
-  ],
-  "productSearchUrl": "https://www.tcgplayer.com/search/pokemon/product?q=Pokemon%20TCG%20dentist%20accepting%20payment%20procedures%20mexico%20encouraging%20patients",
-  "productSearchRetailer": "TCGplayer",
-  "productLookupStatus": "search-fallback",
-  "productLookupAt": "2026-12-29T17:40:34.360Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.q9XfkpIUkGgpBUelFseUCw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T06:14:00.000Z",
@@ -3015,10 +2985,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.mlive.com/sweepstakes-casinos/2026/12/our-list-of-sweeps-casinos-rounds-up-12-platforms-before-year-end.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-31T21:41:43.533Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-28T23:30:00.000Z",
@@ -3307,6 +3277,7 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://sports.yahoo.com/mens-college-basketball/articles/college-basketball-meets-pok-mon-204657107.html",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.twtQMbRE3pfHoYHrr_8LiQ&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -3325,8 +3296,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T02:02:52.625Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.twtQMbRE3pfHoYHrr_8LiQ&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-28T12:36:00.000Z",
@@ -3477,7 +3447,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://gamerant.com/pokemon-tcg-cards-pikachu-outsell-charizard-30th-anniversary-celebration/",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.rpxo0kpHqkQkCyZ1R3DpPw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productSearchLinks": [
    {
@@ -3497,7 +3466,8 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-28T18:28:17.630Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.rpxo0kpHqkQkCyZ1R3DpPw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-28T09:28:00.000Z",
@@ -3728,6 +3698,7 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.LcRW6IeMaBtaL_utEhOsvw&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.npr.org",
   "productSearchLinks": [
    {
@@ -3747,8 +3718,7 @@
   "productSearchRetailer": "Amazon",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T17:40:36.650Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.LcRW6IeMaBtaL_utEhOsvw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-27T22:24:00.000Z",
