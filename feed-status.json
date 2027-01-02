@@ -4,7 +4,7 @@
   "news": {
     "sourceCount": 5,
     "sourcesResponded": 5,
-    "searchResults": 56,
+    "searchResults": 141,
     "sources": [
       {
         "name": "Restock",
@@ -19,12 +19,12 @@
       {
         "name": "Rare Drop",
         "ok": true,
-        "results": 11
+        "results": 12
       },
       {
         "name": "Release",
         "ok": true,
-        "results": 12
+        "results": 96
       },
       {
         "name": "Promo",
@@ -34,20 +34,20 @@
     ],
     "itemImageDiscovery": {
       "version": 7,
-      "pagesChecked": 1,
-      "itemsWithImages": 118,
+      "pagesChecked": 18,
+      "itemsWithImages": 102,
       "verifiedProductPages": 0,
-      "retailerSearchFallbacks": 67,
-      "productSearchLinksAvailable": 67,
-      "productPagesMissing": 53,
+      "retailerSearchFallbacks": 62,
+      "productSearchLinksAvailable": 62,
+      "productPagesMissing": 58,
       "productDetailPagesChecked": 5,
       "imageErrors": 0,
       "search": {
-        "requests": 3,
-        "successfulQueries": 3,
-        "resultLinks": 30,
+        "requests": 89,
+        "successfulQueries": 89,
+        "resultLinks": 844,
         "errors": 0,
-        "bingRequests": 3,
+        "bingRequests": 89,
         "duckDuckGoRequests": 0
       }
     }
@@ -55,12 +55,12 @@
   "raffles": {
     "sourceCount": 17,
     "sourcesResponded": 17,
-    "searchResults": 175,
-    "uniqueLeads": 137,
+    "searchResults": 164,
+    "uniqueLeads": 122,
     "savedLeads": 6,
     "directEntryLinksFound": 6,
     "directEntryLinksMissing": 0,
-    "entryLookupsThisRun": 19,
+    "entryLookupsThisRun": 17,
     "entryLookupErrors": 0,
     "historyDays": 365,
     "sources": [
@@ -87,7 +87,7 @@
       {
         "name": "Booster box prizes",
         "ok": true,
-        "results": 4
+        "results": 0
       },
       {
         "name": "Elite Trainer Box prizes",
@@ -97,7 +97,7 @@
       {
         "name": "TCG sweepstakes",
         "ok": true,
-        "results": 7
+        "results": 12
       },
       {
         "name": "Card shop giveaways",
@@ -117,7 +117,7 @@
       {
         "name": "Walmart giveaways",
         "ok": true,
-        "results": 23
+        "results": 11
       },
       {
         "name": "GameStop giveaways",
@@ -155,31 +155,31 @@
         "results": 15
       }
     ],
-    "entrySearchFallbacks": 17,
-    "qualifiedLeads": 17,
-    "rejectedLeads": 120,
+    "entrySearchFallbacks": 14,
+    "qualifiedLeads": 14,
+    "rejectedLeads": 108,
     "discoveryEngine": {
       "version": 7,
-      "publisherPagesChecked": 19,
-      "prizeDetailsFound": 0,
-      "startDatesFound": 0,
-      "endDatesFound": 0,
+      "publisherPagesChecked": 17,
+      "prizeDetailsFound": 1,
+      "startDatesFound": 1,
+      "endDatesFound": 1,
       "prizeImagesFound": 5,
-      "rejectedFalsePositives": 120,
+      "rejectedFalsePositives": 108,
       "entryLinksValidated": 0,
       "search": {
-        "requests": 31,
-        "successfulQueries": 31,
-        "resultLinks": 310,
+        "requests": 97,
+        "successfulQueries": 97,
+        "resultLinks": 924,
         "errors": 0,
-        "bingRequests": 31,
+        "bingRequests": 97,
         "duckDuckGoRequests": 0
       }
     }
   },
   "failures": [],
   "dropFeeds": {
-    "checkedAt": "2027-01-02T04:57:14.813Z",
+    "checkedAt": "2027-01-02T11:58:31.034Z",
     "sources": [
       "TCG Drop Radar"
     ],
@@ -190,6 +190,6 @@
     "upcoming": 0,
     "withEntryLink": 6,
     "withImage": 5,
-    "newsImagesAdded": 0
+    "newsImagesAdded": 9
   }
 }
