@@ -1,12 +1,49 @@
 [
  {
-  "date": "2027-01-01T10:00:00.000Z",
+  "date": "2027-01-01T16:00:00.000Z",
+  "cat": "Restock",
+  "title": "Hobby Lords turned down millions betting scarcity beats the retail slump",
+  "summary": "While chains fold and main streets empty, a Dunedin trading card retailer is expanding fast enough to say no to outside money. The lesson for retailers is where discretionary spending has gone, not ...",
+  "source": "b2bnews",
+  "publisherUrl": "https://b2bnews.co.nz",
+  "sourceUrl": "https://b2bnews.co.nz/news/hobby-lords-rejects-multimillion-buyout-as-card-boom-grows/",
+  "imageUrls": [
+   {
+    "url": "https://b2bnews.co.nz/wp-content/uploads/2027/01/dunedins-hobby-boom-is-turning-into-a-serious-retail-bet.webp",
+    "label": "ITEM IMAGE",
+    "kind": "product",
+    "alt": "A vibrant collection of Pokemon trading cards featuring iconic Pokeball design and Pokemon logo."
+   }
+  ],
+  "imageLookupAt": "2027-01-02T04:57:07.646Z",
+  "imageLookupStatus": "found",
+  "imageLookupVersion": 7,
+  "url": "https://b2bnews.co.nz/news/hobby-lords-rejects-multimillion-buyout-as-card-boom-grows/",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.yQ6ZwpJKR83bavt7KQYasw&pid=News&w=480&h=360&c=14",
+  "siteUrl": "https://b2bnews.co.nz",
+  "productUrl": "",
+  "productRetailer": "",
+  "productName": "",
+  "productPrice": "",
+  "productAvailability": "",
+  "productLinks": [],
+  "productSearchLinks": [],
+  "productSearchUrl": "",
+  "productSearchRetailer": "",
+  "productLookupStatus": "not-found",
+  "productLookupAt": "2027-01-02T04:57:07.646Z",
+  "productLookupVersion": 7,
+  "productPageChecks": 0,
+  "productVerifiedAt": ""
+ },
+ {
+  "date": "2027-01-01T15:53:00.000Z",
   "cat": "Rare Drop",
   "title": "Masked thieves steal $400,000 in rare Pokémon cards across two violent Sydney ambushes",
   "summary": "Ultra-rare Pokémon cards worth more than $400,000 have been stolen in two violent robberies targeting collectors in Sydney's southwest, with one victim now offering a $50,000 reward to identify his ...",
-  "source": "The Courier Mail",
-  "publisherUrl": "https://www.couriermail.com.au",
-  "sourceUrl": "https://www.couriermail.com.au/news/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
+  "source": "Daily Telegraph",
+  "publisherUrl": "https://www.dailytelegraph.com.au",
+  "sourceUrl": "https://www.dailytelegraph.com.au/truecrimeaustralia/police-courts-nsw/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.VcN378reA8MMHXCAlYHClA&pid=News&w=480&h=360&c=14",
@@ -18,23 +55,11 @@
   "imageLookupAt": "2027-01-01T23:56:26.838Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.couriermail.com.au/news/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
+  "url": "https://www.dailytelegraph.com.au/truecrimeaustralia/police-courts-nsw/masked-thieves-steal-400000-in-rare-pokemon-cards-across-two-violent-sydney-ambushes/news-story/6130e6d19c1a0bbc80b4dc0ff2ea02c6",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.VcN378reA8MMHXCAlYHClA&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2027-01-01T23:56:26.838Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2027-01-01T08:09:00.000Z",
@@ -70,12 +95,6 @@
   "url": "https://comicbook.com/collectibles/news/one-of-only-10-psa-10-glaceon-lv-x-pokemon-cards-pulls-in-528000-at-auction/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.RcoR-oIlEmD6tB205ZUC6A&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://comicbook.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -94,9 +113,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2027-01-01T23:56:26.840Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2027-01-01T03:30:19.000Z",
@@ -105,7 +122,7 @@
   "summary": "The Pokémon Company is allegedly releasing a new mini set for Pokémon TCG with new cards and holo effect.",
   "source": "Game Rant on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/news/other/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
+  "sourceUrl": "https://www.msn.com/en-us/technology/general/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
   "imageUrls": [
    {
     "url": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/a_sky_where_latias_and_latios_roam_-_pokemon_gallery_collection-1-aaa442e3de3f132957ee582a57e19174.webp?&fit=crop&w=1600&h=900",
@@ -147,7 +164,7 @@
   "imageLookupAt": "2027-01-01T18:05:16.416Z",
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/news/other/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
+  "url": "https://www.msn.com/en-us/technology/general/pokemon-tcg-leak-reveals-29-new-cards-and-new-holo-effect/ar-AA2kM58N",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.JnA1bJfd4CRgc0TI28wPcg&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://gamerant.com",
   "productSearchLinks": [
@@ -172,7 +189,7 @@
  },
  {
   "date": "2027-01-01T03:00:00.000Z",
-  "cat": "Restock",
+  "cat": "Promo",
   "title": "iPhone-owning Pokémon fans should probably see these Casetify cases",
   "summary": "Casetify knows its audience, clearly ...",
   "source": "T3 on MSN",
@@ -334,20 +351,9 @@
   "url": "https://www.imdb.com/news/ni66174269/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.RYTuyQ_f9mpgEmuYbr5gOQ&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://www.imdb.com",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2027-01-01T23:56:26.840Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-31T14:18:32.000Z",
@@ -388,7 +394,7 @@
  },
  {
   "date": "2026-12-31T12:41:00.000Z",
-  "cat": "Rare Drop",
+  "cat": "Deals",
   "title": "Pokémon Card Dealer PokeBeard Explains Heartwarming Viral Trade With Kid",
   "summary": "A Pokémon card dealer is proving there's more to the hobby than catching 'em all ... after a little boy and his mom reminded him why he fell in love with collecting.",
   "source": "TMZ",
@@ -683,7 +689,7 @@
   "summary": "When the Kabuto King hit 7,000 copies of the same Pokémon card, he spelled out the number on his floor using the cards themselves. A week later, he had 65 more to put away. The collector, who goes by ...",
   "source": "EarlyGame on MSN",
   "publisherUrl": "https://www.msn.com",
-  "sourceUrl": "https://www.msn.com/en-us/gaming/general/the-kabuto-king-has-7-065-copies-of-the-same-pok%C3%A9mon-card/ar-AA2kGG46",
+  "sourceUrl": "https://www.msn.com/en-us/news/other/the-kabuto-king-has-7065-copies-of-the-same-pok%C3%A9mon-card/ar-AA2kGG46",
   "imageUrls": [
    {
     "url": "https://www.bing.com/th?id=ONUT.tW3Oud4h4qwVW39KW1O3vw&pid=News&w=480&h=360&c=14",
@@ -695,14 +701,8 @@
   "imageLookupAt": "2026-12-31T15:34:52.724Z",
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
-  "url": "https://www.msn.com/en-us/gaming/general/the-kabuto-king-has-7-065-copies-of-the-same-pok%C3%A9mon-card/ar-AA2kGG46",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
+  "url": "https://www.msn.com/en-us/news/other/the-kabuto-king-has-7065-copies-of-the-same-pok%C3%A9mon-card/ar-AA2kGG46",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.tW3Oud4h4qwVW39KW1O3vw&pid=News&w=480&h=360&c=14",
   "productSearchLinks": [
    {
     "retailer": "TCGplayer",
@@ -721,10 +721,7 @@
   "productSearchRetailer": "TCGplayer",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-31T15:34:52.724Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": "",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.tW3Oud4h4qwVW39KW1O3vw&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-31T05:01:44.000Z",
@@ -2438,21 +2435,9 @@
   "imageLookupVersion": 7,
   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
   "thumbUrl": "https://www.bing.com/th?id=ONUT.STvlHGgVS27a072IMjYNzw&pid=News&w=480&h=360&c=14",
-  "siteUrl": "",
-  "productUrl": "",
-  "productRetailer": "",
-  "productName": "",
-  "productPrice": "",
-  "productAvailability": "",
-  "productLinks": [],
-  "productSearchLinks": [],
-  "productSearchUrl": "",
-  "productSearchRetailer": "",
   "productLookupStatus": "not-found",
   "productLookupAt": "2027-01-01T23:56:26.841Z",
-  "productLookupVersion": 7,
-  "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-29T14:52:49.000Z",
@@ -2911,7 +2896,6 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.msn.com/en-us/news/other/pok%C3%A9mon-winds-waves-leak-reveals-major-changes-to-pok%C3%A9mon-battles/ar-AA2kxYbW",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.XRu7ee7jF1slc1IKlYbgRw&pid=News&w=480&h=360&c=14",
   "siteUrl": "",
   "productUrl": "",
   "productRetailer": "",
@@ -2926,7 +2910,8 @@
   "productLookupAt": "2027-01-01T23:56:27.326Z",
   "productLookupVersion": 7,
   "productPageChecks": 0,
-  "productVerifiedAt": ""
+  "productVerifiedAt": "",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.XRu7ee7jF1slc1IKlYbgRw&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-29T06:14:00.000Z",
@@ -3383,10 +3368,10 @@
   "imageLookupStatus": "not-found",
   "imageLookupVersion": 7,
   "url": "https://www.mlive.com/sweepstakes-casinos/2026/12/our-list-of-sweeps-casinos-rounds-up-12-platforms-before-year-end.html",
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14",
   "productLookupStatus": "not-found",
   "productLookupAt": "2026-12-31T21:41:43.533Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.i2Qfw2OGaeEU3OdbZEkedA&pid=News&w=480&h=360&c=14"
+  "productLookupVersion": 7
  },
  {
   "date": "2026-12-28T23:30:00.000Z",
@@ -3408,7 +3393,6 @@
   "imageLookupStatus": "found",
   "imageLookupVersion": 7,
   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/pok-mon-tcg-wonderful-waters-073021263.html",
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.SvmDV2RnMj62YTbAvIMOAA&pid=News&w=480&h=360&c=14",
   "siteUrl": "https://opencritic.com",
   "productSearchLinks": [
    {
@@ -3428,7 +3412,8 @@
   "productSearchRetailer": "Pokémon Center",
   "productLookupStatus": "search-fallback",
   "productLookupAt": "2026-12-29T09:50:34.384Z",
-  "productLookupVersion": 7
+  "productLookupVersion": 7,
+  "thumbUrl": "https://www.bing.com/th?id=ONUT.SvmDV2RnMj62YTbAvIMOAA&pid=News&w=480&h=360&c=14"
  },
  {
   "date": "2026-12-28T22:20:31.000Z",
@@ -5349,30 +5334,5 @@
   "productLookupVersion": 7,
   "productPageChecks": 0,
   "productVerifiedAt": ""
- },
- {
-  "date": "2026-12-26T17:29:00.000Z",
-  "cat": "Rare Drop",
-  "title": "From Arceus to Palkia: 6 Legendary Pokémon Who Can Solo Godzilla, Ranked",
-  "summary": "Discover how 6 Legendary Pokémon, from Giratina to Arceus, could use time, space, and cosmic light to defeat Godzilla.",
-  "source": "FandomWire",
-  "publisherUrl": "https://fandomwire.com",
-  "sourceUrl": "https://fandomwire.com/arceus-palkia-legendary-pokemon-who-can-solo-godzilla-ranked/",
-  "imageUrls": [
-   {
-    "url": "https://www.bing.com/th?id=ONUT.VmvvdF0TPUdYZyTGvC8UWA&pid=News&w=480&h=360&c=14",
-    "label": "ARTICLE IMAGE",
-    "kind": "article",
-    "alt": "From Arceus to Palkia: 6 Legendary Pokémon Who Can Solo Godzilla, Ranked"
-   }
-  ],
-  "imageLookupAt": "2026-12-27T09:10:05.629Z",
-  "imageLookupStatus": "not-found",
-  "imageLookupVersion": 7,
-  "url": "https://fandomwire.com/arceus-palkia-legendary-pokemon-who-can-solo-godzilla-ranked/",
-  "productLookupStatus": "not-found",
-  "productLookupAt": "2026-12-27T09:10:05.629Z",
-  "productLookupVersion": 7,
-  "thumbUrl": "https://www.bing.com/th?id=ONUT.VmvvdF0TPUdYZyTGvC8UWA&pid=News&w=480&h=360&c=14"
  }
 ]
